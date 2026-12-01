@@ -109,7 +109,7 @@ def moved_start(df: pd.DataFrame) -> pd.Series:
     closed at its old start before 20 Nov 2026, so its closing value was read hours early."""
     if df.empty or "start" not in df or any(c not in df for c in BET):  # only archive rows identify a bet
         return pd.Series(False, index=df.index)
-    keys = df[BET].astype(str)
+    keys = df[BET].astype(object).fillna("").astype(str)  # pandas 3 keeps NaN through astype(str)
     return df.assign(_k=keys.agg("|".join, axis=1)).groupby("_k")["start"].transform("nunique") > 1
 
 
