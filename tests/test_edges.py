@@ -202,3 +202,5 @@ def test_training_drops_bets_archived_with_two_starts():
             "selection": "under", "book": "napoleon"}
     df = pd.DataFrame([{**base, "start": "16:30"}, {**base, "start": "17:30"}, {**base, "selection": "over", "start": "16:30"}])
     assert list(moved_start(df)) == [True, True, False]
+    df["units"] = [None, None, float("nan")]                       # moneylines have no units: must not crash
+    assert list(moved_start(df)) == [True, True, False]
