@@ -1,95 +1,6 @@
 {
-  "timestamp": 1796274291.215507,
+  "timestamp": 1796347798.0503829,
   "matches": [
-    {
-      "match_id": "EPL_Tottenham_Fulham_2026-12-03",
-      "espn_id": "401878749",
-      "league": "EPL",
-      "league_name": "Premier League",
-      "flag": "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
-      "date": "2026-12-03",
-      "commence_time": "2026-12-03T20:00Z",
-      "home_team": "Tottenham",
-      "away_team": "Fulham",
-      "referee": null,
-      "is_neutral": false,
-      "bookmaker": "Napoleon",
-      "odds_home": 1.76,
-      "odds_draw": 3.7,
-      "odds_away": 4.6,
-      "odds_over25": 1.9,
-      "odds_under25": 1.9,
-      "odds_btts_yes": 1.8,
-      "odds_btts_no": 1.92,
-      "odds_corners_over95": 1.56,
-      "odds_corners_under95": 2.3,
-      "odds_cards_over35": null,
-      "odds_cards_under35": null,
-      "is_real_schedule": true,
-      "reference_odds": {
-        "eu": {
-          "odds_home": 1.77,
-          "odds_draw": 3.8,
-          "odds_away": 4.6,
-          "odds_over25": 1.87,
-          "odds_under25": 1.91,
-          "bookmaker": "DraftKings (ESPN)"
-        }
-      },
-      "belgian_books": {
-        "unibet": {
-          "odds_home": 1.8,
-          "odds_draw": 3.8,
-          "odds_away": 4.9,
-          "odds_over25": 1.88,
-          "odds_under25": 1.9,
-          "odds_btts_yes": 1.78,
-          "odds_btts_no": 1.95,
-          "odds_corners_over95": 1.52,
-          "odds_corners_under95": 2.35
-        },
-        "bingoal": {
-          "odds_home": 1.77,
-          "odds_draw": 3.7,
-          "odds_away": 4.7,
-          "odds_over25": 1.88,
-          "odds_under25": 1.9,
-          "odds_btts_yes": 1.78,
-          "odds_btts_no": 1.95,
-          "odds_corners_over95": 1.48,
-          "odds_corners_under95": 2.3
-        },
-        "napoleon": {
-          "odds_home": 1.76,
-          "odds_draw": 3.7,
-          "odds_away": 4.6,
-          "odds_over25": 1.9,
-          "odds_under25": 1.9,
-          "odds_btts_yes": 1.8,
-          "odds_btts_no": 1.92,
-          "odds_corners_over95": 1.56,
-          "odds_corners_under95": 2.3
-        }
-      },
-      "price_books": {
-        "odds_btts_no": "napoleon",
-        "odds_over25": "napoleon",
-        "odds_under25": "napoleon",
-        "odds_home": "napoleon",
-        "odds_draw": "napoleon",
-        "odds_corners_under95": "napoleon",
-        "odds_btts_yes": "napoleon",
-        "odds_corners_over95": "napoleon",
-        "odds_away": "napoleon"
-      },
-      "better_elsewhere": {
-        "odds_away": {
-          "book": "unibet",
-          "odds": 4.9
-        }
-      },
-      "kambi_event_id": 1028072720
-    },
     {
       "match_id": "EPL_Chelsea_Liverpool_2026-12-05",
       "espn_id": "401879213",
@@ -103,15 +14,15 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 3.35,
-      "odds_draw": 3.7,
+      "odds_home": 3.3,
+      "odds_draw": 3.75,
       "odds_away": 2.05,
-      "odds_over25": 2.2,
-      "odds_under25": 1.67,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_over25": 1.49,
+      "odds_under25": 2.6,
+      "odds_btts_yes": 1.44,
+      "odds_btts_no": 2.62,
+      "odds_corners_over95": 1.71,
+      "odds_corners_under95": 2.05,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
@@ -127,34 +38,62 @@
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 3.25,
-          "odds_draw": 3.9,
-          "odds_away": 2.12
+          "odds_home": 3.4,
+          "odds_draw": 4.0,
+          "odds_away": 2.08,
+          "odds_corners_over95": 1.64,
+          "odds_corners_under95": 2.1,
+          "odds_btts_yes": 1.47,
+          "odds_btts_no": 2.55,
+          "odds_over25": 1.54,
+          "odds_under25": 2.43
         },
         "bingoal": {
-          "odds_home": 3.2,
-          "odds_draw": 3.8,
-          "odds_away": 2.08
+          "odds_home": 3.3,
+          "odds_draw": 3.85,
+          "odds_away": 2.04,
+          "odds_corners_over95": 1.61,
+          "odds_corners_under95": 2.05,
+          "odds_btts_yes": 1.47,
+          "odds_btts_no": 2.55,
+          "odds_over25": 1.54,
+          "odds_under25": 2.43
         },
         "napoleon": {
-          "odds_home": 3.35,
-          "odds_draw": 3.7,
-          "odds_away": 2.05
+          "odds_home": 3.3,
+          "odds_draw": 3.75,
+          "odds_away": 2.05,
+          "odds_over25": 1.49,
+          "odds_under25": 2.6,
+          "odds_btts_yes": 1.44,
+          "odds_btts_no": 2.62,
+          "odds_corners_over95": 1.71,
+          "odds_corners_under95": 2.05
         }
       },
       "price_books": {
+        "odds_under25": "napoleon",
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
       "better_elsewhere": {
-        "odds_away": {
+        "odds_over25": {
           "book": "unibet",
-          "odds": 2.12
+          "odds": 1.54
+        },
+        "odds_home": {
+          "book": "unibet",
+          "odds": 3.4
         },
         "odds_draw": {
           "book": "unibet",
-          "odds": 3.9
+          "odds": 4.0
         }
       },
       "kambi_event_id": 1028072729
@@ -172,11 +111,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.38,
-      "odds_draw": 5.0,
+      "odds_home": 1.39,
+      "odds_draw": 4.85,
       "odds_away": 7.3,
-      "odds_over25": 1.57,
-      "odds_under25": 2.4,
+      "odds_over25": 1.61,
+      "odds_under25": 2.35,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -186,28 +125,28 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.38,
-          "odds_draw": 5.25,
+          "odds_home": 1.39,
+          "odds_draw": 5.0,
           "odds_away": 7.5,
-          "odds_over25": 1.57,
-          "odds_under25": 2.4,
+          "odds_over25": 1.61,
+          "odds_under25": 2.35,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.38,
-          "odds_draw": 5.25,
-          "odds_away": 8.5
-        },
-        "bingoal": {
-          "odds_home": 1.37,
-          "odds_draw": 5.1,
+          "odds_home": 1.4,
+          "odds_draw": 5.3,
           "odds_away": 8.0
         },
-        "napoleon": {
+        "bingoal": {
           "odds_home": 1.38,
-          "odds_draw": 5.0,
+          "odds_draw": 5.1,
+          "odds_away": 7.5
+        },
+        "napoleon": {
+          "odds_home": 1.39,
+          "odds_draw": 4.85,
           "odds_away": 7.3
         }
       },
@@ -219,11 +158,11 @@
       "better_elsewhere": {
         "odds_away": {
           "book": "unibet",
-          "odds": 8.5
+          "odds": 8.0
         },
         "odds_draw": {
           "book": "unibet",
-          "odds": 5.25
+          "odds": 5.3
         }
       },
       "kambi_event_id": 1028072726
@@ -244,8 +183,8 @@
       "odds_home": 1.69,
       "odds_draw": 4.0,
       "odds_away": 4.55,
-      "odds_over25": 1.59,
-      "odds_under25": 2.35,
+      "odds_over25": 1.57,
+      "odds_under25": 2.4,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -258,20 +197,20 @@
           "odds_home": 1.69,
           "odds_draw": 4.2,
           "odds_away": 4.7,
-          "odds_over25": 1.59,
-          "odds_under25": 2.35,
+          "odds_over25": 1.57,
+          "odds_under25": 2.4,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.65,
+          "odds_home": 1.66,
           "odds_draw": 4.35,
-          "odds_away": 5.1
+          "odds_away": 5.2
         },
         "bingoal": {
           "odds_home": 1.63,
-          "odds_draw": 4.25,
+          "odds_draw": 4.2,
           "odds_away": 5.0
         },
         "napoleon": {
@@ -288,7 +227,7 @@
       "better_elsewhere": {
         "odds_away": {
           "book": "unibet",
-          "odds": 5.1
+          "odds": 5.2
         },
         "odds_draw": {
           "book": "unibet",
@@ -312,7 +251,7 @@
       "bookmaker": "Napoleon",
       "odds_home": 1.47,
       "odds_draw": 4.45,
-      "odds_away": 6.5,
+      "odds_away": 6.6,
       "odds_over25": 1.69,
       "odds_under25": 2.2,
       "odds_btts_yes": null,
@@ -334,19 +273,19 @@
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.5,
-          "odds_draw": 4.6,
-          "odds_away": 6.75
+          "odds_home": 1.48,
+          "odds_draw": 4.8,
+          "odds_away": 7.0
         },
         "bingoal": {
-          "odds_home": 1.48,
-          "odds_draw": 4.5,
-          "odds_away": 6.4
+          "odds_home": 1.46,
+          "odds_draw": 4.6,
+          "odds_away": 6.75
         },
         "napoleon": {
           "odds_home": 1.47,
           "odds_draw": 4.45,
-          "odds_away": 6.5
+          "odds_away": 6.6
         }
       },
       "price_books": {
@@ -357,11 +296,11 @@
       "better_elsewhere": {
         "odds_away": {
           "book": "unibet",
-          "odds": 6.75
+          "odds": 7.0
         },
         "odds_draw": {
           "book": "unibet",
-          "odds": 4.6
+          "odds": 4.8
         }
       },
       "kambi_event_id": 1028072736
@@ -379,9 +318,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.51,
-      "odds_draw": 4.6,
-      "odds_away": 5.45,
+      "odds_home": 1.55,
+      "odds_draw": 4.45,
+      "odds_away": 5.3,
       "odds_over25": 2.2,
       "odds_under25": 1.67,
       "odds_btts_yes": null,
@@ -393,9 +332,9 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.49,
-          "odds_draw": 4.9,
-          "odds_away": 5.75,
+          "odds_home": 1.54,
+          "odds_draw": 4.6,
+          "odds_away": 5.5,
           "odds_over25": 2.2,
           "odds_under25": 1.67,
           "bookmaker": "DraftKings (ESPN)"
@@ -403,19 +342,19 @@
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.49,
-          "odds_draw": 5.1,
-          "odds_away": 6.0
+          "odds_home": 1.55,
+          "odds_draw": 4.9,
+          "odds_away": 5.8
         },
         "bingoal": {
-          "odds_home": 1.49,
-          "odds_draw": 5.1,
-          "odds_away": 6.0
+          "odds_home": 1.52,
+          "odds_draw": 4.7,
+          "odds_away": 5.5
         },
         "napoleon": {
-          "odds_home": 1.51,
-          "odds_draw": 4.6,
-          "odds_away": 5.45
+          "odds_home": 1.55,
+          "odds_draw": 4.45,
+          "odds_away": 5.3
         }
       },
       "price_books": {
@@ -426,11 +365,11 @@
       "better_elsewhere": {
         "odds_away": {
           "book": "unibet",
-          "odds": 6.0
+          "odds": 5.8
         },
         "odds_draw": {
           "book": "unibet",
-          "odds": 5.1
+          "odds": 4.9
         }
       },
       "kambi_event_id": 1028072802
@@ -448,9 +387,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.85,
-      "odds_draw": 3.25,
-      "odds_away": 2.5,
+      "odds_home": 2.95,
+      "odds_draw": 3.3,
+      "odds_away": 2.4,
       "odds_over25": 1.83,
       "odds_under25": 1.95,
       "odds_btts_yes": null,
@@ -462,9 +401,9 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 2.85,
+          "odds_home": 2.9,
           "odds_draw": 3.4,
-          "odds_away": 2.5,
+          "odds_away": 2.45,
           "odds_over25": 1.83,
           "odds_under25": 1.95,
           "bookmaker": "DraftKings (ESPN)"
@@ -474,7 +413,7 @@
         "unibet": {
           "odds_home": 2.85,
           "odds_draw": 3.65,
-          "odds_away": 2.48
+          "odds_away": 2.5
         },
         "bingoal": {
           "odds_home": 2.8,
@@ -482,9 +421,9 @@
           "odds_away": 2.43
         },
         "napoleon": {
-          "odds_home": 2.85,
-          "odds_draw": 3.25,
-          "odds_away": 2.5
+          "odds_home": 2.95,
+          "odds_draw": 3.3,
+          "odds_away": 2.4
         }
       },
       "price_books": {
@@ -493,6 +432,10 @@
         "odds_draw": "napoleon"
       },
       "better_elsewhere": {
+        "odds_away": {
+          "book": "unibet",
+          "odds": 2.5
+        },
         "odds_draw": {
           "book": "unibet",
           "odds": 3.65
@@ -537,14 +480,14 @@
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 3.4,
-          "odds_draw": 3.95,
+          "odds_home": 3.45,
+          "odds_draw": 4.0,
           "odds_away": 2.06
         },
         "bingoal": {
           "odds_home": 3.35,
-          "odds_draw": 3.85,
-          "odds_away": 2.04
+          "odds_draw": 3.9,
+          "odds_away": 2.02
         },
         "napoleon": {
           "odds_home": 3.35,
@@ -578,11 +521,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.35,
+      "odds_home": 2.32,
       "odds_draw": 3.35,
-      "odds_away": 3.0,
-      "odds_over25": 1.91,
-      "odds_under25": 1.87,
+      "odds_away": 3.05,
+      "odds_over25": 1.95,
+      "odds_under25": 1.83,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -592,29 +535,29 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 2.4,
+          "odds_home": 2.35,
           "odds_draw": 3.4,
-          "odds_away": 2.9,
-          "odds_over25": 1.91,
-          "odds_under25": 1.87,
+          "odds_away": 3.05,
+          "odds_over25": 1.95,
+          "odds_under25": 1.83,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 2.35,
-          "odds_draw": 3.5,
-          "odds_away": 3.1
+          "odds_home": 2.38,
+          "odds_draw": 3.55,
+          "odds_away": 3.15
         },
         "bingoal": {
-          "odds_home": 2.35,
-          "odds_draw": 3.5,
-          "odds_away": 3.1
+          "odds_home": 2.3,
+          "odds_draw": 3.45,
+          "odds_away": 3.05
         },
         "napoleon": {
-          "odds_home": 2.35,
+          "odds_home": 2.32,
           "odds_draw": 3.35,
-          "odds_away": 3.0
+          "odds_away": 3.05
         }
       },
       "price_books": {
@@ -625,11 +568,11 @@
       "better_elsewhere": {
         "odds_away": {
           "book": "unibet",
-          "odds": 3.1
+          "odds": 3.15
         },
         "odds_draw": {
           "book": "unibet",
-          "odds": 3.5
+          "odds": 3.55
         }
       },
       "kambi_event_id": 1028072740
@@ -647,11 +590,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.71,
-      "odds_draw": 3.8,
-      "odds_away": 4.75,
-      "odds_over25": 1.77,
-      "odds_under25": 2.0,
+      "odds_home": 1.8,
+      "odds_draw": 3.6,
+      "odds_away": 4.45,
+      "odds_over25": 1.83,
+      "odds_under25": 1.95,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -661,29 +604,29 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.74,
-          "odds_draw": 3.8,
-          "odds_away": 4.6,
-          "odds_over25": 1.77,
-          "odds_under25": 2.0,
+          "odds_home": 1.8,
+          "odds_draw": 3.75,
+          "odds_away": 4.5,
+          "odds_over25": 1.83,
+          "odds_under25": 1.95,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.84,
-          "odds_draw": 3.8,
-          "odds_away": 4.4
+          "odds_home": 1.83,
+          "odds_draw": 3.9,
+          "odds_away": 4.6
         },
         "bingoal": {
-          "odds_home": 1.84,
-          "odds_draw": 3.8,
+          "odds_home": 1.79,
+          "odds_draw": 3.75,
           "odds_away": 4.4
         },
         "napoleon": {
-          "odds_home": 1.71,
-          "odds_draw": 3.8,
-          "odds_away": 4.75
+          "odds_home": 1.8,
+          "odds_draw": 3.6,
+          "odds_away": 4.45
         }
       },
       "price_books": {
@@ -692,9 +635,13 @@
         "odds_draw": "napoleon"
       },
       "better_elsewhere": {
-        "odds_home": {
+        "odds_away": {
           "book": "unibet",
-          "odds": 1.84
+          "odds": 4.6
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 3.9
         }
       },
       "kambi_event_id": 1028072806
@@ -712,9 +659,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 3.5,
+      "odds_home": 3.9,
       "odds_draw": 3.45,
-      "odds_away": 2.07,
+      "odds_away": 1.95,
       "odds_over25": 1.87,
       "odds_under25": 1.91,
       "odds_btts_yes": null,
@@ -726,9 +673,9 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 3.55,
-          "odds_draw": 3.5,
-          "odds_away": 2.05,
+          "odds_home": 3.95,
+          "odds_draw": 3.55,
+          "odds_away": 1.95,
           "odds_over25": 1.87,
           "odds_under25": 1.91,
           "bookmaker": "DraftKings (ESPN)"
@@ -736,19 +683,19 @@
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 3.8,
-          "odds_draw": 3.55,
-          "odds_away": 2.05
-        },
-        "bingoal": {
-          "odds_home": 3.7,
-          "odds_draw": 3.5,
+          "odds_home": 3.9,
+          "odds_draw": 3.65,
           "odds_away": 2.02
         },
+        "bingoal": {
+          "odds_home": 3.8,
+          "odds_draw": 3.55,
+          "odds_away": 1.98
+        },
         "napoleon": {
-          "odds_home": 3.5,
+          "odds_home": 3.9,
           "odds_draw": 3.45,
-          "odds_away": 2.07
+          "odds_away": 1.95
         }
       },
       "price_books": {
@@ -757,9 +704,13 @@
         "odds_draw": "napoleon"
       },
       "better_elsewhere": {
-        "odds_home": {
+        "odds_away": {
           "book": "unibet",
-          "odds": 3.8
+          "odds": 2.02
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 3.65
         }
       },
       "kambi_event_id": 1028072808
@@ -779,7 +730,7 @@
       "bookmaker": "Napoleon",
       "odds_home": 2.45,
       "odds_draw": 3.4,
-      "odds_away": 2.52,
+      "odds_away": 2.55,
       "odds_over25": 1.67,
       "odds_under25": 2.1,
       "odds_btts_yes": null,
@@ -800,10 +751,20 @@
         }
       },
       "belgian_books": {
+        "unibet": {
+          "odds_home": 2.6,
+          "odds_draw": 3.7,
+          "odds_away": 2.65
+        },
+        "bingoal": {
+          "odds_home": 2.55,
+          "odds_draw": 3.65,
+          "odds_away": 2.63
+        },
         "napoleon": {
           "odds_home": 2.45,
           "odds_draw": 3.4,
-          "odds_away": 2.52
+          "odds_away": 2.55
         }
       },
       "price_books": {
@@ -811,7 +772,21 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {}
+      "better_elsewhere": {
+        "odds_home": {
+          "book": "unibet",
+          "odds": 2.6
+        },
+        "odds_away": {
+          "book": "unibet",
+          "odds": 2.65
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 3.7
+        }
+      },
+      "kambi_event_id": 1028072827
     },
     {
       "match_id": "EPL_Ipswich_Newcastle_2026-12-12",
@@ -849,6 +824,16 @@
         }
       },
       "belgian_books": {
+        "unibet": {
+          "odds_home": 3.1,
+          "odds_draw": 3.8,
+          "odds_away": 2.25
+        },
+        "bingoal": {
+          "odds_home": 3.05,
+          "odds_draw": 3.7,
+          "odds_away": 2.23
+        },
         "napoleon": {
           "odds_home": 2.92,
           "odds_draw": 3.35,
@@ -860,7 +845,17 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {}
+      "better_elsewhere": {
+        "odds_home": {
+          "book": "unibet",
+          "odds": 3.1
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 3.8
+        }
+      },
+      "kambi_event_id": 1028072833
     },
     {
       "match_id": "EPL_Liverpool_Leeds_2026-12-12",
@@ -875,11 +870,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.66,
+      "odds_home": 1.64,
       "odds_draw": 3.8,
-      "odds_away": 4.35,
-      "odds_over25": 1.65,
-      "odds_under25": 2.15,
+      "odds_away": 4.45,
+      "odds_over25": 1.62,
+      "odds_under25": 2.2,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -889,19 +884,29 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.67,
+          "odds_home": 1.65,
           "odds_draw": 4.0,
-          "odds_away": 4.6,
-          "odds_over25": 1.65,
-          "odds_under25": 2.15,
+          "odds_away": 4.8,
+          "odds_over25": 1.62,
+          "odds_under25": 2.2,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
+        "unibet": {
+          "odds_home": 1.72,
+          "odds_draw": 4.1,
+          "odds_away": 4.8
+        },
+        "bingoal": {
+          "odds_home": 1.72,
+          "odds_draw": 4.1,
+          "odds_away": 4.8
+        },
         "napoleon": {
-          "odds_home": 1.66,
+          "odds_home": 1.64,
           "odds_draw": 3.8,
-          "odds_away": 4.35
+          "odds_away": 4.45
         }
       },
       "price_books": {
@@ -909,7 +914,21 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {}
+      "better_elsewhere": {
+        "odds_home": {
+          "book": "unibet",
+          "odds": 1.72
+        },
+        "odds_away": {
+          "book": "unibet",
+          "odds": 4.8
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 4.1
+        }
+      },
+      "kambi_event_id": 1028072843
     },
     {
       "match_id": "EPL_Man_City_Chelsea_2026-12-12",
@@ -924,9 +943,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.49,
-      "odds_draw": 4.4,
-      "odds_away": 5.0,
+      "odds_home": 1.47,
+      "odds_draw": 4.45,
+      "odds_away": 5.1,
       "odds_over25": 2.0,
       "odds_under25": 1.74,
       "odds_btts_yes": null,
@@ -938,19 +957,29 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.5,
+          "odds_home": 1.49,
           "odds_draw": 4.7,
-          "odds_away": 5.25,
+          "odds_away": 5.5,
           "odds_over25": 2.0,
           "odds_under25": 1.74,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
+        "unibet": {
+          "odds_home": 1.53,
+          "odds_draw": 4.8,
+          "odds_away": 6.0
+        },
+        "bingoal": {
+          "odds_home": 1.5,
+          "odds_draw": 4.7,
+          "odds_away": 5.75
+        },
         "napoleon": {
-          "odds_home": 1.49,
-          "odds_draw": 4.4,
-          "odds_away": 5.0
+          "odds_home": 1.47,
+          "odds_draw": 4.45,
+          "odds_away": 5.1
         }
       },
       "price_books": {
@@ -958,7 +987,21 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {}
+      "better_elsewhere": {
+        "odds_home": {
+          "book": "unibet",
+          "odds": 1.53
+        },
+        "odds_away": {
+          "book": "unibet",
+          "odds": 6.0
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 4.8
+        }
+      },
+      "kambi_event_id": 1028072841
     },
     {
       "match_id": "EPL_Arsenal_Bournemouth_2026-12-13",
@@ -972,11 +1015,11 @@
       "away_team": "Bournemouth",
       "referee": null,
       "is_neutral": false,
-      "bookmaker": "DraftKings (ESPN)",
-      "odds_home": 1.54,
-      "odds_draw": 4.2,
-      "odds_away": 5.5,
-      "odds_over25": 1.69,
+      "bookmaker": "Napoleon",
+      "odds_home": 1.56,
+      "odds_draw": 3.9,
+      "odds_away": 4.9,
+      "odds_over25": 1.71,
       "odds_under25": 2.05,
       "odds_btts_yes": null,
       "odds_btts_no": null,
@@ -984,7 +1027,50 @@
       "odds_corners_under95": null,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
-      "is_real_schedule": true
+      "is_real_schedule": true,
+      "reference_odds": {
+        "eu": {
+          "odds_home": 1.57,
+          "odds_draw": 4.1,
+          "odds_away": 5.25,
+          "odds_over25": 1.71,
+          "odds_under25": 2.05,
+          "bookmaker": "DraftKings (ESPN)"
+        }
+      },
+      "belgian_books": {
+        "unibet": {
+          "odds_home": 1.55,
+          "odds_draw": 4.5,
+          "odds_away": 6.0
+        },
+        "bingoal": {
+          "odds_home": 1.55,
+          "odds_draw": 4.5,
+          "odds_away": 6.0
+        },
+        "napoleon": {
+          "odds_home": 1.56,
+          "odds_draw": 3.9,
+          "odds_away": 4.9
+        }
+      },
+      "price_books": {
+        "odds_home": "napoleon",
+        "odds_away": "napoleon",
+        "odds_draw": "napoleon"
+      },
+      "better_elsewhere": {
+        "odds_away": {
+          "book": "unibet",
+          "odds": 6.0
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 4.5
+        }
+      },
+      "kambi_event_id": 1028072821
     },
     {
       "match_id": "EPL_Brighton_Everton_2026-12-13",
@@ -998,10 +1084,10 @@
       "away_team": "Everton",
       "referee": null,
       "is_neutral": false,
-      "bookmaker": "DraftKings (ESPN)",
+      "bookmaker": "Napoleon",
       "odds_home": 1.61,
-      "odds_draw": 4.1,
-      "odds_away": 5.0,
+      "odds_draw": 3.8,
+      "odds_away": 4.7,
       "odds_over25": 1.67,
       "odds_under25": 2.1,
       "odds_btts_yes": null,
@@ -1010,7 +1096,50 @@
       "odds_corners_under95": null,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
-      "is_real_schedule": true
+      "is_real_schedule": true,
+      "reference_odds": {
+        "eu": {
+          "odds_home": 1.62,
+          "odds_draw": 4.0,
+          "odds_away": 4.9,
+          "odds_over25": 1.67,
+          "odds_under25": 2.1,
+          "bookmaker": "DraftKings (ESPN)"
+        }
+      },
+      "belgian_books": {
+        "unibet": {
+          "odds_home": 1.64,
+          "odds_draw": 4.2,
+          "odds_away": 5.4
+        },
+        "bingoal": {
+          "odds_home": 1.64,
+          "odds_draw": 4.2,
+          "odds_away": 5.4
+        },
+        "napoleon": {
+          "odds_home": 1.61,
+          "odds_draw": 3.8,
+          "odds_away": 4.7
+        }
+      },
+      "price_books": {
+        "odds_home": "napoleon",
+        "odds_away": "napoleon",
+        "odds_draw": "napoleon"
+      },
+      "better_elsewhere": {
+        "odds_away": {
+          "book": "unibet",
+          "odds": 5.4
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 4.2
+        }
+      },
+      "kambi_event_id": 1028072818
     },
     {
       "match_id": "EPL_Sunderland_Nott'm_Forest_2026-12-13",
@@ -1024,19 +1153,62 @@
       "away_team": "Nott'm Forest",
       "referee": null,
       "is_neutral": false,
-      "bookmaker": "DraftKings (ESPN)",
-      "odds_home": 2.95,
-      "odds_draw": 3.25,
-      "odds_away": 2.4,
-      "odds_over25": 2.0,
-      "odds_under25": 1.71,
+      "bookmaker": "Napoleon",
+      "odds_home": 3.0,
+      "odds_draw": 3.05,
+      "odds_away": 2.3,
+      "odds_over25": 2.05,
+      "odds_under25": 1.69,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
       "odds_corners_under95": null,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
-      "is_real_schedule": true
+      "is_real_schedule": true,
+      "reference_odds": {
+        "eu": {
+          "odds_home": 3.05,
+          "odds_draw": 3.2,
+          "odds_away": 2.35,
+          "odds_over25": 2.05,
+          "odds_under25": 1.69,
+          "bookmaker": "DraftKings (ESPN)"
+        }
+      },
+      "belgian_books": {
+        "unibet": {
+          "odds_home": 3.25,
+          "odds_draw": 3.45,
+          "odds_away": 2.3
+        },
+        "bingoal": {
+          "odds_home": 3.2,
+          "odds_draw": 3.35,
+          "odds_away": 2.28
+        },
+        "napoleon": {
+          "odds_home": 3.0,
+          "odds_draw": 3.05,
+          "odds_away": 2.3
+        }
+      },
+      "price_books": {
+        "odds_home": "napoleon",
+        "odds_away": "napoleon",
+        "odds_draw": "napoleon"
+      },
+      "better_elsewhere": {
+        "odds_home": {
+          "book": "unibet",
+          "odds": 3.25
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 3.45
+        }
+      },
+      "kambi_event_id": 1028072848
     },
     {
       "match_id": "EPL_Coventry_City_Aston_Villa_2026-12-13",
@@ -1050,10 +1222,10 @@
       "away_team": "Aston Villa",
       "referee": null,
       "is_neutral": false,
-      "bookmaker": "DraftKings (ESPN)",
-      "odds_home": 3.65,
-      "odds_draw": 3.75,
-      "odds_away": 1.87,
+      "bookmaker": "Napoleon",
+      "odds_home": 3.6,
+      "odds_draw": 3.55,
+      "odds_away": 1.85,
       "odds_over25": 1.59,
       "odds_under25": 2.25,
       "odds_btts_yes": null,
@@ -1062,7 +1234,54 @@
       "odds_corners_under95": null,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
-      "is_real_schedule": true
+      "is_real_schedule": true,
+      "reference_odds": {
+        "eu": {
+          "odds_home": 3.65,
+          "odds_draw": 3.75,
+          "odds_away": 1.87,
+          "odds_over25": 1.59,
+          "odds_under25": 2.25,
+          "bookmaker": "DraftKings (ESPN)"
+        }
+      },
+      "belgian_books": {
+        "unibet": {
+          "odds_home": 3.95,
+          "odds_draw": 3.9,
+          "odds_away": 1.91
+        },
+        "bingoal": {
+          "odds_home": 3.95,
+          "odds_draw": 3.9,
+          "odds_away": 1.91
+        },
+        "napoleon": {
+          "odds_home": 3.6,
+          "odds_draw": 3.55,
+          "odds_away": 1.85
+        }
+      },
+      "price_books": {
+        "odds_home": "napoleon",
+        "odds_away": "napoleon",
+        "odds_draw": "napoleon"
+      },
+      "better_elsewhere": {
+        "odds_home": {
+          "book": "unibet",
+          "odds": 3.95
+        },
+        "odds_away": {
+          "book": "unibet",
+          "odds": 1.91
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 3.9
+        }
+      },
+      "kambi_event_id": 1028072825
     },
     {
       "match_id": "EPL_Crystal_Palace_Man_United_2026-12-13",
@@ -1076,10 +1295,10 @@
       "away_team": "Man United",
       "referee": null,
       "is_neutral": false,
-      "bookmaker": "DraftKings (ESPN)",
-      "odds_home": 3.3,
-      "odds_draw": 3.7,
-      "odds_away": 2.0,
+      "bookmaker": "Napoleon",
+      "odds_home": 3.1,
+      "odds_draw": 3.45,
+      "odds_away": 2.07,
       "odds_over25": 1.56,
       "odds_under25": 2.3,
       "odds_btts_yes": null,
@@ -1088,7 +1307,50 @@
       "odds_corners_under95": null,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
-      "is_real_schedule": true
+      "is_real_schedule": true,
+      "reference_odds": {
+        "eu": {
+          "odds_home": 3.2,
+          "odds_draw": 3.65,
+          "odds_away": 2.05,
+          "odds_over25": 1.56,
+          "odds_under25": 2.3,
+          "bookmaker": "DraftKings (ESPN)"
+        }
+      },
+      "belgian_books": {
+        "unibet": {
+          "odds_home": 3.5,
+          "odds_draw": 3.9,
+          "odds_away": 2.02
+        },
+        "bingoal": {
+          "odds_home": 3.5,
+          "odds_draw": 3.9,
+          "odds_away": 2.02
+        },
+        "napoleon": {
+          "odds_home": 3.1,
+          "odds_draw": 3.45,
+          "odds_away": 2.07
+        }
+      },
+      "price_books": {
+        "odds_home": "napoleon",
+        "odds_away": "napoleon",
+        "odds_draw": "napoleon"
+      },
+      "better_elsewhere": {
+        "odds_home": {
+          "book": "unibet",
+          "odds": 3.5
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 3.9
+        }
+      },
+      "kambi_event_id": 1028072830
     },
     {
       "match_id": "EPL_Hull_City_Tottenham_2026-12-14",
@@ -1102,10 +1364,10 @@
       "away_team": "Tottenham",
       "referee": null,
       "is_neutral": false,
-      "bookmaker": "DraftKings (ESPN)",
-      "odds_home": 5.0,
-      "odds_draw": 4.1,
-      "odds_away": 1.59,
+      "bookmaker": "Best of Unibet (not on Napoleon)",
+      "odds_home": 5.2,
+      "odds_draw": 4.25,
+      "odds_away": 1.65,
       "odds_over25": 1.65,
       "odds_under25": 2.15,
       "odds_btts_yes": null,
@@ -1114,7 +1376,36 @@
       "odds_corners_under95": null,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
-      "is_real_schedule": true
+      "is_real_schedule": true,
+      "reference_odds": {
+        "eu": {
+          "odds_home": 4.8,
+          "odds_draw": 3.95,
+          "odds_away": 1.65,
+          "odds_over25": 1.65,
+          "odds_under25": 2.15,
+          "bookmaker": "DraftKings (ESPN)"
+        }
+      },
+      "belgian_books": {
+        "unibet": {
+          "odds_home": 5.2,
+          "odds_draw": 4.25,
+          "odds_away": 1.65
+        },
+        "bingoal": {
+          "odds_home": 5.2,
+          "odds_draw": 4.25,
+          "odds_away": 1.65
+        }
+      },
+      "price_books": {
+        "odds_home": "unibet",
+        "odds_away": "unibet",
+        "odds_draw": "unibet"
+      },
+      "better_elsewhere": {},
+      "kambi_event_id": 1029562050
     },
     {
       "match_id": "LaLiga_Alaves_Espanyol_2026-12-04",
@@ -1129,15 +1420,15 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.97,
-      "odds_draw": 3.3,
-      "odds_away": 4.0,
+      "odds_home": 1.92,
+      "odds_draw": 3.35,
+      "odds_away": 4.15,
       "odds_over25": 2.1,
-      "odds_under25": 1.74,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_under25": 1.73,
+      "odds_btts_yes": 1.88,
+      "odds_btts_no": 1.83,
+      "odds_corners_over95": 1.87,
+      "odds_corners_under95": 1.85,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
@@ -1153,30 +1444,58 @@
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.94,
+          "odds_home": 1.95,
           "odds_draw": 3.45,
-          "odds_away": 4.0
+          "odds_away": 3.95,
+          "odds_corners_over95": 1.82,
+          "odds_corners_under95": 1.86,
+          "odds_over25": 1.98,
+          "odds_under25": 1.79,
+          "odds_btts_yes": 1.8,
+          "odds_btts_no": 1.92
         },
         "bingoal": {
-          "odds_home": 1.92,
+          "odds_home": 1.93,
           "odds_draw": 3.4,
-          "odds_away": 3.9
+          "odds_away": 3.85,
+          "odds_corners_over95": 1.78,
+          "odds_corners_under95": 1.82,
+          "odds_over25": 1.98,
+          "odds_under25": 1.79,
+          "odds_btts_yes": 1.8,
+          "odds_btts_no": 1.92
         },
         "napoleon": {
-          "odds_home": 1.97,
-          "odds_draw": 3.3,
-          "odds_away": 4.0
+          "odds_home": 1.92,
+          "odds_draw": 3.35,
+          "odds_away": 4.15,
+          "odds_over25": 2.1,
+          "odds_under25": 1.73,
+          "odds_btts_yes": 1.88,
+          "odds_btts_no": 1.83,
+          "odds_corners_over95": 1.87,
+          "odds_corners_under95": 1.85
         }
       },
       "price_books": {
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_under25": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
       "better_elsewhere": {
-        "odds_draw": {
+        "odds_under25": {
           "book": "unibet",
-          "odds": 3.45
+          "odds": 1.79
+        },
+        "odds_btts_no": {
+          "book": "unibet",
+          "odds": 1.92
         }
       },
       "kambi_event_id": 1028209160
@@ -1194,25 +1513,25 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 4.7,
-      "odds_draw": 4.0,
-      "odds_away": 1.68,
-      "odds_over25": 1.67,
-      "odds_under25": 2.2,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_home": 4.6,
+      "odds_draw": 3.85,
+      "odds_away": 1.72,
+      "odds_over25": 1.72,
+      "odds_under25": 2.12,
+      "odds_btts_yes": 1.69,
+      "odds_btts_no": 2.07,
+      "odds_corners_over95": 1.97,
+      "odds_corners_under95": 1.76,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 4.5,
-          "odds_draw": 3.95,
-          "odds_away": 1.67,
-          "odds_over25": 1.67,
-          "odds_under25": 2.2,
+          "odds_home": 4.4,
+          "odds_draw": 3.85,
+          "odds_away": 1.69,
+          "odds_over25": 1.69,
+          "odds_under25": 2.15,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -1220,25 +1539,54 @@
         "unibet": {
           "odds_home": 4.6,
           "odds_draw": 3.9,
-          "odds_away": 1.67
+          "odds_away": 1.67,
+          "odds_btts_yes": 1.65,
+          "odds_btts_no": 2.17,
+          "odds_over25": 1.66,
+          "odds_under25": 2.16,
+          "odds_corners_over95": 1.92,
+          "odds_corners_under95": 1.76
         },
         "bingoal": {
           "odds_home": 4.6,
           "odds_draw": 3.9,
-          "odds_away": 1.67
+          "odds_away": 1.67,
+          "odds_btts_yes": 1.65,
+          "odds_btts_no": 2.17,
+          "odds_over25": 1.66,
+          "odds_under25": 2.16,
+          "odds_corners_over95": 1.88,
+          "odds_corners_under95": 1.72
         },
         "napoleon": {
-          "odds_home": 4.7,
-          "odds_draw": 4.0,
-          "odds_away": 1.68
+          "odds_home": 4.6,
+          "odds_draw": 3.85,
+          "odds_away": 1.72,
+          "odds_over25": 1.72,
+          "odds_under25": 2.12,
+          "odds_btts_yes": 1.69,
+          "odds_btts_no": 2.07,
+          "odds_corners_over95": 1.97,
+          "odds_corners_under95": 1.76
         }
       },
       "price_books": {
+        "odds_under25": "napoleon",
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_btts_no": {
+          "book": "unibet",
+          "odds": 2.17
+        }
+      },
       "kambi_event_id": 1027911715
     },
     {
@@ -1254,54 +1602,82 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.17,
-      "odds_draw": 8.5,
-      "odds_away": 11.0,
-      "odds_over25": 2.2,
-      "odds_under25": 1.65,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_home": 1.14,
+      "odds_draw": 8.8,
+      "odds_away": 14.0,
+      "odds_over25": 1.2,
+      "odds_under25": 4.55,
+      "odds_btts_yes": 1.66,
+      "odds_btts_no": 2.12,
+      "odds_corners_over95": 1.52,
+      "odds_corners_under95": 2.4,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.15,
+          "odds_home": 1.12,
           "odds_draw": 8.5,
-          "odds_away": 11.0,
-          "odds_over25": 2.2,
-          "odds_under25": 1.65,
+          "odds_away": 13.0,
+          "odds_over25": 2.15,
+          "odds_under25": 1.69,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.17,
-          "odds_draw": 8.0,
-          "odds_away": 13.0
+          "odds_home": 1.13,
+          "odds_draw": 9.0,
+          "odds_away": 16.0,
+          "odds_btts_yes": 1.68,
+          "odds_btts_no": 2.08,
+          "odds_over25": 1.18,
+          "odds_under25": 4.6,
+          "odds_corners_over95": 1.45,
+          "odds_corners_under95": 2.5
         },
         "bingoal": {
-          "odds_home": 1.17,
-          "odds_draw": 7.5,
-          "odds_away": 12.5
+          "odds_home": 1.13,
+          "odds_draw": 9.0,
+          "odds_away": 15.0,
+          "odds_btts_yes": 1.68,
+          "odds_btts_no": 2.08,
+          "odds_over25": 1.18,
+          "odds_under25": 4.6,
+          "odds_corners_over95": 1.42,
+          "odds_corners_under95": 2.48
         },
         "napoleon": {
-          "odds_home": 1.17,
-          "odds_draw": 8.5,
-          "odds_away": 11.0
+          "odds_home": 1.14,
+          "odds_draw": 8.8,
+          "odds_away": 14.0,
+          "odds_over25": 1.2,
+          "odds_under25": 4.55,
+          "odds_btts_yes": 1.66,
+          "odds_btts_no": 2.12,
+          "odds_corners_over95": 1.52,
+          "odds_corners_under95": 2.4
         }
       },
       "price_books": {
+        "odds_under25": "napoleon",
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
       "better_elsewhere": {
+        "odds_corners_under95": {
+          "book": "unibet",
+          "odds": 2.5
+        },
         "odds_away": {
           "book": "unibet",
-          "odds": 13.0
+          "odds": 16.0
         }
       },
       "kambi_event_id": 1028230622
@@ -1319,39 +1695,51 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 5.55,
-      "odds_draw": 4.8,
-      "odds_away": 1.49,
-      "odds_over25": 2.1,
-      "odds_under25": 1.71,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_home": 6.0,
+      "odds_draw": 5.0,
+      "odds_away": 1.44,
+      "odds_over25": 1.41,
+      "odds_under25": 2.92,
+      "odds_btts_yes": 1.55,
+      "odds_btts_no": 2.32,
+      "odds_corners_over95": 2.0,
+      "odds_corners_under95": 1.75,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 5.75,
-          "odds_draw": 4.9,
-          "odds_away": 1.49,
-          "odds_over25": 2.1,
-          "odds_under25": 1.71,
+          "odds_home": 6.0,
+          "odds_draw": 5.0,
+          "odds_away": 1.45,
+          "odds_over25": 2.05,
+          "odds_under25": 1.77,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "napoleon": {
-          "odds_home": 5.55,
-          "odds_draw": 4.8,
-          "odds_away": 1.49
+          "odds_home": 6.0,
+          "odds_draw": 5.0,
+          "odds_away": 1.44,
+          "odds_over25": 1.41,
+          "odds_under25": 2.92,
+          "odds_btts_yes": 1.55,
+          "odds_btts_no": 2.32,
+          "odds_corners_over95": 2.0,
+          "odds_corners_under95": 1.75
         }
       },
       "price_books": {
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_under25": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
       "better_elsewhere": {}
     },
@@ -1671,10 +2059,10 @@
       "away_team": "Charleroi",
       "referee": null,
       "is_neutral": false,
-      "bookmaker": "Best of Unibet (not on Napoleon)",
-      "odds_home": 2.18,
-      "odds_draw": 3.65,
-      "odds_away": 3.35,
+      "bookmaker": "Napoleon",
+      "odds_home": 2.07,
+      "odds_draw": 3.45,
+      "odds_away": 3.2,
       "odds_over25": null,
       "odds_under25": null,
       "odds_btts_yes": null,
@@ -1695,14 +2083,32 @@
           "odds_home": 2.15,
           "odds_draw": 3.55,
           "odds_away": 3.25
+        },
+        "napoleon": {
+          "odds_home": 2.07,
+          "odds_draw": 3.45,
+          "odds_away": 3.2
         }
       },
       "price_books": {
-        "odds_home": "unibet",
-        "odds_away": "unibet",
-        "odds_draw": "unibet"
+        "odds_home": "napoleon",
+        "odds_away": "napoleon",
+        "odds_draw": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_home": {
+          "book": "unibet",
+          "odds": 2.18
+        },
+        "odds_away": {
+          "book": "unibet",
+          "odds": 3.35
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 3.65
+        }
+      },
       "kambi_event_id": 1028157150
     },
     {
@@ -1717,10 +2123,10 @@
       "away_team": "Westerlo",
       "referee": null,
       "is_neutral": false,
-      "bookmaker": "Best of Unibet (not on Napoleon)",
-      "odds_home": 1.3,
-      "odds_draw": 6.25,
-      "odds_away": 9.0,
+      "bookmaker": "Napoleon",
+      "odds_home": 1.26,
+      "odds_draw": 5.7,
+      "odds_away": 7.9,
       "odds_over25": null,
       "odds_under25": null,
       "odds_btts_yes": null,
@@ -1741,14 +2147,32 @@
           "odds_home": 1.3,
           "odds_draw": 6.25,
           "odds_away": 9.0
+        },
+        "napoleon": {
+          "odds_home": 1.26,
+          "odds_draw": 5.7,
+          "odds_away": 7.9
         }
       },
       "price_books": {
-        "odds_home": "unibet",
-        "odds_away": "unibet",
-        "odds_draw": "unibet"
+        "odds_home": "napoleon",
+        "odds_away": "napoleon",
+        "odds_draw": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_home": {
+          "book": "unibet",
+          "odds": 1.3
+        },
+        "odds_away": {
+          "book": "unibet",
+          "odds": 9.0
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 6.25
+        }
+      },
       "kambi_event_id": 1028157171
     },
     {
@@ -1763,10 +2187,10 @@
       "away_team": "Union SG",
       "referee": null,
       "is_neutral": false,
-      "bookmaker": "Best of Unibet (not on Napoleon)",
-      "odds_home": 6.5,
-      "odds_draw": 4.5,
-      "odds_away": 1.52,
+      "bookmaker": "Napoleon",
+      "odds_home": 5.5,
+      "odds_draw": 4.25,
+      "odds_away": 1.48,
       "odds_over25": null,
       "odds_under25": null,
       "odds_btts_yes": null,
@@ -1787,14 +2211,28 @@
           "odds_home": 6.5,
           "odds_draw": 4.5,
           "odds_away": 1.52
+        },
+        "napoleon": {
+          "odds_home": 5.5,
+          "odds_draw": 4.25,
+          "odds_away": 1.48
         }
       },
       "price_books": {
-        "odds_home": "unibet",
-        "odds_away": "unibet",
-        "odds_draw": "unibet"
+        "odds_home": "napoleon",
+        "odds_away": "napoleon",
+        "odds_draw": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_home": {
+          "book": "unibet",
+          "odds": 6.5
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 4.5
+        }
+      },
       "kambi_event_id": 1028157193
     },
     {
@@ -1809,10 +2247,10 @@
       "away_team": "St Truiden",
       "referee": null,
       "is_neutral": false,
-      "bookmaker": "Best of Unibet (not on Napoleon)",
-      "odds_home": 2.07,
-      "odds_draw": 3.7,
-      "odds_away": 3.55,
+      "bookmaker": "Napoleon",
+      "odds_home": 1.97,
+      "odds_draw": 3.55,
+      "odds_away": 3.35,
       "odds_over25": null,
       "odds_under25": null,
       "odds_btts_yes": null,
@@ -1833,14 +2271,32 @@
           "odds_home": 2.07,
           "odds_draw": 3.7,
           "odds_away": 3.55
+        },
+        "napoleon": {
+          "odds_home": 1.97,
+          "odds_draw": 3.55,
+          "odds_away": 3.35
         }
       },
       "price_books": {
-        "odds_home": "unibet",
-        "odds_away": "unibet",
-        "odds_draw": "unibet"
+        "odds_home": "napoleon",
+        "odds_away": "napoleon",
+        "odds_draw": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_home": {
+          "book": "unibet",
+          "odds": 2.07
+        },
+        "odds_away": {
+          "book": "unibet",
+          "odds": 3.55
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 3.7
+        }
+      },
       "kambi_event_id": 1028157095
     },
     {
@@ -1856,49 +2312,73 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.95,
-      "odds_draw": 3.8,
+      "odds_home": 3.0,
+      "odds_draw": 3.75,
       "odds_away": 2.2,
-      "odds_over25": 2.15,
-      "odds_under25": 1.62,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_over25": 1.49,
+      "odds_under25": 2.62,
+      "odds_btts_yes": 1.43,
+      "odds_btts_no": 2.67,
+      "odds_corners_over95": 1.64,
+      "odds_corners_under95": 2.15,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
           "odds_home": 2.95,
-          "odds_draw": 3.75,
-          "odds_away": 2.15,
+          "odds_draw": 3.8,
+          "odds_away": 2.2,
           "odds_over25": 2.15,
-          "odds_under25": 1.62,
+          "odds_under25": 1.65,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 2.85,
-          "odds_draw": 3.75,
-          "odds_away": 2.2
+          "odds_home": 2.88,
+          "odds_draw": 3.65,
+          "odds_away": 2.2,
+          "odds_btts_yes": 1.38,
+          "odds_btts_no": 2.75,
+          "odds_over25": 1.46,
+          "odds_under25": 2.65,
+          "odds_corners_over95": 1.62,
+          "odds_corners_under95": 2.12
         },
         "bingoal": {
-          "odds_home": 2.85,
-          "odds_draw": 3.75,
-          "odds_away": 2.23
+          "odds_home": 2.88,
+          "odds_draw": 3.7,
+          "odds_away": 2.23,
+          "odds_btts_yes": 1.38,
+          "odds_btts_no": 2.75,
+          "odds_over25": 1.46,
+          "odds_under25": 2.65,
+          "odds_corners_over95": 1.58,
+          "odds_corners_under95": 2.08
         },
         "napoleon": {
-          "odds_home": 2.95,
-          "odds_draw": 3.8,
-          "odds_away": 2.2
+          "odds_home": 3.0,
+          "odds_draw": 3.75,
+          "odds_away": 2.2,
+          "odds_over25": 1.49,
+          "odds_under25": 2.62,
+          "odds_btts_yes": 1.43,
+          "odds_btts_no": 2.67,
+          "odds_corners_over95": 1.64,
+          "odds_corners_under95": 2.15
         }
       },
       "price_books": {
+        "odds_under25": "napoleon",
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
       "better_elsewhere": {},
       "kambi_event_id": 1027976556
@@ -1916,58 +2396,86 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.18,
-      "odds_draw": 7.3,
-      "odds_away": 13.0,
-      "odds_over25": 2.05,
-      "odds_under25": 1.69,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_home": 1.16,
+      "odds_draw": 8.0,
+      "odds_away": 14.0,
+      "odds_over25": 1.4,
+      "odds_under25": 2.95,
+      "odds_btts_yes": 2.12,
+      "odds_btts_no": 1.66,
+      "odds_corners_over95": 2.05,
+      "odds_corners_under95": 1.67,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.15,
-          "odds_draw": 7.5,
-          "odds_away": 14.0,
-          "odds_over25": 2.05,
-          "odds_under25": 1.69,
+          "odds_home": 1.14,
+          "odds_draw": 8.5,
+          "odds_away": 16.0,
+          "odds_over25": 1.95,
+          "odds_under25": 1.8,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.11,
-          "odds_draw": 7.5,
-          "odds_away": 15.0
+          "odds_home": 1.1,
+          "odds_draw": 8.0,
+          "odds_away": 16.0,
+          "odds_over25": 1.33,
+          "odds_under25": 2.95,
+          "odds_btts_yes": 2.18,
+          "odds_btts_no": 1.58,
+          "odds_corners_over95": 1.93,
+          "odds_corners_under95": 1.74
         },
         "bingoal": {
-          "odds_home": 1.14,
-          "odds_draw": 8.0,
-          "odds_away": 16.0
+          "odds_home": 1.11,
+          "odds_draw": 8.5,
+          "odds_away": 17.0,
+          "odds_over25": 1.33,
+          "odds_under25": 2.95,
+          "odds_btts_yes": 2.18,
+          "odds_btts_no": 1.58,
+          "odds_corners_over95": 1.9,
+          "odds_corners_under95": 1.71
         },
         "napoleon": {
-          "odds_home": 1.18,
-          "odds_draw": 7.3,
-          "odds_away": 13.0
+          "odds_home": 1.16,
+          "odds_draw": 8.0,
+          "odds_away": 14.0,
+          "odds_over25": 1.4,
+          "odds_under25": 2.95,
+          "odds_btts_yes": 2.12,
+          "odds_btts_no": 1.66,
+          "odds_corners_over95": 2.05,
+          "odds_corners_under95": 1.67
         }
       },
       "price_books": {
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_under25": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
       "better_elsewhere": {
-        "odds_away": {
-          "book": "bingoal",
-          "odds": 16.0
+        "odds_corners_under95": {
+          "book": "unibet",
+          "odds": 1.74
         },
         "odds_draw": {
           "book": "bingoal",
-          "odds": 8.0
+          "odds": 8.5
+        },
+        "odds_away": {
+          "book": "bingoal",
+          "odds": 17.0
         }
       },
       "kambi_event_id": 1028238937
@@ -1988,8 +2496,8 @@
       "odds_home": 2.25,
       "odds_draw": 3.8,
       "odds_away": 2.85,
-      "odds_over25": 2.2,
-      "odds_under25": 1.59,
+      "odds_over25": 2.25,
+      "odds_under25": 1.57,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -2001,9 +2509,9 @@
         "eu": {
           "odds_home": 2.2,
           "odds_draw": 3.65,
-          "odds_away": 2.95,
-          "odds_over25": 2.2,
-          "odds_under25": 1.59,
+          "odds_away": 2.9,
+          "odds_over25": 2.25,
+          "odds_under25": 1.57,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -2046,10 +2554,10 @@
       "is_neutral": false,
       "bookmaker": "Napoleon",
       "odds_home": 1.2,
-      "odds_draw": 7.1,
+      "odds_draw": 7.3,
       "odds_away": 11.0,
-      "odds_over25": 1.87,
-      "odds_under25": 1.83,
+      "odds_over25": 1.74,
+      "odds_under25": 1.95,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -2059,11 +2567,11 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.2,
-          "odds_draw": 7.0,
-          "odds_away": 10.5,
-          "odds_over25": 1.87,
-          "odds_under25": 1.83,
+          "odds_home": 1.18,
+          "odds_draw": 7.5,
+          "odds_away": 11.0,
+          "odds_over25": 1.74,
+          "odds_under25": 1.95,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -2080,7 +2588,7 @@
         },
         "napoleon": {
           "odds_home": 1.2,
-          "odds_draw": 7.1,
+          "odds_draw": 7.3,
           "odds_away": 11.0
         }
       },
@@ -2111,10 +2619,10 @@
       "is_neutral": false,
       "bookmaker": "Napoleon",
       "odds_home": 2.87,
-      "odds_draw": 3.7,
-      "odds_away": 2.27,
-      "odds_over25": 1.61,
-      "odds_under25": 2.2,
+      "odds_draw": 3.6,
+      "odds_away": 2.32,
+      "odds_over25": 1.71,
+      "odds_under25": 2.0,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -2124,11 +2632,11 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 2.65,
-          "odds_draw": 3.55,
-          "odds_away": 2.45,
-          "odds_over25": 1.61,
-          "odds_under25": 2.2,
+          "odds_home": 2.75,
+          "odds_draw": 3.4,
+          "odds_away": 2.4,
+          "odds_over25": 1.71,
+          "odds_under25": 2.0,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -2145,8 +2653,8 @@
         },
         "napoleon": {
           "odds_home": 2.87,
-          "odds_draw": 3.7,
-          "odds_away": 2.27
+          "odds_draw": 3.6,
+          "odds_away": 2.32
         }
       },
       "price_books": {
@@ -2154,12 +2662,7 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {
-        "odds_away": {
-          "book": "bingoal",
-          "odds": 2.35
-        }
-      },
+      "better_elsewhere": {},
       "kambi_event_id": 1028061365
     },
     {
@@ -2175,11 +2678,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.75,
-      "odds_draw": 4.15,
-      "odds_away": 4.1,
-      "odds_over25": 2.15,
-      "odds_under25": 1.62,
+      "odds_home": 1.85,
+      "odds_draw": 4.0,
+      "odds_away": 3.75,
+      "odds_over25": 2.3,
+      "odds_under25": 1.56,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -2192,8 +2695,8 @@
           "odds_home": 1.8,
           "odds_draw": 4.0,
           "odds_away": 3.75,
-          "odds_over25": 2.15,
-          "odds_under25": 1.62,
+          "odds_over25": 2.3,
+          "odds_under25": 1.56,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -2209,9 +2712,9 @@
           "odds_away": 4.2
         },
         "napoleon": {
-          "odds_home": 1.75,
-          "odds_draw": 4.15,
-          "odds_away": 4.1
+          "odds_home": 1.85,
+          "odds_draw": 4.0,
+          "odds_away": 3.75
         }
       },
       "price_books": {
@@ -2219,7 +2722,12 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_away": {
+          "book": "bingoal",
+          "odds": 4.2
+        }
+      },
       "kambi_event_id": 1028061377
     },
     {
@@ -2295,51 +2803,88 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 3.15,
-      "odds_draw": 3.45,
-      "odds_away": 2.22,
-      "odds_over25": 1.87,
-      "odds_under25": 1.87,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_home": 3.05,
+      "odds_draw": 3.35,
+      "odds_away": 2.32,
+      "odds_over25": 1.92,
+      "odds_under25": 1.88,
+      "odds_btts_yes": 1.71,
+      "odds_btts_no": 2.05,
+      "odds_corners_over95": 1.57,
+      "odds_corners_under95": 2.25,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 3.15,
-          "odds_draw": 3.5,
-          "odds_away": 2.25,
-          "odds_over25": 1.87,
+          "odds_home": 2.95,
+          "odds_draw": 3.45,
+          "odds_away": 2.4,
+          "odds_over25": 1.91,
           "odds_under25": 1.87,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 3.2,
-          "odds_draw": 3.45,
-          "odds_away": 2.14
+          "odds_home": 3.05,
+          "odds_draw": 3.35,
+          "odds_away": 2.23,
+          "odds_over25": 1.79,
+          "odds_under25": 1.94,
+          "odds_btts_yes": 1.62,
+          "odds_btts_no": 2.16,
+          "odds_corners_over95": 1.62,
+          "odds_corners_under95": 2.12
         },
         "bingoal": {
-          "odds_home": 3.2,
-          "odds_draw": 3.45,
-          "odds_away": 2.14
+          "odds_home": 3.05,
+          "odds_draw": 3.35,
+          "odds_away": 2.23,
+          "odds_over25": 1.79,
+          "odds_under25": 1.94,
+          "odds_btts_yes": 1.62,
+          "odds_btts_no": 2.16,
+          "odds_corners_over95": 1.58,
+          "odds_corners_under95": 2.1
         },
         "napoleon": {
-          "odds_home": 3.15,
-          "odds_draw": 3.45,
-          "odds_away": 2.22
+          "odds_home": 3.05,
+          "odds_draw": 3.35,
+          "odds_away": 2.32,
+          "odds_over25": 1.92,
+          "odds_under25": 1.88,
+          "odds_btts_yes": 1.71,
+          "odds_btts_no": 2.05,
+          "odds_corners_over95": 1.57,
+          "odds_corners_under95": 2.25
         }
       },
       "price_books": {
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_under25": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_corners_over95": {
+          "book": "unibet",
+          "odds": 1.62
+        },
+        "odds_under25": {
+          "book": "unibet",
+          "odds": 1.94
+        },
+        "odds_btts_no": {
+          "book": "unibet",
+          "odds": 2.16
+        }
+      },
       "kambi_event_id": 1028142856
     },
     {
@@ -2355,9 +2900,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.65,
+      "odds_home": 2.72,
       "odds_draw": 3.55,
-      "odds_away": 2.42,
+      "odds_away": 2.35,
       "odds_over25": 2.3,
       "odds_under25": 1.56,
       "odds_btts_yes": null,
@@ -2369,9 +2914,9 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 2.6,
-          "odds_draw": 3.55,
-          "odds_away": 2.5,
+          "odds_home": 2.8,
+          "odds_draw": 3.6,
+          "odds_away": 2.3,
           "odds_over25": 2.3,
           "odds_under25": 1.56,
           "bookmaker": "DraftKings (ESPN)"
@@ -2379,19 +2924,19 @@
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 2.48,
-          "odds_draw": 3.65,
-          "odds_away": 2.6
+          "odds_home": 2.6,
+          "odds_draw": 3.6,
+          "odds_away": 2.48
         },
         "bingoal": {
-          "odds_home": 2.48,
-          "odds_draw": 3.65,
-          "odds_away": 2.6
+          "odds_home": 2.6,
+          "odds_draw": 3.6,
+          "odds_away": 2.48
         },
         "napoleon": {
-          "odds_home": 2.65,
+          "odds_home": 2.72,
           "odds_draw": 3.55,
-          "odds_away": 2.42
+          "odds_away": 2.35
         }
       },
       "price_books": {
@@ -2402,7 +2947,7 @@
       "better_elsewhere": {
         "odds_away": {
           "book": "unibet",
-          "odds": 2.6
+          "odds": 2.48
         }
       },
       "kambi_event_id": 1029820315
@@ -2420,9 +2965,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 3.05,
-      "odds_draw": 3.5,
-      "odds_away": 2.17,
+      "odds_home": 3.0,
+      "odds_draw": 3.45,
+      "odds_away": 2.22,
       "odds_over25": 1.74,
       "odds_under25": 1.95,
       "odds_btts_yes": null,
@@ -2454,9 +2999,9 @@
           "odds_away": 2.1
         },
         "napoleon": {
-          "odds_home": 3.05,
-          "odds_draw": 3.5,
-          "odds_away": 2.17
+          "odds_home": 3.0,
+          "odds_draw": 3.45,
+          "odds_away": 2.22
         }
       },
       "price_books": {
@@ -2480,11 +3025,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.59,
-      "odds_draw": 4.15,
-      "odds_away": 4.75,
-      "odds_over25": 1.54,
-      "odds_under25": 2.3,
+      "odds_home": 1.57,
+      "odds_draw": 4.25,
+      "odds_away": 4.9,
+      "odds_over25": 2.3,
+      "odds_under25": 1.54,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -2494,19 +3039,29 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.59,
-          "odds_draw": 4.2,
-          "odds_away": 5.0,
-          "odds_over25": 1.54,
-          "odds_under25": 2.3,
+          "odds_home": 1.54,
+          "odds_draw": 4.3,
+          "odds_away": 5.25,
+          "odds_over25": 2.3,
+          "odds_under25": 1.54,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
+        "unibet": {
+          "odds_home": 1.56,
+          "odds_draw": 3.95,
+          "odds_away": 4.7
+        },
+        "bingoal": {
+          "odds_home": 1.56,
+          "odds_draw": 3.95,
+          "odds_away": 4.7
+        },
         "napoleon": {
-          "odds_home": 1.59,
-          "odds_draw": 4.15,
-          "odds_away": 4.75
+          "odds_home": 1.57,
+          "odds_draw": 4.25,
+          "odds_away": 4.9
         }
       },
       "price_books": {
@@ -2514,7 +3069,8 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {}
+      "better_elsewhere": {},
+      "kambi_event_id": 1029656986
     },
     {
       "match_id": "ScottishChamp_Livingston_Raith_Rovers_2026-12-04",
@@ -2529,51 +3085,92 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.9,
-      "odds_draw": 3.4,
-      "odds_away": 3.75,
-      "odds_over25": 2.0,
-      "odds_under25": 1.71,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_home": 2.02,
+      "odds_draw": 3.35,
+      "odds_away": 3.45,
+      "odds_over25": 2.02,
+      "odds_under25": 1.7,
+      "odds_btts_yes": 1.82,
+      "odds_btts_no": 1.87,
+      "odds_corners_over95": 2.0,
+      "odds_corners_under95": 1.72,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.91,
-          "odds_draw": 3.4,
-          "odds_away": 3.9,
-          "odds_over25": 2.0,
-          "odds_under25": 1.71,
+          "odds_home": 2.05,
+          "odds_draw": 3.35,
+          "odds_away": 3.7,
+          "odds_over25": 2.05,
+          "odds_under25": 1.74,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.87,
-          "odds_draw": 3.4,
-          "odds_away": 3.6
+          "odds_home": 1.88,
+          "odds_draw": 3.35,
+          "odds_away": 3.6,
+          "odds_over25": 1.85,
+          "odds_under25": 1.83,
+          "odds_btts_yes": 1.71,
+          "odds_btts_no": 1.95,
+          "odds_corners_over95": 1.81,
+          "odds_corners_under95": 1.78
         },
         "bingoal": {
-          "odds_home": 1.87,
-          "odds_draw": 3.4,
-          "odds_away": 3.6
+          "odds_home": 1.88,
+          "odds_draw": 3.35,
+          "odds_away": 3.6,
+          "odds_over25": 1.85,
+          "odds_under25": 1.83,
+          "odds_btts_yes": 1.71,
+          "odds_btts_no": 1.95,
+          "odds_corners_over95": 1.71,
+          "odds_corners_under95": 1.68
         },
         "napoleon": {
-          "odds_home": 1.9,
-          "odds_draw": 3.4,
-          "odds_away": 3.75
+          "odds_home": 2.02,
+          "odds_draw": 3.35,
+          "odds_away": 3.45,
+          "odds_over25": 2.02,
+          "odds_under25": 1.7,
+          "odds_btts_yes": 1.82,
+          "odds_btts_no": 1.87,
+          "odds_corners_over95": 2.0,
+          "odds_corners_under95": 1.72
         }
       },
       "price_books": {
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_under25": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_corners_under95": {
+          "book": "unibet",
+          "odds": 1.78
+        },
+        "odds_under25": {
+          "book": "unibet",
+          "odds": 1.83
+        },
+        "odds_btts_no": {
+          "book": "unibet",
+          "odds": 1.95
+        },
+        "odds_away": {
+          "book": "unibet",
+          "odds": 3.6
+        }
+      },
       "kambi_event_id": 1028061647
     },
     {
@@ -2589,51 +3186,80 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.9,
+      "odds_home": 1.88,
       "odds_draw": 3.75,
-      "odds_away": 3.75,
-      "odds_over25": 1.67,
-      "odds_under25": 2.05,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_away": 3.9,
+      "odds_over25": 1.71,
+      "odds_under25": 2.12,
+      "odds_btts_yes": 1.63,
+      "odds_btts_no": 2.17,
+      "odds_corners_over95": 1.62,
+      "odds_corners_under95": 2.15,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.83,
-          "odds_draw": 3.8,
-          "odds_away": 3.8,
-          "odds_over25": 1.67,
-          "odds_under25": 2.05,
+          "odds_home": 1.8,
+          "odds_draw": 3.85,
+          "odds_away": 4.0,
+          "odds_over25": 1.69,
+          "odds_under25": 2.1,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.92,
-          "odds_draw": 3.7,
-          "odds_away": 3.7
+          "odds_home": 1.85,
+          "odds_draw": 3.75,
+          "odds_away": 3.9,
+          "odds_over25": 1.61,
+          "odds_under25": 2.14,
+          "odds_btts_yes": 1.56,
+          "odds_btts_no": 2.18,
+          "odds_corners_over95": 1.5,
+          "odds_corners_under95": 2.33
         },
         "bingoal": {
-          "odds_home": 1.92,
-          "odds_draw": 3.7,
-          "odds_away": 3.7
+          "odds_home": 1.85,
+          "odds_draw": 3.75,
+          "odds_away": 3.9,
+          "odds_over25": 1.61,
+          "odds_under25": 2.14,
+          "odds_btts_yes": 1.56,
+          "odds_btts_no": 2.18,
+          "odds_corners_over95": 1.4,
+          "odds_corners_under95": 2.18
         },
         "napoleon": {
-          "odds_home": 1.9,
+          "odds_home": 1.88,
           "odds_draw": 3.75,
-          "odds_away": 3.75
+          "odds_away": 3.9,
+          "odds_over25": 1.71,
+          "odds_under25": 2.12,
+          "odds_btts_yes": 1.63,
+          "odds_btts_no": 2.17,
+          "odds_corners_over95": 1.62,
+          "odds_corners_under95": 2.15
         }
       },
       "price_books": {
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_under25": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_corners_under95": {
+          "book": "unibet",
+          "odds": 2.33
+        }
+      },
       "kambi_event_id": 1028231054
     },
     {
@@ -2652,22 +3278,22 @@
       "odds_home": 2.57,
       "odds_draw": 3.6,
       "odds_away": 2.57,
-      "odds_over25": 1.61,
-      "odds_under25": 2.15,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_over25": 1.65,
+      "odds_under25": 2.22,
+      "odds_btts_yes": 1.54,
+      "odds_btts_no": 2.37,
+      "odds_corners_over95": 1.54,
+      "odds_corners_under95": 2.3,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
           "odds_home": 2.55,
-          "odds_draw": 3.45,
+          "odds_draw": 3.5,
           "odds_away": 2.6,
-          "odds_over25": 1.61,
-          "odds_under25": 2.15,
+          "odds_over25": 1.65,
+          "odds_under25": 2.2,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -2675,25 +3301,58 @@
         "unibet": {
           "odds_home": 2.5,
           "odds_draw": 3.6,
-          "odds_away": 2.55
+          "odds_away": 2.55,
+          "odds_btts_yes": 1.44,
+          "odds_btts_no": 2.45,
+          "odds_over25": 1.54,
+          "odds_under25": 2.28,
+          "odds_corners_over95": 1.61,
+          "odds_corners_under95": 2.12
         },
         "bingoal": {
           "odds_home": 2.5,
           "odds_draw": 3.6,
-          "odds_away": 2.55
+          "odds_away": 2.55,
+          "odds_btts_yes": 1.44,
+          "odds_btts_no": 2.45,
+          "odds_over25": 1.54,
+          "odds_under25": 2.28,
+          "odds_corners_over95": 1.49,
+          "odds_corners_under95": 1.98
         },
         "napoleon": {
           "odds_home": 2.57,
           "odds_draw": 3.6,
-          "odds_away": 2.57
+          "odds_away": 2.57,
+          "odds_over25": 1.65,
+          "odds_under25": 2.22,
+          "odds_btts_yes": 1.54,
+          "odds_btts_no": 2.37,
+          "odds_corners_over95": 1.54,
+          "odds_corners_under95": 2.3
         }
       },
       "price_books": {
+        "odds_under25": "napoleon",
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_corners_over95": {
+          "book": "unibet",
+          "odds": 1.61
+        },
+        "odds_btts_no": {
+          "book": "unibet",
+          "odds": 2.45
+        }
+      },
       "kambi_event_id": 1028231022
     },
     {
@@ -2709,56 +3368,75 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.95,
-      "odds_draw": 3.45,
-      "odds_away": 4.0,
-      "odds_over25": 1.91,
-      "odds_under25": 1.8,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_home": 1.87,
+      "odds_draw": 3.5,
+      "odds_away": 4.25,
+      "odds_over25": 1.95,
+      "odds_under25": 1.85,
+      "odds_btts_yes": 1.8,
+      "odds_btts_no": 1.92,
+      "odds_corners_over95": 1.78,
+      "odds_corners_under95": 1.92,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.91,
-          "odds_draw": 3.45,
-          "odds_away": 3.9,
+          "odds_home": 1.83,
+          "odds_draw": 3.6,
+          "odds_away": 4.3,
           "odds_over25": 1.91,
-          "odds_under25": 1.8,
+          "odds_under25": 1.83,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.81,
+          "odds_home": 1.82,
           "odds_draw": 3.55,
-          "odds_away": 4.25
+          "odds_away": 4.2,
+          "odds_btts_yes": 1.75,
+          "odds_btts_no": 1.9,
+          "odds_corners_over95": 1.83,
+          "odds_corners_under95": 1.76,
+          "odds_over25": 1.87,
+          "odds_under25": 1.81
         },
         "bingoal": {
-          "odds_home": 1.81,
+          "odds_home": 1.82,
           "odds_draw": 3.55,
-          "odds_away": 4.25
+          "odds_away": 4.2,
+          "odds_btts_yes": 1.75,
+          "odds_btts_no": 1.9,
+          "odds_corners_over95": 1.83,
+          "odds_corners_under95": 1.76,
+          "odds_over25": 1.87,
+          "odds_under25": 1.81
         },
         "napoleon": {
-          "odds_home": 1.95,
-          "odds_draw": 3.45,
-          "odds_away": 4.0
+          "odds_home": 1.87,
+          "odds_draw": 3.5,
+          "odds_away": 4.25,
+          "odds_over25": 1.95,
+          "odds_under25": 1.85,
+          "odds_btts_yes": 1.8,
+          "odds_btts_no": 1.92,
+          "odds_corners_over95": 1.78,
+          "odds_corners_under95": 1.92
         }
       },
       "price_books": {
+        "odds_under25": "napoleon",
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
-      "better_elsewhere": {
-        "odds_away": {
-          "book": "unibet",
-          "odds": 4.25
-        }
-      },
+      "better_elsewhere": {},
       "kambi_event_id": 1028488270
     },
     {
@@ -2777,12 +3455,12 @@
       "odds_home": 2.25,
       "odds_draw": 3.45,
       "odds_away": 3.1,
-      "odds_over25": 1.74,
-      "odds_under25": 2.0,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_over25": 1.77,
+      "odds_under25": 2.05,
+      "odds_btts_yes": 1.62,
+      "odds_btts_no": 2.2,
+      "odds_corners_over95": 1.82,
+      "odds_corners_under95": 1.87,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
@@ -2800,13 +3478,25 @@
         "napoleon": {
           "odds_home": 2.25,
           "odds_draw": 3.45,
-          "odds_away": 3.1
+          "odds_away": 3.1,
+          "odds_over25": 1.77,
+          "odds_under25": 2.05,
+          "odds_btts_yes": 1.62,
+          "odds_btts_no": 2.2,
+          "odds_corners_over95": 1.82,
+          "odds_corners_under95": 1.87
         }
       },
       "price_books": {
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_under25": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
       "better_elsewhere": {}
     },
@@ -2823,9 +3513,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.37,
-      "odds_draw": 3.25,
-      "odds_away": 3.05,
+      "odds_home": 2.57,
+      "odds_draw": 3.15,
+      "odds_away": 2.85,
       "odds_over25": 2.15,
       "odds_under25": 1.62,
       "odds_btts_yes": null,
@@ -2837,9 +3527,9 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 2.35,
-          "odds_draw": 3.25,
-          "odds_away": 2.95,
+          "odds_home": 2.5,
+          "odds_draw": 3.2,
+          "odds_away": 2.8,
           "odds_over25": 2.15,
           "odds_under25": 1.62,
           "bookmaker": "DraftKings (ESPN)"
@@ -2847,19 +3537,19 @@
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 2.23,
+          "odds_home": 2.33,
           "odds_draw": 2.95,
-          "odds_away": 3.1
+          "odds_away": 2.95
         },
         "bingoal": {
-          "odds_home": 2.25,
-          "odds_draw": 3.0,
-          "odds_away": 3.15
+          "odds_home": 2.4,
+          "odds_draw": 3.05,
+          "odds_away": 3.1
         },
         "napoleon": {
-          "odds_home": 2.37,
-          "odds_draw": 3.25,
-          "odds_away": 3.05
+          "odds_home": 2.57,
+          "odds_draw": 3.15,
+          "odds_away": 2.85
         }
       },
       "price_books": {
@@ -2870,7 +3560,7 @@
       "better_elsewhere": {
         "odds_away": {
           "book": "bingoal",
-          "odds": 3.15
+          "odds": 3.1
         }
       },
       "kambi_event_id": 1028208890
@@ -3011,21 +3701,21 @@
       "odds_home": 2.22,
       "odds_draw": 3.35,
       "odds_away": 3.2,
-      "odds_over25": 1.77,
-      "odds_under25": 1.95,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_over25": 1.87,
+      "odds_under25": 1.92,
+      "odds_btts_yes": 1.68,
+      "odds_btts_no": 2.07,
+      "odds_corners_over95": 1.92,
+      "odds_corners_under95": 1.78,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 2.25,
-          "odds_draw": 3.4,
-          "odds_away": 3.05,
-          "odds_over25": 1.77,
+          "odds_home": 2.2,
+          "odds_draw": 3.45,
+          "odds_away": 3.15,
+          "odds_over25": 1.8,
           "odds_under25": 1.95,
           "bookmaker": "DraftKings (ESPN)"
         }
@@ -3034,25 +3724,58 @@
         "unibet": {
           "odds_home": 2.2,
           "odds_draw": 3.35,
-          "odds_away": 3.1
+          "odds_away": 3.1,
+          "odds_btts_yes": 1.72,
+          "odds_btts_no": 1.93,
+          "odds_over25": 1.93,
+          "odds_under25": 1.76,
+          "odds_corners_over95": 1.63,
+          "odds_corners_under95": 1.98
         },
         "bingoal": {
           "odds_home": 2.2,
           "odds_draw": 3.35,
-          "odds_away": 3.1
+          "odds_away": 3.1,
+          "odds_btts_yes": 1.72,
+          "odds_btts_no": 1.93,
+          "odds_over25": 1.93,
+          "odds_under25": 1.76,
+          "odds_corners_over95": 1.63,
+          "odds_corners_under95": 1.98
         },
         "napoleon": {
           "odds_home": 2.22,
           "odds_draw": 3.35,
-          "odds_away": 3.2
+          "odds_away": 3.2,
+          "odds_over25": 1.87,
+          "odds_under25": 1.92,
+          "odds_btts_yes": 1.68,
+          "odds_btts_no": 2.07,
+          "odds_corners_over95": 1.92,
+          "odds_corners_under95": 1.78
         }
       },
       "price_books": {
+        "odds_under25": "napoleon",
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_over25": {
+          "book": "unibet",
+          "odds": 1.93
+        },
+        "odds_corners_under95": {
+          "book": "unibet",
+          "odds": 1.98
+        }
+      },
       "kambi_event_id": 1027974477
     },
     {
@@ -3068,25 +3791,25 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.35,
-      "odds_draw": 3.25,
-      "odds_away": 3.1,
-      "odds_over25": 2.15,
-      "odds_under25": 1.62,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_home": 2.3,
+      "odds_draw": 3.2,
+      "odds_away": 3.2,
+      "odds_over25": 2.22,
+      "odds_under25": 1.66,
+      "odds_btts_yes": 1.9,
+      "odds_btts_no": 1.82,
+      "odds_corners_over95": 2.25,
+      "odds_corners_under95": 1.57,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 2.3,
+          "odds_home": 2.25,
           "odds_draw": 3.3,
-          "odds_away": 3.05,
+          "odds_away": 3.2,
           "odds_over25": 2.15,
-          "odds_under25": 1.62,
+          "odds_under25": 1.65,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -3094,23 +3817,47 @@
         "unibet": {
           "odds_home": 2.43,
           "odds_draw": 3.15,
-          "odds_away": 2.95
+          "odds_away": 2.95,
+          "odds_btts_yes": 1.83,
+          "odds_btts_no": 1.81,
+          "odds_over25": 2.15,
+          "odds_under25": 1.61,
+          "odds_corners_over95": 2.04,
+          "odds_corners_under95": 1.6
         },
         "bingoal": {
           "odds_home": 2.43,
           "odds_draw": 3.15,
-          "odds_away": 2.95
+          "odds_away": 2.95,
+          "odds_btts_yes": 1.83,
+          "odds_btts_no": 1.81,
+          "odds_over25": 2.15,
+          "odds_under25": 1.61,
+          "odds_corners_over95": 2.04,
+          "odds_corners_under95": 1.6
         },
         "napoleon": {
-          "odds_home": 2.35,
-          "odds_draw": 3.25,
-          "odds_away": 3.1
+          "odds_home": 2.3,
+          "odds_draw": 3.2,
+          "odds_away": 3.2,
+          "odds_over25": 2.22,
+          "odds_under25": 1.66,
+          "odds_btts_yes": 1.9,
+          "odds_btts_no": 1.82,
+          "odds_corners_over95": 2.25,
+          "odds_corners_under95": 1.57
         }
       },
       "price_books": {
+        "odds_under25": "napoleon",
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
       "better_elsewhere": {
         "odds_home": {
@@ -3136,19 +3883,19 @@
       "odds_home": 3.2,
       "odds_draw": 3.3,
       "odds_away": 2.25,
-      "odds_over25": 1.8,
-      "odds_under25": 1.91,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_over25": 1.85,
+      "odds_under25": 1.95,
+      "odds_btts_yes": 1.65,
+      "odds_btts_no": 2.15,
+      "odds_corners_over95": 1.9,
+      "odds_corners_under95": 1.8,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 3.05,
-          "odds_draw": 3.4,
+          "odds_home": 3.1,
+          "odds_draw": 3.45,
           "odds_away": 2.25,
           "odds_over25": 1.8,
           "odds_under25": 1.91,
@@ -3159,23 +3906,47 @@
         "unibet": {
           "odds_home": 3.05,
           "odds_draw": 3.45,
-          "odds_away": 2.2
+          "odds_away": 2.2,
+          "odds_corners_over95": 1.81,
+          "odds_corners_under95": 1.78,
+          "odds_over25": 1.7,
+          "odds_under25": 2.0,
+          "odds_btts_yes": 1.56,
+          "odds_btts_no": 2.18
         },
         "bingoal": {
           "odds_home": 3.05,
           "odds_draw": 3.45,
-          "odds_away": 2.2
+          "odds_away": 2.2,
+          "odds_corners_over95": 1.81,
+          "odds_corners_under95": 1.78,
+          "odds_over25": 1.7,
+          "odds_under25": 2.0,
+          "odds_btts_yes": 1.56,
+          "odds_btts_no": 2.18
         },
         "napoleon": {
           "odds_home": 3.2,
           "odds_draw": 3.3,
-          "odds_away": 2.25
+          "odds_away": 2.25,
+          "odds_over25": 1.85,
+          "odds_under25": 1.95,
+          "odds_btts_yes": 1.65,
+          "odds_btts_no": 2.15,
+          "odds_corners_over95": 1.9,
+          "odds_corners_under95": 1.8
         }
       },
       "price_books": {
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_under25": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
       "better_elsewhere": {
         "odds_draw": {
@@ -3198,23 +3969,23 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.88,
+      "odds_home": 1.9,
       "odds_draw": 3.6,
-      "odds_away": 4.0,
-      "odds_over25": 1.74,
-      "odds_under25": 2.0,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_away": 3.9,
+      "odds_over25": 1.76,
+      "odds_under25": 2.05,
+      "odds_btts_yes": 1.66,
+      "odds_btts_no": 2.12,
+      "odds_corners_over95": 2.05,
+      "odds_corners_under95": 1.67,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.83,
+          "odds_home": 1.91,
           "odds_draw": 3.7,
-          "odds_away": 4.0,
+          "odds_away": 3.85,
           "odds_over25": 1.74,
           "odds_under25": 2.0,
           "bookmaker": "DraftKings (ESPN)"
@@ -3224,25 +3995,54 @@
         "unibet": {
           "odds_home": 1.89,
           "odds_draw": 3.5,
-          "odds_away": 3.85
+          "odds_away": 3.85,
+          "odds_over25": 1.81,
+          "odds_under25": 1.87,
+          "odds_btts_yes": 1.68,
+          "odds_btts_no": 2.0,
+          "odds_corners_over95": 2.14,
+          "odds_corners_under95": 1.55
         },
         "bingoal": {
           "odds_home": 1.89,
           "odds_draw": 3.5,
-          "odds_away": 3.85
+          "odds_away": 3.85,
+          "odds_over25": 1.81,
+          "odds_under25": 1.87,
+          "odds_btts_yes": 1.68,
+          "odds_btts_no": 2.0,
+          "odds_corners_over95": 2.14,
+          "odds_corners_under95": 1.55
         },
         "napoleon": {
-          "odds_home": 1.88,
+          "odds_home": 1.9,
           "odds_draw": 3.6,
-          "odds_away": 4.0
+          "odds_away": 3.9,
+          "odds_over25": 1.76,
+          "odds_under25": 2.05,
+          "odds_btts_yes": 1.66,
+          "odds_btts_no": 2.12,
+          "odds_corners_over95": 2.05,
+          "odds_corners_under95": 1.67
         }
       },
       "price_books": {
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_under25": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_corners_over95": {
+          "book": "unibet",
+          "odds": 2.14
+        }
+      },
       "kambi_event_id": 1027974471
     },
     {
@@ -3261,21 +4061,21 @@
       "odds_home": 3.2,
       "odds_draw": 3.4,
       "odds_away": 2.22,
-      "odds_over25": 1.83,
-      "odds_under25": 1.87,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_over25": 1.9,
+      "odds_under25": 1.9,
+      "odds_btts_yes": 1.71,
+      "odds_btts_no": 2.05,
+      "odds_corners_over95": 1.88,
+      "odds_corners_under95": 1.8,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 3.25,
-          "odds_draw": 3.45,
-          "odds_away": 2.1,
-          "odds_over25": 1.83,
+          "odds_home": 3.3,
+          "odds_draw": 3.5,
+          "odds_away": 2.15,
+          "odds_over25": 1.87,
           "odds_under25": 1.87,
           "bookmaker": "DraftKings (ESPN)"
         }
@@ -3284,25 +4084,54 @@
         "unibet": {
           "odds_home": 3.2,
           "odds_draw": 3.35,
-          "odds_away": 2.16
+          "odds_away": 2.17,
+          "odds_btts_yes": 1.66,
+          "odds_btts_no": 2.02,
+          "odds_over25": 1.84,
+          "odds_under25": 1.84,
+          "odds_corners_over95": 1.96,
+          "odds_corners_under95": 1.66
         },
         "bingoal": {
           "odds_home": 3.2,
           "odds_draw": 3.35,
-          "odds_away": 2.16
+          "odds_away": 2.17,
+          "odds_btts_yes": 1.66,
+          "odds_btts_no": 2.02,
+          "odds_over25": 1.84,
+          "odds_under25": 1.84,
+          "odds_corners_over95": 1.96,
+          "odds_corners_under95": 1.66
         },
         "napoleon": {
           "odds_home": 3.2,
           "odds_draw": 3.4,
-          "odds_away": 2.22
+          "odds_away": 2.22,
+          "odds_over25": 1.9,
+          "odds_under25": 1.9,
+          "odds_btts_yes": 1.71,
+          "odds_btts_no": 2.05,
+          "odds_corners_over95": 1.88,
+          "odds_corners_under95": 1.8
         }
       },
       "price_books": {
+        "odds_under25": "napoleon",
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_corners_over95": {
+          "book": "unibet",
+          "odds": 1.96
+        }
+      },
       "kambi_event_id": 1027974459
     },
     {
@@ -3321,21 +4150,21 @@
       "odds_home": 2.65,
       "odds_draw": 3.3,
       "odds_away": 2.67,
-      "odds_over25": 1.87,
-      "odds_under25": 1.83,
-      "odds_btts_yes": null,
-      "odds_btts_no": null,
-      "odds_corners_over95": null,
-      "odds_corners_under95": null,
+      "odds_over25": 1.95,
+      "odds_under25": 1.85,
+      "odds_btts_yes": 1.71,
+      "odds_btts_no": 2.05,
+      "odds_corners_over95": 1.78,
+      "odds_corners_under95": 1.9,
       "odds_cards_over35": null,
       "odds_cards_under35": null,
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
           "odds_home": 2.6,
-          "odds_draw": 3.3,
+          "odds_draw": 3.35,
           "odds_away": 2.65,
-          "odds_over25": 1.87,
+          "odds_over25": 1.91,
           "odds_under25": 1.83,
           "bookmaker": "DraftKings (ESPN)"
         }
@@ -3344,25 +4173,54 @@
         "unibet": {
           "odds_home": 2.45,
           "odds_draw": 3.3,
-          "odds_away": 2.75
+          "odds_away": 2.75,
+          "odds_corners_over95": 1.85,
+          "odds_corners_under95": 1.74,
+          "odds_over25": 1.85,
+          "odds_under25": 1.83,
+          "odds_btts_yes": 1.65,
+          "odds_btts_no": 2.04
         },
         "bingoal": {
           "odds_home": 2.45,
           "odds_draw": 3.3,
-          "odds_away": 2.75
+          "odds_away": 2.75,
+          "odds_corners_over95": 1.85,
+          "odds_corners_under95": 1.74,
+          "odds_over25": 1.85,
+          "odds_under25": 1.83,
+          "odds_btts_yes": 1.65,
+          "odds_btts_no": 2.04
         },
         "napoleon": {
           "odds_home": 2.65,
           "odds_draw": 3.3,
-          "odds_away": 2.67
+          "odds_away": 2.67,
+          "odds_over25": 1.95,
+          "odds_under25": 1.85,
+          "odds_btts_yes": 1.71,
+          "odds_btts_no": 2.05,
+          "odds_corners_over95": 1.78,
+          "odds_corners_under95": 1.9
         }
       },
       "price_books": {
+        "odds_over25": "napoleon",
+        "odds_btts_yes": "napoleon",
+        "odds_corners_over95": "napoleon",
         "odds_home": "napoleon",
-        "odds_away": "napoleon",
-        "odds_draw": "napoleon"
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_under25": "napoleon",
+        "odds_btts_no": "napoleon",
+        "odds_away": "napoleon"
       },
-      "better_elsewhere": {},
+      "better_elsewhere": {
+        "odds_corners_over95": {
+          "book": "unibet",
+          "odds": 1.85
+        }
+      },
       "kambi_event_id": 1027974460
     },
     {
@@ -3378,13 +4236,13 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.34,
-      "odds_draw": 5.6,
-      "odds_away": 6.8,
+      "odds_home": 1.35,
+      "odds_draw": 5.45,
+      "odds_away": 6.7,
       "odds_over25": 1.35,
       "odds_under25": 3.2,
-      "odds_btts_yes": 1.57,
-      "odds_btts_no": 2.3,
+      "odds_btts_yes": 1.56,
+      "odds_btts_no": 2.32,
       "odds_corners_over95": 1.65,
       "odds_corners_under95": 2.1,
       "odds_cards_over35": null,
@@ -3394,8 +4252,8 @@
         "eu": {
           "odds_home": 1.36,
           "odds_draw": 5.5,
-          "odds_away": 6.5,
-          "odds_over25": 1.77,
+          "odds_away": 7.0,
+          "odds_over25": 1.83,
           "odds_under25": 1.91,
           "bookmaker": "DraftKings (ESPN)"
         }
@@ -3424,26 +4282,26 @@
           "odds_corners_under95": 2.0
         },
         "napoleon": {
-          "odds_home": 1.34,
-          "odds_draw": 5.6,
-          "odds_away": 6.8,
+          "odds_home": 1.35,
+          "odds_draw": 5.45,
+          "odds_away": 6.7,
           "odds_over25": 1.35,
           "odds_under25": 3.2,
-          "odds_btts_yes": 1.57,
-          "odds_btts_no": 2.3,
+          "odds_btts_yes": 1.56,
+          "odds_btts_no": 2.32,
           "odds_corners_over95": 1.65,
           "odds_corners_under95": 2.1
         }
       },
       "price_books": {
-        "odds_btts_no": "napoleon",
-        "odds_over25": "napoleon",
-        "odds_home": "napoleon",
-        "odds_draw": "napoleon",
         "odds_under25": "napoleon",
-        "odds_corners_under95": "napoleon",
+        "odds_over25": "napoleon",
         "odds_btts_yes": "napoleon",
         "odds_corners_over95": "napoleon",
+        "odds_home": "napoleon",
+        "odds_corners_under95": "napoleon",
+        "odds_draw": "napoleon",
+        "odds_btts_no": "napoleon",
         "odds_away": "napoleon"
       },
       "better_elsewhere": {
@@ -3513,9 +4371,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.57,
+      "odds_home": 2.6,
       "odds_draw": 3.75,
-      "odds_away": 2.5,
+      "odds_away": 2.47,
       "odds_over25": 1.91,
       "odds_under25": 1.87,
       "odds_btts_yes": null,
@@ -3547,9 +4405,9 @@
           "odds_away": 2.38
         },
         "napoleon": {
-          "odds_home": 2.57,
+          "odds_home": 2.6,
           "odds_draw": 3.75,
-          "odds_away": 2.5
+          "odds_away": 2.47
         }
       },
       "price_books": {
@@ -3838,9 +4696,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.83,
-      "odds_draw": 4.4,
-      "odds_away": 3.55,
+      "odds_home": 1.87,
+      "odds_draw": 4.35,
+      "odds_away": 3.4,
       "odds_over25": 2.25,
       "odds_under25": 1.61,
       "odds_btts_yes": null,
@@ -3852,9 +4710,9 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.77,
+          "odds_home": 1.83,
           "odds_draw": 4.5,
-          "odds_away": 3.65,
+          "odds_away": 3.45,
           "odds_over25": 2.25,
           "odds_under25": 1.61,
           "bookmaker": "DraftKings (ESPN)"
@@ -3862,19 +4720,19 @@
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.75,
+          "odds_home": 1.82,
           "odds_draw": 4.9,
-          "odds_away": 4.0
+          "odds_away": 3.75
         },
         "bingoal": {
-          "odds_home": 1.72,
+          "odds_home": 1.78,
           "odds_draw": 4.7,
-          "odds_away": 3.9
+          "odds_away": 3.65
         },
         "napoleon": {
-          "odds_home": 1.83,
-          "odds_draw": 4.4,
-          "odds_away": 3.55
+          "odds_home": 1.87,
+          "odds_draw": 4.35,
+          "odds_away": 3.4
         }
       },
       "price_books": {
@@ -3885,7 +4743,7 @@
       "better_elsewhere": {
         "odds_away": {
           "book": "unibet",
-          "odds": 4.0
+          "odds": 3.75
         },
         "odds_draw": {
           "book": "unibet",
@@ -3921,9 +4779,9 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.15,
+          "odds_home": 1.17,
           "odds_draw": 8.5,
-          "odds_away": 13.0,
+          "odds_away": 12.0,
           "odds_over25": 1.65,
           "odds_under25": 2.2,
           "bookmaker": "DraftKings (ESPN)"
@@ -3932,8 +4790,8 @@
       "belgian_books": {
         "unibet": {
           "odds_home": 1.19,
-          "odds_draw": 8.5,
-          "odds_away": 15.0
+          "odds_draw": 8.0,
+          "odds_away": 16.0
         },
         "bingoal": {
           "odds_home": 1.18,
@@ -3954,11 +4812,7 @@
       "better_elsewhere": {
         "odds_away": {
           "book": "unibet",
-          "odds": 15.0
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 8.5
+          "odds": 16.0
         }
       },
       "kambi_event_id": 1028943192
@@ -3976,9 +4830,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.95,
-      "odds_draw": 4.15,
-      "odds_away": 3.3,
+      "odds_home": 2.02,
+      "odds_draw": 4.1,
+      "odds_away": 3.15,
       "odds_over25": 1.83,
       "odds_under25": 1.91,
       "odds_btts_yes": null,
@@ -3990,9 +4844,9 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.95,
-          "odds_draw": 4.2,
-          "odds_away": 3.25,
+          "odds_home": 2.0,
+          "odds_draw": 4.1,
+          "odds_away": 3.15,
           "odds_over25": 1.83,
           "odds_under25": 1.91,
           "bookmaker": "DraftKings (ESPN)"
@@ -4010,9 +4864,9 @@
           "odds_away": 3.4
         },
         "napoleon": {
-          "odds_home": 1.95,
-          "odds_draw": 4.15,
-          "odds_away": 3.3
+          "odds_home": 2.02,
+          "odds_draw": 4.1,
+          "odds_away": 3.15
         }
       },
       "price_books": {
@@ -4024,6 +4878,10 @@
         "odds_away": {
           "book": "unibet",
           "odds": 3.5
+        },
+        "odds_draw": {
+          "book": "unibet",
+          "odds": 4.25
         }
       },
       "kambi_event_id": 1028943194
@@ -4110,9 +4968,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.57,
-      "odds_draw": 3.45,
-      "odds_away": 2.42,
+      "odds_home": 2.62,
+      "odds_draw": 3.65,
+      "odds_away": 2.5,
       "odds_over25": 2.25,
       "odds_under25": 1.61,
       "odds_btts_yes": null,
@@ -4144,9 +5002,9 @@
           "odds_away": 2.65
         },
         "napoleon": {
-          "odds_home": 2.57,
-          "odds_draw": 3.45,
-          "odds_away": 2.42
+          "odds_home": 2.62,
+          "odds_draw": 3.65,
+          "odds_away": 2.5
         }
       },
       "price_books": {
@@ -4158,10 +5016,6 @@
         "odds_away": {
           "book": "unibet",
           "odds": 2.65
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 3.65
         }
       },
       "kambi_event_id": 1028946568
@@ -4179,11 +5033,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 5.6,
-      "odds_draw": 5.1,
-      "odds_away": 1.38,
-      "odds_over25": 1.95,
-      "odds_under25": 1.8,
+      "odds_home": 6.0,
+      "odds_draw": 5.4,
+      "odds_away": 1.41,
+      "odds_over25": 2.0,
+      "odds_under25": 1.77,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -4194,10 +5048,10 @@
       "reference_odds": {
         "eu": {
           "odds_home": 6.0,
-          "odds_draw": 5.5,
+          "odds_draw": 5.25,
           "odds_away": 1.4,
-          "odds_over25": 1.95,
-          "odds_under25": 1.8,
+          "odds_over25": 2.0,
+          "odds_under25": 1.77,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -4213,9 +5067,9 @@
           "odds_away": 1.36
         },
         "napoleon": {
-          "odds_home": 5.6,
-          "odds_draw": 5.1,
-          "odds_away": 1.38
+          "odds_home": 6.0,
+          "odds_draw": 5.4,
+          "odds_away": 1.41
         }
       },
       "price_books": {
@@ -4248,9 +5102,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.43,
-      "odds_draw": 4.45,
-      "odds_away": 5.6,
+      "odds_home": 1.46,
+      "odds_draw": 4.7,
+      "odds_away": 6.0,
       "odds_over25": 2.2,
       "odds_under25": 1.62,
       "odds_btts_yes": null,
@@ -4282,9 +5136,9 @@
           "odds_away": 6.5
         },
         "napoleon": {
-          "odds_home": 1.43,
-          "odds_draw": 4.45,
-          "odds_away": 5.6
+          "odds_home": 1.46,
+          "odds_draw": 4.7,
+          "odds_away": 6.0
         }
       },
       "price_books": {
@@ -4317,9 +5171,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 6.9,
-      "odds_draw": 5.4,
-      "odds_away": 1.29,
+      "odds_home": 7.6,
+      "odds_draw": 5.8,
+      "odds_away": 1.32,
       "odds_over25": 2.1,
       "odds_under25": 1.71,
       "odds_btts_yes": null,
@@ -4351,9 +5205,9 @@
           "odds_away": 1.33
         },
         "napoleon": {
-          "odds_home": 6.9,
-          "odds_draw": 5.4,
-          "odds_away": 1.29
+          "odds_home": 7.6,
+          "odds_draw": 5.8,
+          "odds_away": 1.32
         }
       },
       "price_books": {
@@ -4365,14 +5219,6 @@
         "odds_home": {
           "book": "unibet",
           "odds": 8.0
-        },
-        "odds_away": {
-          "book": "unibet",
-          "odds": 1.34
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 5.6
         }
       },
       "kambi_event_id": 1028946561
@@ -4390,9 +5236,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 4.25,
-      "odds_draw": 4.0,
-      "odds_away": 1.63,
+      "odds_home": 4.5,
+      "odds_draw": 4.25,
+      "odds_away": 1.67,
       "odds_over25": 2.35,
       "odds_under25": 1.56,
       "odds_btts_yes": null,
@@ -4424,9 +5270,9 @@
           "odds_away": 1.61
         },
         "napoleon": {
-          "odds_home": 4.25,
-          "odds_draw": 4.0,
-          "odds_away": 1.63
+          "odds_home": 4.5,
+          "odds_draw": 4.25,
+          "odds_away": 1.67
         }
       },
       "price_books": {
@@ -4459,11 +5305,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.32,
-      "odds_draw": 3.25,
-      "odds_away": 2.8,
+      "odds_home": 2.4,
+      "odds_draw": 3.4,
+      "odds_away": 2.9,
       "odds_over25": 1.95,
-      "odds_under25": 1.83,
+      "odds_under25": 1.8,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -4473,11 +5319,11 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 2.4,
+          "odds_home": 2.45,
           "odds_draw": 3.35,
-          "odds_away": 2.9,
+          "odds_away": 2.85,
           "odds_over25": 1.95,
-          "odds_under25": 1.83,
+          "odds_under25": 1.8,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -4493,9 +5339,9 @@
           "odds_away": 2.9
         },
         "napoleon": {
-          "odds_home": 2.32,
-          "odds_draw": 3.25,
-          "odds_away": 2.8
+          "odds_home": 2.4,
+          "odds_draw": 3.4,
+          "odds_away": 2.9
         }
       },
       "price_books": {
@@ -4503,20 +5349,7 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {
-        "odds_home": {
-          "book": "unibet",
-          "odds": 2.43
-        },
-        "odds_away": {
-          "book": "unibet",
-          "odds": 2.9
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 3.35
-        }
-      },
+      "better_elsewhere": {},
       "kambi_event_id": 1028946567
     },
     {
@@ -4532,9 +5365,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 5.15,
-      "odds_draw": 3.9,
-      "odds_away": 1.54,
+      "odds_home": 5.6,
+      "odds_draw": 4.15,
+      "odds_away": 1.56,
       "odds_over25": 1.67,
       "odds_under25": 2.15,
       "odds_btts_yes": null,
@@ -4566,9 +5399,9 @@
           "odds_away": 1.61
         },
         "napoleon": {
-          "odds_home": 5.15,
-          "odds_draw": 3.9,
-          "odds_away": 1.54
+          "odds_home": 5.6,
+          "odds_draw": 4.15,
+          "odds_away": 1.56
         }
       },
       "price_books": {
@@ -4580,10 +5413,6 @@
         "odds_away": {
           "book": "unibet",
           "odds": 1.61
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 4.1
         }
       },
       "kambi_event_id": 1028946528
@@ -4601,9 +5430,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.92,
-      "odds_draw": 3.45,
-      "odds_away": 2.15,
+      "odds_home": 3.05,
+      "odds_draw": 3.6,
+      "odds_away": 2.2,
       "odds_over25": 1.57,
       "odds_under25": 2.35,
       "odds_btts_yes": null,
@@ -4635,9 +5464,9 @@
           "odds_away": 2.12
         },
         "napoleon": {
-          "odds_home": 2.92,
-          "odds_draw": 3.45,
-          "odds_away": 2.15
+          "odds_home": 3.05,
+          "odds_draw": 3.6,
+          "odds_away": 2.2
         }
       },
       "price_books": {
@@ -4670,9 +5499,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.7,
-      "odds_draw": 3.75,
-      "odds_away": 4.15,
+      "odds_home": 1.74,
+      "odds_draw": 3.9,
+      "odds_away": 4.35,
       "odds_over25": 1.65,
       "odds_under25": 2.2,
       "odds_btts_yes": null,
@@ -4704,9 +5533,9 @@
           "odds_away": 4.1
         },
         "napoleon": {
-          "odds_home": 1.7,
-          "odds_draw": 3.75,
-          "odds_away": 4.15
+          "odds_home": 1.74,
+          "odds_draw": 3.9,
+          "odds_away": 4.35
         }
       },
       "price_books": {
@@ -4718,10 +5547,6 @@
         "odds_home": {
           "book": "unibet",
           "odds": 1.81
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 3.9
         }
       },
       "kambi_event_id": 1028946545
@@ -4739,9 +5564,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.8,
-      "odds_draw": 3.45,
-      "odds_away": 4.0,
+      "odds_home": 1.82,
+      "odds_draw": 3.65,
+      "odds_away": 4.3,
       "odds_over25": 1.83,
       "odds_under25": 1.91,
       "odds_btts_yes": null,
@@ -4753,9 +5578,9 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.87,
-          "odds_draw": 3.65,
-          "odds_away": 4.0,
+          "odds_home": 1.83,
+          "odds_draw": 3.7,
+          "odds_away": 4.2,
           "odds_over25": 1.83,
           "odds_under25": 1.91,
           "bookmaker": "DraftKings (ESPN)"
@@ -4773,9 +5598,9 @@
           "odds_away": 3.75
         },
         "napoleon": {
-          "odds_home": 1.8,
-          "odds_draw": 3.45,
-          "odds_away": 4.0
+          "odds_home": 1.82,
+          "odds_draw": 3.65,
+          "odds_away": 4.3
         }
       },
       "price_books": {
@@ -4787,10 +5612,6 @@
         "odds_home": {
           "book": "unibet",
           "odds": 1.92
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 3.75
         }
       },
       "kambi_event_id": 1028946547
@@ -4808,9 +5629,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.18,
-      "odds_draw": 6.7,
-      "odds_away": 9.3,
+      "odds_home": 1.2,
+      "odds_draw": 7.3,
+      "odds_away": 11.0,
       "odds_over25": 1.91,
       "odds_under25": 1.87,
       "odds_btts_yes": null,
@@ -4842,9 +5663,9 @@
           "odds_away": 14.0
         },
         "napoleon": {
-          "odds_home": 1.18,
-          "odds_draw": 6.7,
-          "odds_away": 9.3
+          "odds_home": 1.2,
+          "odds_draw": 7.3,
+          "odds_away": 11.0
         }
       },
       "price_books": {
@@ -4856,10 +5677,6 @@
         "odds_away": {
           "book": "unibet",
           "odds": 15.0
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 7.5
         }
       },
       "kambi_event_id": 1028946549
@@ -4877,9 +5694,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.53,
-      "odds_draw": 4.25,
-      "odds_away": 4.7,
+      "odds_home": 1.57,
+      "odds_draw": 4.5,
+      "odds_away": 5.0,
       "odds_over25": 2.05,
       "odds_under25": 1.74,
       "odds_btts_yes": null,
@@ -4911,9 +5728,9 @@
           "odds_away": 5.3
         },
         "napoleon": {
-          "odds_home": 1.53,
-          "odds_draw": 4.25,
-          "odds_away": 4.7
+          "odds_home": 1.57,
+          "odds_draw": 4.5,
+          "odds_away": 5.0
         }
       },
       "price_books": {
@@ -4946,9 +5763,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.1,
-      "odds_draw": 8.3,
-      "odds_away": 14.0,
+      "odds_home": 1.12,
+      "odds_draw": 9.3,
+      "odds_away": 16.0,
       "odds_over25": 1.65,
       "odds_under25": 2.2,
       "odds_btts_yes": null,
@@ -4980,9 +5797,9 @@
           "odds_away": 17.0
         },
         "napoleon": {
-          "odds_home": 1.1,
-          "odds_draw": 8.3,
-          "odds_away": 14.0
+          "odds_home": 1.12,
+          "odds_draw": 9.3,
+          "odds_away": 16.0
         }
       },
       "price_books": {
@@ -4991,17 +5808,9 @@
         "odds_draw": "napoleon"
       },
       "better_elsewhere": {
-        "odds_home": {
-          "book": "unibet",
-          "odds": 1.14
-        },
         "odds_away": {
           "book": "unibet",
           "odds": 17.0
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 9.0
         }
       },
       "kambi_event_id": 1028946542
@@ -5019,9 +5828,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.65,
-      "odds_draw": 3.3,
-      "odds_away": 2.4,
+      "odds_home": 2.72,
+      "odds_draw": 3.45,
+      "odds_away": 2.5,
       "odds_over25": 1.71,
       "odds_under25": 2.1,
       "odds_btts_yes": null,
@@ -5053,9 +5862,9 @@
           "odds_away": 2.63
         },
         "napoleon": {
-          "odds_home": 2.65,
-          "odds_draw": 3.3,
-          "odds_away": 2.4
+          "odds_home": 2.72,
+          "odds_draw": 3.45,
+          "odds_away": 2.5
         }
       },
       "price_books": {
@@ -5067,10 +5876,6 @@
         "odds_away": {
           "book": "unibet",
           "odds": 2.63
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 3.55
         }
       },
       "kambi_event_id": 1028946557
@@ -5088,9 +5893,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.68,
-      "odds_draw": 3.55,
-      "odds_away": 4.5,
+      "odds_home": 1.72,
+      "odds_draw": 3.75,
+      "odds_away": 4.8,
       "odds_over25": 1.83,
       "odds_under25": 1.91,
       "odds_btts_yes": null,
@@ -5112,9 +5917,9 @@
       },
       "belgian_books": {
         "napoleon": {
-          "odds_home": 1.68,
-          "odds_draw": 3.55,
-          "odds_away": 4.5
+          "odds_home": 1.72,
+          "odds_draw": 3.75,
+          "odds_away": 4.8
         }
       },
       "price_books": {
@@ -5137,10 +5942,10 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.12,
-      "odds_draw": 3.3,
-      "odds_away": 3.1,
-      "odds_over25": 1.77,
+      "odds_home": 2.17,
+      "odds_draw": 3.45,
+      "odds_away": 3.25,
+      "odds_over25": 1.8,
       "odds_under25": 2.0,
       "odds_btts_yes": null,
       "odds_btts_no": null,
@@ -5154,7 +5959,7 @@
           "odds_home": 2.15,
           "odds_draw": 3.5,
           "odds_away": 3.2,
-          "odds_over25": 1.77,
+          "odds_over25": 1.8,
           "odds_under25": 2.0,
           "bookmaker": "DraftKings (ESPN)"
         }
@@ -5171,9 +5976,9 @@
           "odds_away": 3.35
         },
         "napoleon": {
-          "odds_home": 2.12,
-          "odds_draw": 3.3,
-          "odds_away": 3.1
+          "odds_home": 2.17,
+          "odds_draw": 3.45,
+          "odds_away": 3.25
         }
       },
       "price_books": {
@@ -5206,9 +6011,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.95,
-      "odds_draw": 3.7,
-      "odds_away": 3.2,
+      "odds_home": 2.0,
+      "odds_draw": 3.9,
+      "odds_away": 3.35,
       "odds_over25": 2.3,
       "odds_under25": 1.59,
       "odds_btts_yes": null,
@@ -5220,9 +6025,9 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.95,
-          "odds_draw": 3.95,
-          "odds_away": 3.35,
+          "odds_home": 2.0,
+          "odds_draw": 3.85,
+          "odds_away": 3.3,
           "odds_over25": 2.3,
           "odds_under25": 1.59,
           "bookmaker": "DraftKings (ESPN)"
@@ -5240,9 +6045,9 @@
           "odds_away": 3.4
         },
         "napoleon": {
-          "odds_home": 1.95,
-          "odds_draw": 3.7,
-          "odds_away": 3.2
+          "odds_home": 2.0,
+          "odds_draw": 3.9,
+          "odds_away": 3.35
         }
       },
       "price_books": {
@@ -5275,9 +6080,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.19,
-      "odds_draw": 5.35,
-      "odds_away": 13.0,
+      "odds_home": 1.22,
+      "odds_draw": 5.75,
+      "odds_away": 15.0,
       "odds_over25": 1.8,
       "odds_under25": 1.95,
       "odds_btts_yes": null,
@@ -5309,9 +6114,9 @@
           "odds_away": 13.0
         },
         "napoleon": {
-          "odds_home": 1.19,
-          "odds_draw": 5.35,
-          "odds_away": 13.0
+          "odds_home": 1.22,
+          "odds_draw": 5.75,
+          "odds_away": 15.0
         }
       },
       "price_books": {
@@ -5340,9 +6145,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.87,
-      "odds_draw": 3.0,
-      "odds_away": 2.42,
+      "odds_home": 3.0,
+      "odds_draw": 3.1,
+      "odds_away": 2.5,
       "odds_over25": 2.0,
       "odds_under25": 1.71,
       "odds_btts_yes": null,
@@ -5374,9 +6179,9 @@
           "odds_away": 2.55
         },
         "napoleon": {
-          "odds_home": 2.87,
-          "odds_draw": 3.0,
-          "odds_away": 2.42
+          "odds_home": 3.0,
+          "odds_draw": 3.1,
+          "odds_away": 2.5
         }
       },
       "price_books": {
@@ -5385,10 +6190,6 @@
         "odds_draw": "napoleon"
       },
       "better_elsewhere": {
-        "odds_away": {
-          "book": "unibet",
-          "odds": 2.55
-        },
         "odds_draw": {
           "book": "unibet",
           "odds": 3.25
@@ -5409,11 +6210,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "DraftKings (ESPN)",
-      "odds_home": 1.71,
+      "odds_home": 1.74,
       "odds_draw": 3.8,
-      "odds_away": 4.4,
-      "odds_over25": 1.69,
-      "odds_under25": 2.0,
+      "odds_away": 4.3,
+      "odds_over25": 1.67,
+      "odds_under25": 2.05,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -5435,9 +6236,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.17,
-      "odds_draw": 6.3,
-      "odds_away": 11.0,
+      "odds_home": 1.2,
+      "odds_draw": 6.8,
+      "odds_away": 12.0,
       "odds_over25": 1.56,
       "odds_under25": 2.3,
       "odds_btts_yes": null,
@@ -5469,9 +6270,9 @@
           "odds_away": 14.0
         },
         "napoleon": {
-          "odds_home": 1.17,
-          "odds_draw": 6.3,
-          "odds_away": 11.0
+          "odds_home": 1.2,
+          "odds_draw": 6.8,
+          "odds_away": 12.0
         }
       },
       "price_books": {
@@ -5500,9 +6301,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 4.5,
-      "odds_draw": 3.85,
-      "odds_away": 1.62,
+      "odds_home": 4.85,
+      "odds_draw": 4.1,
+      "odds_away": 1.64,
       "odds_over25": 1.61,
       "odds_under25": 2.2,
       "odds_btts_yes": null,
@@ -5534,9 +6335,9 @@
           "odds_away": 1.71
         },
         "napoleon": {
-          "odds_home": 4.5,
-          "odds_draw": 3.85,
-          "odds_away": 1.62
+          "odds_home": 4.85,
+          "odds_draw": 4.1,
+          "odds_away": 1.64
         }
       },
       "price_books": {
@@ -5565,9 +6366,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 3.85,
-      "odds_draw": 3.45,
-      "odds_away": 1.83,
+      "odds_home": 4.0,
+      "odds_draw": 3.6,
+      "odds_away": 1.9,
       "odds_over25": 1.74,
       "odds_under25": 1.95,
       "odds_btts_yes": null,
@@ -5599,9 +6400,9 @@
           "odds_away": 1.84
         },
         "napoleon": {
-          "odds_home": 3.85,
-          "odds_draw": 3.45,
-          "odds_away": 1.83
+          "odds_home": 4.0,
+          "odds_draw": 3.6,
+          "odds_away": 1.9
         }
       },
       "price_books": {
@@ -5609,12 +6410,7 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {
-        "odds_home": {
-          "book": "unibet",
-          "odds": 4.0
-        }
-      },
+      "better_elsewhere": {},
       "kambi_event_id": 1028946449
     },
     {
@@ -5630,9 +6426,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 6.9,
-      "odds_draw": 4.9,
-      "odds_away": 1.32,
+      "odds_home": 7.2,
+      "odds_draw": 5.2,
+      "odds_away": 1.37,
       "odds_over25": null,
       "odds_under25": null,
       "odds_btts_yes": null,
@@ -5655,9 +6451,9 @@
           "odds_away": 1.35
         },
         "napoleon": {
-          "odds_home": 6.9,
-          "odds_draw": 4.9,
-          "odds_away": 1.32
+          "odds_home": 7.2,
+          "odds_draw": 5.2,
+          "odds_away": 1.37
         }
       },
       "price_books": {
@@ -5669,10 +6465,6 @@
         "odds_home": {
           "book": "unibet",
           "odds": 7.5
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 5.2
         }
       },
       "kambi_event_id": 1028946451
@@ -5690,11 +6482,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 4.4,
-      "odds_draw": 3.9,
-      "odds_away": 1.62,
+      "odds_home": 4.75,
+      "odds_draw": 4.15,
+      "odds_away": 1.65,
       "odds_over25": 2.3,
-      "odds_under25": 1.54,
+      "odds_under25": 1.56,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -5708,7 +6500,7 @@
           "odds_draw": 4.1,
           "odds_away": 1.67,
           "odds_over25": 2.3,
-          "odds_under25": 1.54,
+          "odds_under25": 1.56,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -5724,9 +6516,9 @@
           "odds_away": 1.66
         },
         "napoleon": {
-          "odds_home": 4.4,
-          "odds_draw": 3.9,
-          "odds_away": 1.62
+          "odds_home": 4.75,
+          "odds_draw": 4.15,
+          "odds_away": 1.65
         }
       },
       "price_books": {
@@ -5734,12 +6526,7 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 4.1
-        }
-      },
+      "better_elsewhere": {},
       "kambi_event_id": 1028946455
     },
     {
@@ -5755,9 +6542,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.75,
-      "odds_draw": 3.6,
-      "odds_away": 4.0,
+      "odds_home": 1.8,
+      "odds_draw": 3.75,
+      "odds_away": 4.2,
       "odds_over25": 1.71,
       "odds_under25": 2.0,
       "odds_btts_yes": null,
@@ -5771,7 +6558,7 @@
         "eu": {
           "odds_home": 1.77,
           "odds_draw": 3.8,
-          "odds_away": 4.2,
+          "odds_away": 4.1,
           "odds_over25": 1.71,
           "odds_under25": 2.0,
           "bookmaker": "DraftKings (ESPN)"
@@ -5789,9 +6576,9 @@
           "odds_away": 4.4
         },
         "napoleon": {
-          "odds_home": 1.75,
-          "odds_draw": 3.6,
-          "odds_away": 4.0
+          "odds_home": 1.8,
+          "odds_draw": 3.75,
+          "odds_away": 4.2
         }
       },
       "price_books": {
@@ -5820,9 +6607,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 3.7,
-      "odds_draw": 3.45,
-      "odds_away": 1.87,
+      "odds_home": 3.9,
+      "odds_draw": 3.6,
+      "odds_away": 1.92,
       "odds_over25": 1.69,
       "odds_under25": 2.05,
       "odds_btts_yes": null,
@@ -5854,9 +6641,9 @@
           "odds_away": 1.9
         },
         "napoleon": {
-          "odds_home": 3.7,
-          "odds_draw": 3.45,
-          "odds_away": 1.87
+          "odds_home": 3.9,
+          "odds_draw": 3.6,
+          "odds_away": 1.92
         }
       },
       "price_books": {
@@ -5864,12 +6651,7 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 3.65
-        }
-      },
+      "better_elsewhere": {},
       "kambi_event_id": 1028946430
     },
     {
@@ -5885,11 +6667,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.52,
-      "odds_draw": 4.5,
-      "odds_away": 4.55,
+      "odds_home": 1.56,
+      "odds_draw": 4.75,
+      "odds_away": 4.8,
       "odds_over25": 2.25,
-      "odds_under25": 1.57,
+      "odds_under25": 1.59,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -5899,29 +6681,29 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.54,
-          "odds_draw": 4.6,
-          "odds_away": 5.0,
+          "odds_home": 1.56,
+          "odds_draw": 4.5,
+          "odds_away": 4.9,
           "odds_over25": 2.25,
-          "odds_under25": 1.57,
+          "odds_under25": 1.59,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.5,
-          "odds_draw": 4.4,
-          "odds_away": 5.8
+          "odds_home": 1.56,
+          "odds_draw": 4.25,
+          "odds_away": 5.4
         },
         "bingoal": {
-          "odds_home": 1.5,
-          "odds_draw": 4.4,
-          "odds_away": 5.8
+          "odds_home": 1.56,
+          "odds_draw": 4.25,
+          "odds_away": 5.4
         },
         "napoleon": {
-          "odds_home": 1.52,
-          "odds_draw": 4.5,
-          "odds_away": 4.55
+          "odds_home": 1.56,
+          "odds_draw": 4.75,
+          "odds_away": 4.8
         }
       },
       "price_books": {
@@ -5932,7 +6714,7 @@
       "better_elsewhere": {
         "odds_away": {
           "book": "unibet",
-          "odds": 5.8
+          "odds": 5.4
         }
       },
       "kambi_event_id": 1028946433
@@ -5950,11 +6732,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 4.1,
-      "odds_draw": 3.7,
-      "odds_away": 1.72,
+      "odds_home": 4.3,
+      "odds_draw": 3.9,
+      "odds_away": 1.76,
       "odds_over25": 1.54,
-      "odds_under25": 2.35,
+      "odds_under25": 2.3,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -5968,7 +6750,7 @@
           "odds_draw": 4.0,
           "odds_away": 1.71,
           "odds_over25": 1.54,
-          "odds_under25": 2.35,
+          "odds_under25": 2.3,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -5984,9 +6766,9 @@
           "odds_away": 1.77
         },
         "napoleon": {
-          "odds_home": 4.1,
-          "odds_draw": 3.7,
-          "odds_away": 1.72
+          "odds_home": 4.3,
+          "odds_draw": 3.9,
+          "odds_away": 1.76
         }
       },
       "price_books": {
@@ -5994,12 +6776,7 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 3.85
-        }
-      },
+      "better_elsewhere": {},
       "kambi_event_id": 1028946435
     },
     {
@@ -6015,11 +6792,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.54,
-      "odds_draw": 4.0,
-      "odds_away": 5.0,
+      "odds_home": 1.58,
+      "odds_draw": 4.15,
+      "odds_away": 5.35,
       "odds_over25": 1.59,
-      "odds_under25": 2.2,
+      "odds_under25": 2.25,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -6029,11 +6806,11 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.59,
-          "odds_draw": 4.1,
+          "odds_home": 1.57,
+          "odds_draw": 4.2,
           "odds_away": 5.0,
           "odds_over25": 1.59,
-          "odds_under25": 2.2,
+          "odds_under25": 2.25,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -6049,9 +6826,9 @@
           "odds_away": 5.6
         },
         "napoleon": {
-          "odds_home": 1.54,
-          "odds_draw": 4.0,
-          "odds_away": 5.0
+          "odds_home": 1.58,
+          "odds_draw": 4.15,
+          "odds_away": 5.35
         }
       },
       "price_books": {
@@ -6063,10 +6840,6 @@
         "odds_away": {
           "book": "unibet",
           "odds": 5.6
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 4.25
         }
       },
       "kambi_event_id": 1028946439
@@ -6084,11 +6857,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.78,
-      "odds_draw": 3.4,
-      "odds_away": 4.1,
+      "odds_home": 1.83,
+      "odds_draw": 3.6,
+      "odds_away": 4.35,
       "odds_over25": 1.77,
-      "odds_under25": 1.91,
+      "odds_under25": 1.95,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -6100,9 +6873,9 @@
         "eu": {
           "odds_home": 1.8,
           "odds_draw": 3.6,
-          "odds_away": 4.2,
+          "odds_away": 4.1,
           "odds_over25": 1.77,
-          "odds_under25": 1.91,
+          "odds_under25": 1.95,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
@@ -6118,9 +6891,9 @@
           "odds_away": 4.35
         },
         "napoleon": {
-          "odds_home": 1.78,
-          "odds_draw": 3.4,
-          "odds_away": 4.1
+          "odds_home": 1.83,
+          "odds_draw": 3.6,
+          "odds_away": 4.35
         }
       },
       "price_books": {
@@ -6128,16 +6901,7 @@
         "odds_away": "napoleon",
         "odds_draw": "napoleon"
       },
-      "better_elsewhere": {
-        "odds_away": {
-          "book": "unibet",
-          "odds": 4.35
-        },
-        "odds_draw": {
-          "book": "unibet",
-          "odds": 3.65
-        }
-      },
+      "better_elsewhere": {},
       "kambi_event_id": 1028946454
     },
     {
@@ -6153,9 +6917,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 3.2,
-      "odds_draw": 3.55,
-      "odds_away": 2.0,
+      "odds_home": 3.35,
+      "odds_draw": 3.7,
+      "odds_away": 2.05,
       "odds_over25": 1.69,
       "odds_under25": 2.05,
       "odds_btts_yes": null,
@@ -6187,9 +6951,9 @@
           "odds_away": 2.15
         },
         "napoleon": {
-          "odds_home": 3.2,
-          "odds_draw": 3.55,
-          "odds_away": 2.0
+          "odds_home": 3.35,
+          "odds_draw": 3.7,
+          "odds_away": 2.05
         }
       },
       "price_books": {
@@ -6273,11 +7037,11 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 1.64,
-      "odds_draw": 3.85,
-      "odds_away": 4.4,
-      "odds_over25": 2.3,
-      "odds_under25": 1.54,
+      "odds_home": 1.61,
+      "odds_draw": 4.2,
+      "odds_away": 5.0,
+      "odds_over25": 2.25,
+      "odds_under25": 1.57,
       "odds_btts_yes": null,
       "odds_btts_no": null,
       "odds_corners_over95": null,
@@ -6287,29 +7051,29 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 1.67,
-          "odds_draw": 4.0,
-          "odds_away": 4.5,
-          "odds_over25": 2.3,
-          "odds_under25": 1.54,
+          "odds_home": 1.59,
+          "odds_draw": 4.2,
+          "odds_away": 4.9,
+          "odds_over25": 2.25,
+          "odds_under25": 1.57,
           "bookmaker": "DraftKings (ESPN)"
         }
       },
       "belgian_books": {
         "unibet": {
-          "odds_home": 1.74,
-          "odds_draw": 3.9,
-          "odds_away": 4.25
+          "odds_home": 1.68,
+          "odds_draw": 3.95,
+          "odds_away": 4.6
         },
         "bingoal": {
-          "odds_home": 1.74,
-          "odds_draw": 3.9,
-          "odds_away": 4.25
+          "odds_home": 1.68,
+          "odds_draw": 3.95,
+          "odds_away": 4.6
         },
         "napoleon": {
-          "odds_home": 1.64,
-          "odds_draw": 3.85,
-          "odds_away": 4.4
+          "odds_home": 1.61,
+          "odds_draw": 4.2,
+          "odds_away": 5.0
         }
       },
       "price_books": {
@@ -6320,7 +7084,7 @@
       "better_elsewhere": {
         "odds_home": {
           "book": "unibet",
-          "odds": 1.74
+          "odds": 1.68
         }
       },
       "kambi_event_id": 1028946442
@@ -6338,9 +7102,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 2.52,
-      "odds_draw": 3.05,
-      "odds_away": 2.67,
+      "odds_home": 2.62,
+      "odds_draw": 3.2,
+      "odds_away": 2.75,
       "odds_over25": 1.87,
       "odds_under25": 1.83,
       "odds_btts_yes": null,
@@ -6372,9 +7136,9 @@
           "odds_away": 2.6
         },
         "napoleon": {
-          "odds_home": 2.52,
-          "odds_draw": 3.05,
-          "odds_away": 2.67
+          "odds_home": 2.62,
+          "odds_draw": 3.2,
+          "odds_away": 2.75
         }
       },
       "price_books": {
@@ -6403,9 +7167,9 @@
       "referee": null,
       "is_neutral": false,
       "bookmaker": "Napoleon",
-      "odds_home": 3.25,
-      "odds_draw": 3.6,
-      "odds_away": 1.95,
+      "odds_home": 3.4,
+      "odds_draw": 3.75,
+      "odds_away": 2.0,
       "odds_over25": 2.15,
       "odds_under25": 1.62,
       "odds_btts_yes": null,
@@ -6417,7 +7181,7 @@
       "is_real_schedule": true,
       "reference_odds": {
         "eu": {
-          "odds_home": 3.25,
+          "odds_home": 3.35,
           "odds_draw": 3.8,
           "odds_away": 2.0,
           "odds_over25": 2.15,
@@ -6437,9 +7201,9 @@
           "odds_away": 2.15
         },
         "napoleon": {
-          "odds_home": 3.25,
-          "odds_draw": 3.6,
-          "odds_away": 1.95
+          "odds_home": 3.4,
+          "odds_draw": 3.75,
+          "odds_away": 2.0
         }
       },
       "price_books": {

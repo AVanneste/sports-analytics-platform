@@ -276065,9 +276065,9 @@
   {
     "match_id": "WTA_Aliona_Falei_Elsa_Jacquemot_2026-12-03",
     "created_at": "2026-12-02T05:02:13+00:00",
-    "status": "PENDING",
-    "actual_winner": null,
-    "score": null,
+    "status": "NO_BET",
+    "actual_winner": "Aliona Falei",
+    "score": "6-1 6-2",
     "pnl": 0.0,
     "flat_pnl": 0.0,
     "circuit": "WTA",
@@ -276246,14 +276246,28 @@
     "updated_at": "2026-12-03T05:02:16+00:00",
     "opening_p1_odds": 1.72,
     "opening_p2_odds": 2.07,
-    "first_pick": null
+    "first_pick": null,
+    "graded_at": "2026-12-04T01:27:39+00:00",
+    "predicted_fav": "Aliona Falei",
+    "fav_prob": 50.0,
+    "model_correct": true,
+    "correct_winner": true,
+    "correct_sets_at_least_1": true,
+    "actual_games": 15,
+    "games_line": 25.5,
+    "exp_total_games": 25.3,
+    "correct_games_ou": true,
+    "game_error": 10.3,
+    "correct_deciding_set": false,
+    "stake": 0.0,
+    "is_value_bet": false
   },
   {
     "match_id": "WTA_Mina_Hodzic_Oceane_Dodin_2026-12-03",
     "created_at": "2026-12-02T05:02:13+00:00",
-    "status": "PENDING",
-    "actual_winner": null,
-    "score": null,
+    "status": "NO_BET",
+    "actual_winner": "Mina Hodzic",
+    "score": "6-4 6-4",
     "pnl": 0.0,
     "flat_pnl": 0.0,
     "circuit": "WTA",
@@ -276432,7 +276446,21 @@
     "updated_at": "2026-12-03T05:02:16+00:00",
     "opening_p1_odds": 3.85,
     "opening_p2_odds": 1.23,
-    "first_pick": null
+    "first_pick": null,
+    "graded_at": "2026-12-04T01:27:39+00:00",
+    "predicted_fav": "Oceane Dodin",
+    "fav_prob": 75.2,
+    "model_correct": false,
+    "correct_winner": false,
+    "correct_sets_at_least_1": false,
+    "actual_games": 20,
+    "games_line": 22.5,
+    "exp_total_games": 23.1,
+    "correct_games_ou": false,
+    "game_error": 3.1,
+    "correct_deciding_set": true,
+    "stake": 0.0,
+    "is_value_bet": false
   },
   {
     "match_id": "WTA_Polona_Hercog_Ipek_Oz_2026-12-02",
@@ -277037,9 +277065,9 @@
   {
     "match_id": "WTA_Laura_Pigossi_Tatjana_Maria_2026-12-02",
     "created_at": "2026-12-02T05:02:13+00:00",
-    "status": "PENDING",
-    "actual_winner": null,
-    "score": null,
+    "status": "NO_BET",
+    "actual_winner": "Laura Pigossi",
+    "score": "6-4 6-2",
     "pnl": 0.0,
     "flat_pnl": 0.0,
     "circuit": "WTA",
@@ -277218,14 +277246,28 @@
     "updated_at": "2026-12-02T05:02:13+00:00",
     "opening_p1_odds": 3.25,
     "opening_p2_odds": 1.31,
-    "first_pick": null
+    "first_pick": null,
+    "graded_at": "2026-12-04T01:27:39+00:00",
+    "predicted_fav": "Tatjana Maria",
+    "fav_prob": 71.3,
+    "model_correct": false,
+    "correct_winner": false,
+    "correct_sets_at_least_1": false,
+    "actual_games": 18,
+    "games_line": 23.5,
+    "exp_total_games": 23.6,
+    "correct_games_ou": false,
+    "game_error": 5.6,
+    "correct_deciding_set": false,
+    "stake": 0.0,
+    "is_value_bet": false
   },
   {
     "match_id": "WTA_Miriana_Tona_Marie_Vogt_2026-12-03",
     "created_at": "2026-12-02T05:02:13+00:00",
-    "status": "PENDING",
-    "actual_winner": null,
-    "score": null,
+    "status": "NO_BET",
+    "actual_winner": "Marie Vogt",
+    "score": "7-6(7) 7-6(6)",
     "pnl": 0.0,
     "flat_pnl": 0.0,
     "circuit": "WTA",
@@ -277404,14 +277446,28 @@
     "updated_at": "2026-12-03T05:02:16+00:00",
     "opening_p1_odds": 2.1,
     "opening_p2_odds": 1.69,
-    "first_pick": null
+    "first_pick": null,
+    "graded_at": "2026-12-04T01:27:39+00:00",
+    "predicted_fav": "Marie Vogt",
+    "fav_prob": 55.4,
+    "model_correct": true,
+    "correct_winner": true,
+    "correct_sets_at_least_1": true,
+    "actual_games": 26,
+    "games_line": 25.5,
+    "exp_total_games": 24.9,
+    "correct_games_ou": false,
+    "game_error": 1.1,
+    "correct_deciding_set": false,
+    "stake": 0.0,
+    "is_value_bet": false
   },
   {
     "match_id": "WTA_Diletta_Cherubini_Abigail_Rencheli_2026-12-03",
     "created_at": "2026-12-02T05:02:13+00:00",
-    "status": "PENDING",
-    "actual_winner": null,
-    "score": null,
+    "status": "NO_BET",
+    "actual_winner": "Diletta Cherubini",
+    "score": "6-1 6-3",
     "pnl": 0.0,
     "flat_pnl": 0.0,
     "circuit": "WTA",
@@ -277590,14 +277646,28 @@
     "updated_at": "2026-12-03T05:02:16+00:00",
     "opening_p1_odds": 1.17,
     "opening_p2_odds": 4.5,
-    "first_pick": null
+    "first_pick": null,
+    "graded_at": "2026-12-04T01:27:39+00:00",
+    "predicted_fav": "Diletta Cherubini",
+    "fav_prob": 79.4,
+    "model_correct": true,
+    "correct_winner": true,
+    "correct_sets_at_least_1": true,
+    "actual_games": 16,
+    "games_line": 21.5,
+    "exp_total_games": 22.6,
+    "correct_games_ou": false,
+    "game_error": 6.6,
+    "correct_deciding_set": true,
+    "stake": 0.0,
+    "is_value_bet": false
   },
   {
     "match_id": "WTA_Mell_Reasco_Gonzalez_Valeriya_Strakhova_2026-12-03",
     "created_at": "2026-12-02T05:02:13+00:00",
-    "status": "PENDING",
-    "actual_winner": null,
-    "score": null,
+    "status": "NO_BET",
+    "actual_winner": "Valeriya Strakhova",
+    "score": "6-1 6-7(1) 6-4",
     "pnl": 0.0,
     "flat_pnl": 0.0,
     "circuit": "WTA",
@@ -277776,14 +277846,28 @@
     "updated_at": "2026-12-03T05:02:16+00:00",
     "opening_p1_odds": 2.42,
     "opening_p2_odds": 1.52,
-    "first_pick": null
+    "first_pick": null,
+    "graded_at": "2026-12-04T01:27:39+00:00",
+    "predicted_fav": "Valeriya Strakhova",
+    "fav_prob": 61.4,
+    "model_correct": true,
+    "correct_winner": true,
+    "correct_sets_at_least_1": true,
+    "actual_games": 30,
+    "games_line": 25.5,
+    "exp_total_games": 24.5,
+    "correct_games_ou": false,
+    "game_error": 5.5,
+    "correct_deciding_set": true,
+    "stake": 0.0,
+    "is_value_bet": false
   },
   {
     "match_id": "WTA_Darja_Semenistaja_Fernanda_Labrana_2026-12-03",
     "created_at": "2026-12-02T05:02:13+00:00",
-    "status": "PENDING",
-    "actual_winner": null,
-    "score": null,
+    "status": "NO_BET",
+    "actual_winner": "Darja Semenistaja",
+    "score": "6-3 7-6(3)",
     "pnl": 0.0,
     "flat_pnl": 0.0,
     "circuit": "WTA",
@@ -277962,14 +278046,28 @@
     "updated_at": "2026-12-03T05:02:16+00:00",
     "opening_p1_odds": 1.16,
     "opening_p2_odds": 4.7,
-    "first_pick": null
+    "first_pick": null,
+    "graded_at": "2026-12-04T01:27:39+00:00",
+    "predicted_fav": "Darja Semenistaja",
+    "fav_prob": 82.1,
+    "model_correct": true,
+    "correct_winner": true,
+    "correct_sets_at_least_1": true,
+    "actual_games": 22,
+    "games_line": 20.5,
+    "exp_total_games": 22.2,
+    "correct_games_ou": true,
+    "game_error": 0.2,
+    "correct_deciding_set": true,
+    "stake": 0.0,
+    "is_value_bet": false
   },
   {
     "match_id": "WTA_Weronika_Falkowska_Veronika_Podrez_2026-12-03",
     "created_at": "2026-12-03T05:02:16+00:00",
-    "status": "PENDING",
-    "actual_winner": null,
-    "score": null,
+    "status": "NO_BET",
+    "actual_winner": "Weronika Falkowska",
+    "score": "7-6(5) 6-7(4) 6-2",
     "pnl": 0.0,
     "flat_pnl": 0.0,
     "circuit": "WTA",
@@ -278148,14 +278246,28 @@
     "updated_at": "2026-12-03T05:02:16+00:00",
     "opening_p1_odds": 4.9,
     "opening_p2_odds": 1.14,
-    "first_pick": null
+    "first_pick": null,
+    "graded_at": "2026-12-04T01:27:39+00:00",
+    "predicted_fav": "Veronika Podrez",
+    "fav_prob": 81.1,
+    "model_correct": false,
+    "correct_winner": false,
+    "correct_sets_at_least_1": true,
+    "actual_games": 34,
+    "games_line": 20.5,
+    "exp_total_games": 22.4,
+    "correct_games_ou": true,
+    "game_error": 11.6,
+    "correct_deciding_set": false,
+    "stake": 0.0,
+    "is_value_bet": false
   },
   {
     "match_id": "WTA_Clara_Burel_Katarina_Zavatska_2026-12-03",
     "created_at": "2026-12-03T05:02:16+00:00",
-    "status": "PENDING",
-    "actual_winner": null,
-    "score": null,
+    "status": "NO_BET",
+    "actual_winner": "Clara Burel",
+    "score": "7-6(11) 6-0",
     "pnl": 0.0,
     "flat_pnl": 0.0,
     "circuit": "WTA",
@@ -278334,14 +278446,28 @@
     "updated_at": "2026-12-03T05:02:16+00:00",
     "opening_p1_odds": 1.24,
     "opening_p2_odds": 3.75,
-    "first_pick": null
+    "first_pick": null,
+    "graded_at": "2026-12-04T01:27:39+00:00",
+    "predicted_fav": "Clara Burel",
+    "fav_prob": 75.2,
+    "model_correct": true,
+    "correct_winner": true,
+    "correct_sets_at_least_1": true,
+    "actual_games": 19,
+    "games_line": 22.5,
+    "exp_total_games": 23.1,
+    "correct_games_ou": false,
+    "game_error": 4.1,
+    "correct_deciding_set": true,
+    "stake": 0.0,
+    "is_value_bet": false
   },
   {
     "match_id": "WTA_Laura_Pigossi_Tatjana_Maria_2026-12-03",
     "created_at": "2026-12-03T05:02:16+00:00",
-    "status": "PENDING",
-    "actual_winner": null,
-    "score": null,
+    "status": "NO_BET",
+    "actual_winner": "Laura Pigossi",
+    "score": "6-4 6-2",
     "pnl": 0.0,
     "flat_pnl": 0.0,
     "circuit": "WTA",
@@ -278520,7 +278646,21 @@
     "updated_at": "2026-12-03T05:02:16+00:00",
     "opening_p1_odds": null,
     "opening_p2_odds": null,
-    "first_pick": null
+    "first_pick": null,
+    "graded_at": "2026-12-04T01:27:39+00:00",
+    "predicted_fav": "Tatjana Maria",
+    "fav_prob": 62.4,
+    "model_correct": false,
+    "correct_winner": false,
+    "correct_sets_at_least_1": false,
+    "actual_games": 18,
+    "games_line": 25.5,
+    "exp_total_games": 24.4,
+    "correct_games_ou": true,
+    "game_error": 6.4,
+    "correct_deciding_set": false,
+    "stake": 0.0,
+    "is_value_bet": false
   },
   {
     "match_id": "WTA_Ipek_Oz_Julia_Riera_2026-12-04",
@@ -278703,9 +278843,1311 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-03T05:02:16+00:00",
+    "updated_at": "2026-12-04T01:27:24+00:00",
     "opening_p1_odds": 3.05,
     "opening_p2_odds": 1.34,
+    "first_pick": null
+  },
+  {
+    "match_id": "WTA_Zhang_Shuai_Mina_Hodzic_2026-12-04",
+    "created_at": "2026-12-04T01:27:24+00:00",
+    "status": "PENDING",
+    "actual_winner": null,
+    "score": null,
+    "pnl": 0.0,
+    "flat_pnl": 0.0,
+    "circuit": "WTA",
+    "tourney_name": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "surface": "Hard",
+    "date": "2026-12-04",
+    "round": "Round of 32",
+    "p1_name": "Zhang Shuai",
+    "p2_name": "Mina Hodzic",
+    "p1_prob": 81.0,
+    "p2_prob": 19.0,
+    "p1_model_prob": 66.3,
+    "p1_odds": 1.15,
+    "p2_odds": 4.9,
+    "recommended_pick": "Zhang Shuai",
+    "best_ev": 0.0,
+    "best_edge": 0.0,
+    "best_stake": 0.0,
+    "best_odds": 0.0,
+    "sets_games": {
+      "best_of": 3,
+      "single_set_prob_p1": 0.721,
+      "single_set_prob_p2": 0.279,
+      "p1_win_at_least_1_set_prob": 86.1,
+      "p2_win_at_least_1_set_prob": 57.8,
+      "p1_win_at_least_1_set_odds": 1.16,
+      "p2_win_at_least_1_set_odds": 1.73,
+      "prob_deciding_set": 43.9,
+      "fair_odds_deciding_set": 2.28,
+      "scoreline_probabilities": {
+        "Zhang Shuai 2-0": 0.422,
+        "Zhang Shuai 2-1": 0.3167,
+        "Mina Hodzic 2-1": 0.1225,
+        "Mina Hodzic 2-0": 0.1388
+      },
+      "expected_total_games": 22.4,
+      "main_games_line": {
+        "line": 20.5,
+        "prob_over": 51.3,
+        "prob_under": 48.7,
+        "fair_odds_over": 1.95,
+        "fair_odds_under": 2.06
+      },
+      "primary_games_line": 20.5,
+      "games_lines": [
+        {
+          "line": 18.5,
+          "prob_over": 65.6,
+          "prob_under": 34.4,
+          "fair_odds_over": 1.53,
+          "fair_odds_under": 2.9,
+          "is_primary": false
+        },
+        {
+          "line": 19.5,
+          "prob_over": 57.6,
+          "prob_under": 42.4,
+          "fair_odds_over": 1.74,
+          "fair_odds_under": 2.36,
+          "is_primary": false
+        },
+        {
+          "line": 20.5,
+          "prob_over": 51.3,
+          "prob_under": 48.7,
+          "fair_odds_over": 1.95,
+          "fair_odds_under": 2.06,
+          "is_primary": true
+        },
+        {
+          "line": 21.5,
+          "prob_over": 47.0,
+          "prob_under": 53.0,
+          "fair_odds_over": 2.13,
+          "fair_odds_under": 1.89,
+          "is_primary": false
+        },
+        {
+          "line": 22.5,
+          "prob_over": 44.0,
+          "prob_under": 56.0,
+          "fair_odds_over": 2.27,
+          "fair_odds_under": 1.79,
+          "is_primary": false
+        },
+        {
+          "line": 23.5,
+          "prob_over": 41.5,
+          "prob_under": 58.5,
+          "fair_odds_over": 2.41,
+          "fair_odds_under": 1.71,
+          "is_primary": false
+        },
+        {
+          "line": 24.5,
+          "prob_over": 38.8,
+          "prob_under": 61.2,
+          "fair_odds_over": 2.58,
+          "fair_odds_under": 1.63,
+          "is_primary": false
+        },
+        {
+          "line": 25.5,
+          "prob_over": 35.4,
+          "prob_under": 64.6,
+          "fair_odds_over": 2.83,
+          "fair_odds_under": 1.55,
+          "is_primary": false
+        }
+      ],
+      "games_market_table": [
+        {
+          "Line": "O/U 18.5",
+          "P(Over) %": "65.6%",
+          "Fair Odds (Over)": 1.53,
+          "P(Under) %": "34.4%",
+          "Fair Odds (Under)": 2.9
+        },
+        {
+          "Line": "O/U 19.5",
+          "P(Over) %": "57.6%",
+          "Fair Odds (Over)": 1.74,
+          "P(Under) %": "42.4%",
+          "Fair Odds (Under)": 2.36
+        },
+        {
+          "Line": "O/U 20.5",
+          "P(Over) %": "51.3%",
+          "Fair Odds (Over)": 1.95,
+          "P(Under) %": "48.7%",
+          "Fair Odds (Under)": 2.06
+        },
+        {
+          "Line": "O/U 21.5",
+          "P(Over) %": "47.0%",
+          "Fair Odds (Over)": 2.13,
+          "P(Under) %": "53.0%",
+          "Fair Odds (Under)": 1.89
+        },
+        {
+          "Line": "O/U 22.5",
+          "P(Over) %": "44.0%",
+          "Fair Odds (Over)": 2.27,
+          "P(Under) %": "56.0%",
+          "Fair Odds (Under)": 1.79
+        },
+        {
+          "Line": "O/U 23.5",
+          "P(Over) %": "41.5%",
+          "Fair Odds (Over)": 2.41,
+          "P(Under) %": "58.5%",
+          "Fair Odds (Under)": 1.71
+        },
+        {
+          "Line": "O/U 24.5",
+          "P(Over) %": "38.8%",
+          "Fair Odds (Over)": 2.58,
+          "P(Under) %": "61.2%",
+          "Fair Odds (Under)": 1.63
+        },
+        {
+          "Line": "O/U 25.5",
+          "P(Over) %": "35.4%",
+          "Fair Odds (Over)": 2.83,
+          "P(Under) %": "64.6%",
+          "Fair Odds (Under)": 1.55
+        }
+      ]
+    },
+    "bookmaker": "Napoleon",
+    "reference_odds": {},
+    "kambi_event_id": null,
+    "kambi_swapped": null,
+    "pick_book": null,
+    "pick_better_elsewhere": null,
+    "updated_at": "2026-12-04T01:27:24+00:00",
+    "opening_p1_odds": 1.15,
+    "opening_p2_odds": 4.9,
+    "first_pick": null
+  },
+  {
+    "match_id": "WTA_Elena_Pridankina_Aliona_Falei_2026-12-04",
+    "created_at": "2026-12-04T01:27:24+00:00",
+    "status": "PENDING",
+    "actual_winner": null,
+    "score": null,
+    "pnl": 0.0,
+    "flat_pnl": 0.0,
+    "circuit": "WTA",
+    "tourney_name": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "surface": "Hard",
+    "date": "2026-12-04",
+    "round": "Round of 32",
+    "p1_name": "Elena Pridankina",
+    "p2_name": "Aliona Falei",
+    "p1_prob": 47.5,
+    "p2_prob": 52.5,
+    "p1_model_prob": 56.2,
+    "p1_odds": 1.97,
+    "p2_odds": 1.78,
+    "recommended_pick": "Aliona Falei",
+    "best_ev": 0.0,
+    "best_edge": 0.0,
+    "best_stake": 0.0,
+    "best_odds": 0.0,
+    "sets_games": {
+      "best_of": 3,
+      "single_set_prob_p1": 0.4831,
+      "single_set_prob_p2": 0.5169,
+      "p1_win_at_least_1_set_prob": 81.0,
+      "p2_win_at_least_1_set_prob": 79.4,
+      "p1_win_at_least_1_set_odds": 1.23,
+      "p2_win_at_least_1_set_odds": 1.26,
+      "prob_deciding_set": 60.4,
+      "fair_odds_deciding_set": 1.66,
+      "scoreline_probabilities": {
+        "Elena Pridankina 2-0": 0.2064,
+        "Elena Pridankina 2-1": 0.2917,
+        "Aliona Falei 2-1": 0.3121,
+        "Aliona Falei 2-0": 0.1898
+      },
+      "expected_total_games": 25.1,
+      "main_games_line": {
+        "line": 25.5,
+        "prob_over": 54.4,
+        "prob_under": 45.6,
+        "fair_odds_over": 1.84,
+        "fair_odds_under": 2.19
+      },
+      "primary_games_line": 25.5,
+      "games_lines": [
+        {
+          "line": 18.5,
+          "prob_over": 79.2,
+          "prob_under": 20.8,
+          "fair_odds_over": 1.26,
+          "fair_odds_under": 4.82,
+          "is_primary": false
+        },
+        {
+          "line": 19.5,
+          "prob_over": 73.1,
+          "prob_under": 26.9,
+          "fair_odds_over": 1.37,
+          "fair_odds_under": 3.72,
+          "is_primary": false
+        },
+        {
+          "line": 20.5,
+          "prob_over": 68.0,
+          "prob_under": 32.0,
+          "fair_odds_over": 1.47,
+          "fair_odds_under": 3.12,
+          "is_primary": false
+        },
+        {
+          "line": 21.5,
+          "prob_over": 64.2,
+          "prob_under": 35.8,
+          "fair_odds_over": 1.56,
+          "fair_odds_under": 2.79,
+          "is_primary": false
+        },
+        {
+          "line": 22.5,
+          "prob_over": 61.5,
+          "prob_under": 38.5,
+          "fair_odds_over": 1.63,
+          "fair_odds_under": 2.6,
+          "is_primary": false
+        },
+        {
+          "line": 23.5,
+          "prob_over": 59.4,
+          "prob_under": 40.6,
+          "fair_odds_over": 1.68,
+          "fair_odds_under": 2.47,
+          "is_primary": false
+        },
+        {
+          "line": 24.5,
+          "prob_over": 57.3,
+          "prob_under": 42.7,
+          "fair_odds_over": 1.75,
+          "fair_odds_under": 2.34,
+          "is_primary": false
+        },
+        {
+          "line": 25.5,
+          "prob_over": 54.4,
+          "prob_under": 45.6,
+          "fair_odds_over": 1.84,
+          "fair_odds_under": 2.19,
+          "is_primary": true
+        }
+      ],
+      "games_market_table": [
+        {
+          "Line": "O/U 18.5",
+          "P(Over) %": "79.2%",
+          "Fair Odds (Over)": 1.26,
+          "P(Under) %": "20.8%",
+          "Fair Odds (Under)": 4.82
+        },
+        {
+          "Line": "O/U 19.5",
+          "P(Over) %": "73.1%",
+          "Fair Odds (Over)": 1.37,
+          "P(Under) %": "26.9%",
+          "Fair Odds (Under)": 3.72
+        },
+        {
+          "Line": "O/U 20.5",
+          "P(Over) %": "68.0%",
+          "Fair Odds (Over)": 1.47,
+          "P(Under) %": "32.0%",
+          "Fair Odds (Under)": 3.12
+        },
+        {
+          "Line": "O/U 21.5",
+          "P(Over) %": "64.2%",
+          "Fair Odds (Over)": 1.56,
+          "P(Under) %": "35.8%",
+          "Fair Odds (Under)": 2.79
+        },
+        {
+          "Line": "O/U 22.5",
+          "P(Over) %": "61.5%",
+          "Fair Odds (Over)": 1.63,
+          "P(Under) %": "38.5%",
+          "Fair Odds (Under)": 2.6
+        },
+        {
+          "Line": "O/U 23.5",
+          "P(Over) %": "59.4%",
+          "Fair Odds (Over)": 1.68,
+          "P(Under) %": "40.6%",
+          "Fair Odds (Under)": 2.47
+        },
+        {
+          "Line": "O/U 24.5",
+          "P(Over) %": "57.3%",
+          "Fair Odds (Over)": 1.75,
+          "P(Under) %": "42.7%",
+          "Fair Odds (Under)": 2.34
+        },
+        {
+          "Line": "O/U 25.5",
+          "P(Over) %": "54.4%",
+          "Fair Odds (Over)": 1.84,
+          "P(Under) %": "45.6%",
+          "Fair Odds (Under)": 2.19
+        }
+      ]
+    },
+    "bookmaker": "Napoleon",
+    "reference_odds": {},
+    "kambi_event_id": null,
+    "kambi_swapped": null,
+    "pick_book": null,
+    "pick_better_elsewhere": null,
+    "updated_at": "2026-12-04T01:27:24+00:00",
+    "opening_p1_odds": 1.97,
+    "opening_p2_odds": 1.78,
+    "first_pick": null
+  },
+  {
+    "match_id": "WTA_Clara_Burel_Sonay_Kartal_2026-12-04",
+    "created_at": "2026-12-04T01:27:24+00:00",
+    "status": "PENDING",
+    "actual_winner": null,
+    "score": null,
+    "pnl": 0.0,
+    "flat_pnl": 0.0,
+    "circuit": "WTA",
+    "tourney_name": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "surface": "Hard",
+    "date": "2026-12-04",
+    "round": "Round of 32",
+    "p1_name": "Clara Burel",
+    "p2_name": "Sonay Kartal",
+    "p1_prob": 32.5,
+    "p2_prob": 67.5,
+    "p1_model_prob": 17.7,
+    "p1_odds": 2.87,
+    "p2_odds": 1.38,
+    "recommended_pick": "Sonay Kartal",
+    "best_ev": 0.0,
+    "best_edge": 0.0,
+    "best_stake": 0.0,
+    "best_odds": 0.0,
+    "sets_games": {
+      "best_of": 3,
+      "single_set_prob_p1": 0.3809,
+      "single_set_prob_p2": 0.6191,
+      "p1_win_at_least_1_set_prob": 72.6,
+      "p2_win_at_least_1_set_prob": 81.4,
+      "p1_win_at_least_1_set_odds": 1.38,
+      "p2_win_at_least_1_set_odds": 1.23,
+      "prob_deciding_set": 54.1,
+      "fair_odds_deciding_set": 1.85,
+      "scoreline_probabilities": {
+        "Clara Burel 2-0": 0.1856,
+        "Clara Burel 2-1": 0.2059,
+        "Sonay Kartal 2-1": 0.3347,
+        "Sonay Kartal 2-0": 0.2738
+      },
+      "expected_total_games": 23.9,
+      "main_games_line": {
+        "line": 24.5,
+        "prob_over": 49.8,
+        "prob_under": 50.2,
+        "fair_odds_over": 2.01,
+        "fair_odds_under": 1.99
+      },
+      "primary_games_line": 24.5,
+      "games_lines": [
+        {
+          "line": 18.5,
+          "prob_over": 73.8,
+          "prob_under": 26.2,
+          "fair_odds_over": 1.35,
+          "fair_odds_under": 3.82,
+          "is_primary": false
+        },
+        {
+          "line": 19.5,
+          "prob_over": 67.0,
+          "prob_under": 33.0,
+          "fair_odds_over": 1.49,
+          "fair_odds_under": 3.03,
+          "is_primary": false
+        },
+        {
+          "line": 20.5,
+          "prob_over": 61.4,
+          "prob_under": 38.6,
+          "fair_odds_over": 1.63,
+          "fair_odds_under": 2.59,
+          "is_primary": false
+        },
+        {
+          "line": 21.5,
+          "prob_over": 57.4,
+          "prob_under": 42.6,
+          "fair_odds_over": 1.74,
+          "fair_odds_under": 2.35,
+          "is_primary": false
+        },
+        {
+          "line": 22.5,
+          "prob_over": 54.6,
+          "prob_under": 45.4,
+          "fair_odds_over": 1.83,
+          "fair_odds_under": 2.2,
+          "is_primary": false
+        },
+        {
+          "line": 23.5,
+          "prob_over": 52.3,
+          "prob_under": 47.7,
+          "fair_odds_over": 1.91,
+          "fair_odds_under": 2.1,
+          "is_primary": false
+        },
+        {
+          "line": 24.5,
+          "prob_over": 49.8,
+          "prob_under": 50.2,
+          "fair_odds_over": 2.01,
+          "fair_odds_under": 1.99,
+          "is_primary": true
+        },
+        {
+          "line": 25.5,
+          "prob_over": 46.4,
+          "prob_under": 53.6,
+          "fair_odds_over": 2.16,
+          "fair_odds_under": 1.87,
+          "is_primary": false
+        }
+      ],
+      "games_market_table": [
+        {
+          "Line": "O/U 18.5",
+          "P(Over) %": "73.8%",
+          "Fair Odds (Over)": 1.35,
+          "P(Under) %": "26.2%",
+          "Fair Odds (Under)": 3.82
+        },
+        {
+          "Line": "O/U 19.5",
+          "P(Over) %": "67.0%",
+          "Fair Odds (Over)": 1.49,
+          "P(Under) %": "33.0%",
+          "Fair Odds (Under)": 3.03
+        },
+        {
+          "Line": "O/U 20.5",
+          "P(Over) %": "61.4%",
+          "Fair Odds (Over)": 1.63,
+          "P(Under) %": "38.6%",
+          "Fair Odds (Under)": 2.59
+        },
+        {
+          "Line": "O/U 21.5",
+          "P(Over) %": "57.4%",
+          "Fair Odds (Over)": 1.74,
+          "P(Under) %": "42.6%",
+          "Fair Odds (Under)": 2.35
+        },
+        {
+          "Line": "O/U 22.5",
+          "P(Over) %": "54.6%",
+          "Fair Odds (Over)": 1.83,
+          "P(Under) %": "45.4%",
+          "Fair Odds (Under)": 2.2
+        },
+        {
+          "Line": "O/U 23.5",
+          "P(Over) %": "52.3%",
+          "Fair Odds (Over)": 1.91,
+          "P(Under) %": "47.7%",
+          "Fair Odds (Under)": 2.1
+        },
+        {
+          "Line": "O/U 24.5",
+          "P(Over) %": "49.8%",
+          "Fair Odds (Over)": 2.01,
+          "P(Under) %": "50.2%",
+          "Fair Odds (Under)": 1.99
+        },
+        {
+          "Line": "O/U 25.5",
+          "P(Over) %": "46.4%",
+          "Fair Odds (Over)": 2.16,
+          "P(Under) %": "53.6%",
+          "Fair Odds (Under)": 1.87
+        }
+      ]
+    },
+    "bookmaker": "Napoleon",
+    "reference_odds": {},
+    "kambi_event_id": null,
+    "kambi_swapped": null,
+    "pick_book": null,
+    "pick_better_elsewhere": null,
+    "updated_at": "2026-12-04T01:27:24+00:00",
+    "opening_p1_odds": 2.87,
+    "opening_p2_odds": 1.38,
+    "first_pick": null
+  },
+  {
+    "match_id": "WTA_Teodora_Kostovic_Weronika_Falkowska_2026-12-04",
+    "created_at": "2026-12-04T01:27:24+00:00",
+    "status": "PENDING",
+    "actual_winner": null,
+    "score": null,
+    "pnl": 0.0,
+    "flat_pnl": 0.0,
+    "circuit": "WTA",
+    "tourney_name": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "surface": "Hard",
+    "date": "2026-12-04",
+    "round": "Round of 32",
+    "p1_name": "Teodora Kostovic",
+    "p2_name": "Weronika Falkowska",
+    "p1_prob": 67.8,
+    "p2_prob": 32.2,
+    "p1_model_prob": 64.4,
+    "p1_odds": 1.38,
+    "p2_odds": 2.9,
+    "recommended_pick": "Teodora Kostovic",
+    "best_ev": 0.0,
+    "best_edge": 0.0,
+    "best_stake": 0.0,
+    "best_odds": 0.0,
+    "sets_games": {
+      "best_of": 3,
+      "single_set_prob_p1": 0.6207,
+      "single_set_prob_p2": 0.3793,
+      "p1_win_at_least_1_set_prob": 84.3,
+      "p2_win_at_least_1_set_prob": 69.7,
+      "p1_win_at_least_1_set_odds": 1.19,
+      "p2_win_at_least_1_set_odds": 1.44,
+      "prob_deciding_set": 53.9,
+      "fair_odds_deciding_set": 1.85,
+      "scoreline_probabilities": {
+        "Teodora Kostovic 2-0": 0.3032,
+        "Teodora Kostovic 2-1": 0.3347,
+        "Weronika Falkowska 2-1": 0.2045,
+        "Weronika Falkowska 2-0": 0.1575
+      },
+      "expected_total_games": 23.9,
+      "main_games_line": {
+        "line": 24.5,
+        "prob_over": 49.6,
+        "prob_under": 50.4,
+        "fair_odds_over": 2.02,
+        "fair_odds_under": 1.98
+      },
+      "primary_games_line": 24.5,
+      "games_lines": [
+        {
+          "line": 18.5,
+          "prob_over": 73.7,
+          "prob_under": 26.3,
+          "fair_odds_over": 1.36,
+          "fair_odds_under": 3.81,
+          "is_primary": false
+        },
+        {
+          "line": 19.5,
+          "prob_over": 66.9,
+          "prob_under": 33.1,
+          "fair_odds_over": 1.5,
+          "fair_odds_under": 3.02,
+          "is_primary": false
+        },
+        {
+          "line": 20.5,
+          "prob_over": 61.3,
+          "prob_under": 38.7,
+          "fair_odds_over": 1.63,
+          "fair_odds_under": 2.58,
+          "is_primary": false
+        },
+        {
+          "line": 21.5,
+          "prob_over": 57.3,
+          "prob_under": 42.7,
+          "fair_odds_over": 1.75,
+          "fair_odds_under": 2.34,
+          "is_primary": false
+        },
+        {
+          "line": 22.5,
+          "prob_over": 54.5,
+          "prob_under": 45.5,
+          "fair_odds_over": 1.84,
+          "fair_odds_under": 2.2,
+          "is_primary": false
+        },
+        {
+          "line": 23.5,
+          "prob_over": 52.1,
+          "prob_under": 47.9,
+          "fair_odds_over": 1.92,
+          "fair_odds_under": 2.09,
+          "is_primary": false
+        },
+        {
+          "line": 24.5,
+          "prob_over": 49.6,
+          "prob_under": 50.4,
+          "fair_odds_over": 2.02,
+          "fair_odds_under": 1.98,
+          "is_primary": true
+        },
+        {
+          "line": 25.5,
+          "prob_over": 46.2,
+          "prob_under": 53.8,
+          "fair_odds_over": 2.16,
+          "fair_odds_under": 1.86,
+          "is_primary": false
+        }
+      ],
+      "games_market_table": [
+        {
+          "Line": "O/U 18.5",
+          "P(Over) %": "73.7%",
+          "Fair Odds (Over)": 1.36,
+          "P(Under) %": "26.3%",
+          "Fair Odds (Under)": 3.81
+        },
+        {
+          "Line": "O/U 19.5",
+          "P(Over) %": "66.9%",
+          "Fair Odds (Over)": 1.5,
+          "P(Under) %": "33.1%",
+          "Fair Odds (Under)": 3.02
+        },
+        {
+          "Line": "O/U 20.5",
+          "P(Over) %": "61.3%",
+          "Fair Odds (Over)": 1.63,
+          "P(Under) %": "38.7%",
+          "Fair Odds (Under)": 2.58
+        },
+        {
+          "Line": "O/U 21.5",
+          "P(Over) %": "57.3%",
+          "Fair Odds (Over)": 1.75,
+          "P(Under) %": "42.7%",
+          "Fair Odds (Under)": 2.34
+        },
+        {
+          "Line": "O/U 22.5",
+          "P(Over) %": "54.5%",
+          "Fair Odds (Over)": 1.84,
+          "P(Under) %": "45.5%",
+          "Fair Odds (Under)": 2.2
+        },
+        {
+          "Line": "O/U 23.5",
+          "P(Over) %": "52.1%",
+          "Fair Odds (Over)": 1.92,
+          "P(Under) %": "47.9%",
+          "Fair Odds (Under)": 2.09
+        },
+        {
+          "Line": "O/U 24.5",
+          "P(Over) %": "49.6%",
+          "Fair Odds (Over)": 2.02,
+          "P(Under) %": "50.4%",
+          "Fair Odds (Under)": 1.98
+        },
+        {
+          "Line": "O/U 25.5",
+          "P(Over) %": "46.2%",
+          "Fair Odds (Over)": 2.16,
+          "P(Under) %": "53.8%",
+          "Fair Odds (Under)": 1.86
+        }
+      ]
+    },
+    "bookmaker": "Napoleon",
+    "reference_odds": {},
+    "kambi_event_id": null,
+    "kambi_swapped": null,
+    "pick_book": null,
+    "pick_better_elsewhere": null,
+    "updated_at": "2026-12-04T01:27:24+00:00",
+    "opening_p1_odds": 1.38,
+    "opening_p2_odds": 2.9,
+    "first_pick": null
+  },
+  {
+    "match_id": "WTA_Anastasia_Zolotareva_Valeriya_Strakhova_2026-12-04",
+    "created_at": "2026-12-04T01:27:24+00:00",
+    "status": "PENDING",
+    "actual_winner": null,
+    "score": null,
+    "pnl": 0.0,
+    "flat_pnl": 0.0,
+    "circuit": "WTA",
+    "tourney_name": "Quito Open",
+    "surface": "Hard",
+    "date": "2026-12-04",
+    "round": "Round of 32",
+    "p1_name": "Anastasia Zolotareva",
+    "p2_name": "Valeriya Strakhova",
+    "p1_prob": 39.1,
+    "p2_prob": 60.9,
+    "p1_model_prob": 43.7,
+    "p1_odds": 2.4,
+    "p2_odds": 1.54,
+    "recommended_pick": "Valeriya Strakhova",
+    "best_ev": 0.0,
+    "best_edge": 0.0,
+    "best_stake": 0.0,
+    "best_odds": 0.0,
+    "sets_games": {
+      "best_of": 3,
+      "single_set_prob_p1": 0.4267,
+      "single_set_prob_p2": 0.5733,
+      "p1_win_at_least_1_set_prob": 76.8,
+      "p2_win_at_least_1_set_prob": 80.6,
+      "p1_win_at_least_1_set_odds": 1.3,
+      "p2_win_at_least_1_set_odds": 1.24,
+      "prob_deciding_set": 57.4,
+      "fair_odds_deciding_set": 1.74,
+      "scoreline_probabilities": {
+        "Anastasia Zolotareva 2-0": 0.1942,
+        "Anastasia Zolotareva 2-1": 0.245,
+        "Valeriya Strakhova 2-1": 0.3291,
+        "Valeriya Strakhova 2-0": 0.2317
+      },
+      "expected_total_games": 24.5,
+      "main_games_line": {
+        "line": 25.5,
+        "prob_over": 50.4,
+        "prob_under": 49.6,
+        "fair_odds_over": 1.98,
+        "fair_odds_under": 2.02
+      },
+      "primary_games_line": 25.5,
+      "games_lines": [
+        {
+          "line": 18.5,
+          "prob_over": 76.6,
+          "prob_under": 23.4,
+          "fair_odds_over": 1.31,
+          "fair_odds_under": 4.28,
+          "is_primary": false
+        },
+        {
+          "line": 19.5,
+          "prob_over": 70.2,
+          "prob_under": 29.8,
+          "fair_odds_over": 1.43,
+          "fair_odds_under": 3.35,
+          "is_primary": false
+        },
+        {
+          "line": 20.5,
+          "prob_over": 64.8,
+          "prob_under": 35.2,
+          "fair_odds_over": 1.54,
+          "fair_odds_under": 2.84,
+          "is_primary": false
+        },
+        {
+          "line": 21.5,
+          "prob_over": 60.9,
+          "prob_under": 39.1,
+          "fair_odds_over": 1.64,
+          "fair_odds_under": 2.56,
+          "is_primary": false
+        },
+        {
+          "line": 22.5,
+          "prob_over": 58.2,
+          "prob_under": 41.8,
+          "fair_odds_over": 1.72,
+          "fair_odds_under": 2.39,
+          "is_primary": false
+        },
+        {
+          "line": 23.5,
+          "prob_over": 56.0,
+          "prob_under": 44.0,
+          "fair_odds_over": 1.79,
+          "fair_odds_under": 2.27,
+          "is_primary": false
+        },
+        {
+          "line": 24.5,
+          "prob_over": 53.6,
+          "prob_under": 46.4,
+          "fair_odds_over": 1.86,
+          "fair_odds_under": 2.16,
+          "is_primary": false
+        },
+        {
+          "line": 25.5,
+          "prob_over": 50.4,
+          "prob_under": 49.6,
+          "fair_odds_over": 1.98,
+          "fair_odds_under": 2.02,
+          "is_primary": true
+        }
+      ],
+      "games_market_table": [
+        {
+          "Line": "O/U 18.5",
+          "P(Over) %": "76.6%",
+          "Fair Odds (Over)": 1.31,
+          "P(Under) %": "23.4%",
+          "Fair Odds (Under)": 4.28
+        },
+        {
+          "Line": "O/U 19.5",
+          "P(Over) %": "70.2%",
+          "Fair Odds (Over)": 1.43,
+          "P(Under) %": "29.8%",
+          "Fair Odds (Under)": 3.35
+        },
+        {
+          "Line": "O/U 20.5",
+          "P(Over) %": "64.8%",
+          "Fair Odds (Over)": 1.54,
+          "P(Under) %": "35.2%",
+          "Fair Odds (Under)": 2.84
+        },
+        {
+          "Line": "O/U 21.5",
+          "P(Over) %": "60.9%",
+          "Fair Odds (Over)": 1.64,
+          "P(Under) %": "39.1%",
+          "Fair Odds (Under)": 2.56
+        },
+        {
+          "Line": "O/U 22.5",
+          "P(Over) %": "58.2%",
+          "Fair Odds (Over)": 1.72,
+          "P(Under) %": "41.8%",
+          "Fair Odds (Under)": 2.39
+        },
+        {
+          "Line": "O/U 23.5",
+          "P(Over) %": "56.0%",
+          "Fair Odds (Over)": 1.79,
+          "P(Under) %": "44.0%",
+          "Fair Odds (Under)": 2.27
+        },
+        {
+          "Line": "O/U 24.5",
+          "P(Over) %": "53.6%",
+          "Fair Odds (Over)": 1.86,
+          "P(Under) %": "46.4%",
+          "Fair Odds (Under)": 2.16
+        },
+        {
+          "Line": "O/U 25.5",
+          "P(Over) %": "50.4%",
+          "Fair Odds (Over)": 1.98,
+          "P(Under) %": "49.6%",
+          "Fair Odds (Under)": 2.02
+        }
+      ]
+    },
+    "bookmaker": "Napoleon",
+    "reference_odds": {},
+    "kambi_event_id": null,
+    "kambi_swapped": null,
+    "pick_book": null,
+    "pick_better_elsewhere": null,
+    "updated_at": "2026-12-04T01:27:24+00:00",
+    "opening_p1_odds": 2.4,
+    "opening_p2_odds": 1.54,
+    "first_pick": null
+  },
+  {
+    "match_id": "WTA_Marie_Vogt_Laura_Pigossi_2026-12-04",
+    "created_at": "2026-12-04T01:27:24+00:00",
+    "status": "PENDING",
+    "actual_winner": null,
+    "score": null,
+    "pnl": 0.0,
+    "flat_pnl": 0.0,
+    "circuit": "WTA",
+    "tourney_name": "Quito Open",
+    "surface": "Hard",
+    "date": "2026-12-04",
+    "round": "Round of 32",
+    "p1_name": "Marie Vogt",
+    "p2_name": "Laura Pigossi",
+    "p1_prob": 35.3,
+    "p2_prob": 64.7,
+    "p1_model_prob": 35.3,
+    "p1_odds": null,
+    "p2_odds": null,
+    "recommended_pick": "Laura Pigossi",
+    "best_ev": null,
+    "best_edge": null,
+    "best_stake": null,
+    "best_odds": null,
+    "sets_games": {
+      "best_of": 3,
+      "single_set_prob_p1": 0.4006,
+      "single_set_prob_p2": 0.5994,
+      "p1_win_at_least_1_set_prob": 74.5,
+      "p2_win_at_least_1_set_prob": 81.1,
+      "p1_win_at_least_1_set_odds": 1.34,
+      "p2_win_at_least_1_set_odds": 1.23,
+      "prob_deciding_set": 55.6,
+      "fair_odds_deciding_set": 1.8,
+      "scoreline_probabilities": {
+        "Marie Vogt 2-0": 0.1892,
+        "Marie Vogt 2-1": 0.2227,
+        "Laura Pigossi 2-1": 0.3333,
+        "Laura Pigossi 2-0": 0.2548
+      },
+      "expected_total_games": 24.2,
+      "main_games_line": {
+        "line": 24.5,
+        "prob_over": 51.5,
+        "prob_under": 48.5,
+        "fair_odds_over": 1.94,
+        "fair_odds_under": 2.06
+      },
+      "primary_games_line": 24.5,
+      "games_lines": [
+        {
+          "line": 18.5,
+          "prob_over": 75.1,
+          "prob_under": 24.9,
+          "fair_odds_over": 1.33,
+          "fair_odds_under": 4.02,
+          "is_primary": false
+        },
+        {
+          "line": 19.5,
+          "prob_over": 68.4,
+          "prob_under": 31.6,
+          "fair_odds_over": 1.46,
+          "fair_odds_under": 3.17,
+          "is_primary": false
+        },
+        {
+          "line": 20.5,
+          "prob_over": 63.0,
+          "prob_under": 37.0,
+          "fair_odds_over": 1.59,
+          "fair_odds_under": 2.7,
+          "is_primary": false
+        },
+        {
+          "line": 21.5,
+          "prob_over": 59.0,
+          "prob_under": 41.0,
+          "fair_odds_over": 1.69,
+          "fair_odds_under": 2.44,
+          "is_primary": false
+        },
+        {
+          "line": 22.5,
+          "prob_over": 56.2,
+          "prob_under": 43.8,
+          "fair_odds_over": 1.78,
+          "fair_odds_under": 2.29,
+          "is_primary": false
+        },
+        {
+          "line": 23.5,
+          "prob_over": 54.0,
+          "prob_under": 46.0,
+          "fair_odds_over": 1.85,
+          "fair_odds_under": 2.17,
+          "is_primary": false
+        },
+        {
+          "line": 24.5,
+          "prob_over": 51.5,
+          "prob_under": 48.5,
+          "fair_odds_over": 1.94,
+          "fair_odds_under": 2.06,
+          "is_primary": true
+        },
+        {
+          "line": 25.5,
+          "prob_over": 48.2,
+          "prob_under": 51.8,
+          "fair_odds_over": 2.07,
+          "fair_odds_under": 1.93,
+          "is_primary": false
+        }
+      ],
+      "games_market_table": [
+        {
+          "Line": "O/U 18.5",
+          "P(Over) %": "75.1%",
+          "Fair Odds (Over)": 1.33,
+          "P(Under) %": "24.9%",
+          "Fair Odds (Under)": 4.02
+        },
+        {
+          "Line": "O/U 19.5",
+          "P(Over) %": "68.4%",
+          "Fair Odds (Over)": 1.46,
+          "P(Under) %": "31.6%",
+          "Fair Odds (Under)": 3.17
+        },
+        {
+          "Line": "O/U 20.5",
+          "P(Over) %": "63.0%",
+          "Fair Odds (Over)": 1.59,
+          "P(Under) %": "37.0%",
+          "Fair Odds (Under)": 2.7
+        },
+        {
+          "Line": "O/U 21.5",
+          "P(Over) %": "59.0%",
+          "Fair Odds (Over)": 1.69,
+          "P(Under) %": "41.0%",
+          "Fair Odds (Under)": 2.44
+        },
+        {
+          "Line": "O/U 22.5",
+          "P(Over) %": "56.2%",
+          "Fair Odds (Over)": 1.78,
+          "P(Under) %": "43.8%",
+          "Fair Odds (Under)": 2.29
+        },
+        {
+          "Line": "O/U 23.5",
+          "P(Over) %": "54.0%",
+          "Fair Odds (Over)": 1.85,
+          "P(Under) %": "46.0%",
+          "Fair Odds (Under)": 2.17
+        },
+        {
+          "Line": "O/U 24.5",
+          "P(Over) %": "51.5%",
+          "Fair Odds (Over)": 1.94,
+          "P(Under) %": "48.5%",
+          "Fair Odds (Under)": 2.06
+        },
+        {
+          "Line": "O/U 25.5",
+          "P(Over) %": "48.2%",
+          "Fair Odds (Over)": 2.07,
+          "P(Under) %": "51.8%",
+          "Fair Odds (Under)": 1.93
+        }
+      ]
+    },
+    "bookmaker": null,
+    "reference_odds": null,
+    "kambi_event_id": null,
+    "kambi_swapped": null,
+    "pick_book": null,
+    "pick_better_elsewhere": null,
+    "updated_at": "2026-12-04T01:27:24+00:00",
+    "opening_p1_odds": null,
+    "opening_p2_odds": null,
+    "first_pick": null
+  },
+  {
+    "match_id": "WTA_Darja_Semenistaja_Diletta_Cherubini_2026-12-04",
+    "created_at": "2026-12-04T01:27:24+00:00",
+    "status": "PENDING",
+    "actual_winner": null,
+    "score": null,
+    "pnl": 0.0,
+    "flat_pnl": 0.0,
+    "circuit": "WTA",
+    "tourney_name": "Quito Open",
+    "surface": "Hard",
+    "date": "2026-12-04",
+    "round": "Round of 32",
+    "p1_name": "Darja Semenistaja",
+    "p2_name": "Diletta Cherubini",
+    "p1_prob": 79.0,
+    "p2_prob": 21.0,
+    "p1_model_prob": 50.9,
+    "p1_odds": 1.18,
+    "p2_odds": 4.45,
+    "recommended_pick": "Darja Semenistaja",
+    "best_ev": 0.0,
+    "best_edge": 0.0,
+    "best_stake": 0.0,
+    "best_odds": 0.0,
+    "sets_games": {
+      "best_of": 3,
+      "single_set_prob_p1": 0.7051,
+      "single_set_prob_p2": 0.2949,
+      "p1_win_at_least_1_set_prob": 85.8,
+      "p2_win_at_least_1_set_prob": 60.0,
+      "p1_win_at_least_1_set_odds": 1.17,
+      "p2_win_at_least_1_set_odds": 1.67,
+      "prob_deciding_set": 45.7,
+      "fair_odds_deciding_set": 2.19,
+      "scoreline_probabilities": {
+        "Darja Semenistaja 2-0": 0.4004,
+        "Darja Semenistaja 2-1": 0.3224,
+        "Diletta Cherubini 2-1": 0.1349,
+        "Diletta Cherubini 2-0": 0.1423
+      },
+      "expected_total_games": 22.6,
+      "main_games_line": {
+        "line": 21.5,
+        "prob_over": 48.8,
+        "prob_under": 51.2,
+        "fair_odds_over": 2.05,
+        "fair_odds_under": 1.95
+      },
+      "primary_games_line": 21.5,
+      "games_lines": [
+        {
+          "line": 18.5,
+          "prob_over": 67.0,
+          "prob_under": 33.0,
+          "fair_odds_over": 1.49,
+          "fair_odds_under": 3.03,
+          "is_primary": false
+        },
+        {
+          "line": 19.5,
+          "prob_over": 59.2,
+          "prob_under": 40.8,
+          "fair_odds_over": 1.69,
+          "fair_odds_under": 2.45,
+          "is_primary": false
+        },
+        {
+          "line": 20.5,
+          "prob_over": 53.1,
+          "prob_under": 46.9,
+          "fair_odds_over": 1.88,
+          "fair_odds_under": 2.13,
+          "is_primary": false
+        },
+        {
+          "line": 21.5,
+          "prob_over": 48.8,
+          "prob_under": 51.2,
+          "fair_odds_over": 2.05,
+          "fair_odds_under": 1.95,
+          "is_primary": true
+        },
+        {
+          "line": 22.5,
+          "prob_over": 45.9,
+          "prob_under": 54.1,
+          "fair_odds_over": 2.18,
+          "fair_odds_under": 1.85,
+          "is_primary": false
+        },
+        {
+          "line": 23.5,
+          "prob_over": 43.4,
+          "prob_under": 56.6,
+          "fair_odds_over": 2.3,
+          "fair_odds_under": 1.77,
+          "is_primary": false
+        },
+        {
+          "line": 24.5,
+          "prob_over": 40.7,
+          "prob_under": 59.3,
+          "fair_odds_over": 2.46,
+          "fair_odds_under": 1.69,
+          "is_primary": false
+        },
+        {
+          "line": 25.5,
+          "prob_over": 37.2,
+          "prob_under": 62.8,
+          "fair_odds_over": 2.69,
+          "fair_odds_under": 1.59,
+          "is_primary": false
+        }
+      ],
+      "games_market_table": [
+        {
+          "Line": "O/U 18.5",
+          "P(Over) %": "67.0%",
+          "Fair Odds (Over)": 1.49,
+          "P(Under) %": "33.0%",
+          "Fair Odds (Under)": 3.03
+        },
+        {
+          "Line": "O/U 19.5",
+          "P(Over) %": "59.2%",
+          "Fair Odds (Over)": 1.69,
+          "P(Under) %": "40.8%",
+          "Fair Odds (Under)": 2.45
+        },
+        {
+          "Line": "O/U 20.5",
+          "P(Over) %": "53.1%",
+          "Fair Odds (Over)": 1.88,
+          "P(Under) %": "46.9%",
+          "Fair Odds (Under)": 2.13
+        },
+        {
+          "Line": "O/U 21.5",
+          "P(Over) %": "48.8%",
+          "Fair Odds (Over)": 2.05,
+          "P(Under) %": "51.2%",
+          "Fair Odds (Under)": 1.95
+        },
+        {
+          "Line": "O/U 22.5",
+          "P(Over) %": "45.9%",
+          "Fair Odds (Over)": 2.18,
+          "P(Under) %": "54.1%",
+          "Fair Odds (Under)": 1.85
+        },
+        {
+          "Line": "O/U 23.5",
+          "P(Over) %": "43.4%",
+          "Fair Odds (Over)": 2.3,
+          "P(Under) %": "56.6%",
+          "Fair Odds (Under)": 1.77
+        },
+        {
+          "Line": "O/U 24.5",
+          "P(Over) %": "40.7%",
+          "Fair Odds (Over)": 2.46,
+          "P(Under) %": "59.3%",
+          "Fair Odds (Under)": 1.69
+        },
+        {
+          "Line": "O/U 25.5",
+          "P(Over) %": "37.2%",
+          "Fair Odds (Over)": 2.69,
+          "P(Under) %": "62.8%",
+          "Fair Odds (Under)": 1.59
+        }
+      ]
+    },
+    "bookmaker": "Napoleon",
+    "reference_odds": {},
+    "kambi_event_id": null,
+    "kambi_swapped": null,
+    "pick_book": null,
+    "pick_better_elsewhere": null,
+    "updated_at": "2026-12-04T01:27:24+00:00",
+    "opening_p1_odds": 1.18,
+    "opening_p2_odds": 4.45,
     "first_pick": null
   }
 ]
