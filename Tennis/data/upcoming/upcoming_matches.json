@@ -1,209 +1,112 @@
 [
   {
-    "match_id": "WTA_Zhang_Shuai_Mina_Hodzic_2026-12-04",
+    "match_id": "WTA_Zhang_Shuai_Aliona_Falei_2026-12-05",
     "circuit": "WTA",
     "tourney_name": "Open Angers Loire Tr\u00e9laz\u00e9",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "round": "Round of 32",
     "surface": "Hard",
     "p1_name": "Zhang Shuai",
-    "p2_name": "Mina Hodzic",
-    "best_of": 3,
-    "status": "Scheduled",
-    "is_real_schedule": true,
-    "p1_odds": 1.15,
-    "p2_odds": 4.9,
-    "reference_odds": {},
-    "belgian_books": {
-      "napoleon": {
-        "p1_odds": 1.15,
-        "p2_odds": 4.9
-      }
-    },
-    "price_books": {
-      "p1_odds": "napoleon",
-      "p2_odds": "napoleon"
-    },
-    "better_elsewhere": {},
-    "bookmaker": "Napoleon"
-  },
-  {
-    "match_id": "WTA_Elena_Pridankina_Aliona_Falei_2026-12-04",
-    "circuit": "WTA",
-    "tourney_name": "Open Angers Loire Tr\u00e9laz\u00e9",
-    "date": "2026-12-04",
-    "round": "Round of 32",
-    "surface": "Hard",
-    "p1_name": "Elena Pridankina",
     "p2_name": "Aliona Falei",
     "best_of": 3,
     "status": "Scheduled",
     "is_real_schedule": true,
-    "p1_odds": 1.97,
-    "p2_odds": 1.78,
+    "p2_odds": 2.1,
+    "p1_odds": 1.7,
     "reference_odds": {},
     "belgian_books": {
       "napoleon": {
-        "p1_odds": 1.97,
-        "p2_odds": 1.78
+        "p1_odds": 1.7,
+        "p2_odds": 2.1
       }
     },
     "price_books": {
-      "p1_odds": "napoleon",
-      "p2_odds": "napoleon"
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
     },
     "better_elsewhere": {},
     "bookmaker": "Napoleon"
   },
   {
-    "match_id": "WTA_Clara_Burel_Sonay_Kartal_2026-12-04",
+    "match_id": "WTA_Teodora_Kostovic_Clara_Burel_2026-12-05",
     "circuit": "WTA",
     "tourney_name": "Open Angers Loire Tr\u00e9laz\u00e9",
-    "date": "2026-12-04",
-    "round": "Round of 32",
-    "surface": "Hard",
-    "p1_name": "Clara Burel",
-    "p2_name": "Sonay Kartal",
-    "best_of": 3,
-    "status": "Scheduled",
-    "is_real_schedule": true,
-    "p1_odds": 2.87,
-    "p2_odds": 1.38,
-    "reference_odds": {},
-    "belgian_books": {
-      "napoleon": {
-        "p1_odds": 2.87,
-        "p2_odds": 1.38
-      }
-    },
-    "price_books": {
-      "p1_odds": "napoleon",
-      "p2_odds": "napoleon"
-    },
-    "better_elsewhere": {},
-    "bookmaker": "Napoleon"
-  },
-  {
-    "match_id": "WTA_Teodora_Kostovic_Weronika_Falkowska_2026-12-04",
-    "circuit": "WTA",
-    "tourney_name": "Open Angers Loire Tr\u00e9laz\u00e9",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "round": "Round of 32",
     "surface": "Hard",
     "p1_name": "Teodora Kostovic",
-    "p2_name": "Weronika Falkowska",
+    "p2_name": "Clara Burel",
     "best_of": 3,
     "status": "Scheduled",
     "is_real_schedule": true,
-    "p1_odds": 1.38,
-    "p2_odds": 2.9,
+    "p2_odds": 1.51,
+    "p1_odds": 2.45,
     "reference_odds": {},
     "belgian_books": {
       "napoleon": {
-        "p1_odds": 1.38,
-        "p2_odds": 2.9
+        "p1_odds": 2.45,
+        "p2_odds": 1.51
       }
     },
     "price_books": {
-      "p1_odds": "napoleon",
-      "p2_odds": "napoleon"
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
     },
     "better_elsewhere": {},
     "bookmaker": "Napoleon"
   },
   {
-    "match_id": "WTA_Anastasia_Zolotareva_Valeriya_Strakhova_2026-12-04",
+    "match_id": "WTA_Ipek_Oz_Laura_Pigossi_2026-12-05",
     "circuit": "WTA",
     "tourney_name": "Quito Open",
-    "date": "2026-12-04",
-    "round": "Round of 32",
-    "surface": "Hard",
-    "p1_name": "Anastasia Zolotareva",
-    "p2_name": "Valeriya Strakhova",
-    "best_of": 3,
-    "status": "Scheduled",
-    "is_real_schedule": true,
-    "p1_odds": 2.4,
-    "p2_odds": 1.54,
-    "reference_odds": {},
-    "belgian_books": {
-      "napoleon": {
-        "p1_odds": 2.4,
-        "p2_odds": 1.54
-      }
-    },
-    "price_books": {
-      "p1_odds": "napoleon",
-      "p2_odds": "napoleon"
-    },
-    "better_elsewhere": {},
-    "bookmaker": "Napoleon"
-  },
-  {
-    "match_id": "WTA_Marie_Vogt_Laura_Pigossi_2026-12-04",
-    "circuit": "WTA",
-    "tourney_name": "Quito Open",
-    "date": "2026-12-04",
-    "round": "Round of 32",
-    "surface": "Hard",
-    "p1_name": "Marie Vogt",
-    "p2_name": "Laura Pigossi",
-    "best_of": 3,
-    "status": "Scheduled",
-    "is_real_schedule": true
-  },
-  {
-    "match_id": "WTA_Darja_Semenistaja_Diletta_Cherubini_2026-12-04",
-    "circuit": "WTA",
-    "tourney_name": "Quito Open",
-    "date": "2026-12-04",
-    "round": "Round of 32",
-    "surface": "Hard",
-    "p1_name": "Darja Semenistaja",
-    "p2_name": "Diletta Cherubini",
-    "best_of": 3,
-    "status": "Scheduled",
-    "is_real_schedule": true,
-    "p1_odds": 1.18,
-    "p2_odds": 4.45,
-    "reference_odds": {},
-    "belgian_books": {
-      "napoleon": {
-        "p1_odds": 1.18,
-        "p2_odds": 4.45
-      }
-    },
-    "price_books": {
-      "p1_odds": "napoleon",
-      "p2_odds": "napoleon"
-    },
-    "better_elsewhere": {},
-    "bookmaker": "Napoleon"
-  },
-  {
-    "match_id": "WTA_Ipek_Oz_Julia_Riera_2026-12-04",
-    "circuit": "WTA",
-    "tourney_name": "Quito Open",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "round": "Round of 32",
     "surface": "Hard",
     "p1_name": "Ipek Oz",
-    "p2_name": "Julia Riera",
+    "p2_name": "Laura Pigossi",
     "best_of": 3,
     "status": "Scheduled",
     "is_real_schedule": true,
-    "p1_odds": 3.05,
-    "p2_odds": 1.34,
+    "p2_odds": 2.05,
+    "p1_odds": 1.74,
     "reference_odds": {},
     "belgian_books": {
       "napoleon": {
-        "p1_odds": 3.05,
-        "p2_odds": 1.34
+        "p1_odds": 1.74,
+        "p2_odds": 2.05
       }
     },
     "price_books": {
-      "p1_odds": "napoleon",
-      "p2_odds": "napoleon"
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Anastasia_Zolotareva_Darja_Semenistaja_2026-12-05",
+    "circuit": "WTA",
+    "tourney_name": "Quito Open",
+    "date": "2026-12-05",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Anastasia Zolotareva",
+    "p2_name": "Darja Semenistaja",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 1.33,
+    "p1_odds": 3.1,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 3.1,
+        "p2_odds": 1.33
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
     },
     "better_elsewhere": {},
     "bookmaker": "Napoleon"
