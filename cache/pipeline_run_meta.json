@@ -1,14 +1,14 @@
 {
-  "last_run_timestamp": "2026-12-05T05:08:18+00:00",
-  "date": "2026-12-05",
-  "duration_seconds": 399.3,
+  "last_run_timestamp": "2026-12-06T05:07:24+00:00",
+  "date": "2026-12-06",
+  "duration_seconds": 339.9,
   "status": "SUCCESS",
   "tennis": {
     "status": "SUCCESS",
-    "fixtures_synced": 4,
-    "predictions_logged": 4,
+    "fixtures_synced": 2,
+    "predictions_logged": 2,
     "prediction_failures": 0,
-    "reconciled": 8,
+    "reconciled": 4,
     "pending_unverified": 37,
     "retrain": {
       "due": false,
@@ -18,8 +18,8 @@
   },
   "football": {
     "status": "SUCCESS",
-    "fixtures_synced": 312,
-    "predictions_logged": 312,
+    "fixtures_synced": 377,
+    "predictions_logged": 377,
     "prediction_failures": 0,
     "reconciled": 0,
     "pending_unverified": 0,
