@@ -1,414 +1,15 @@
 {
   "EPL": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:04:16+00:00",
-    "data_end": "2026-11-23",
-    "n_train": 2205,
-    "n_validation": 472,
-    "n_test": 473,
-    "blend_weights": {
-      "ml_1x2": 0.0,
-      "ml_over25": 0.15,
-      "ml_btts": 0.6
-    },
-    "market_weights": {
-      "1x2": 0.0,
-      "over25": 0.25,
-      "btts": 0.0
-    },
-    "btts_gate": {
-      "btts_fitted": true,
-      "btts_validated": false,
-      "btts_test_vs_market": {
-        "n": 411,
-        "mean": 0.00124,
-        "se": 0.00278
-      }
-    },
-    "market_validated_markets": [
-      "1X2",
-      "Goals"
-    ],
-    "acc_1x2": 0.4820295983086681,
-    "log_loss_1x2": 1.0255,
-    "brier_1x2": 0.6159,
-    "acc_over25": 0.5750528541226215,
-    "log_loss_over25": 0.6867,
-    "acc_btts": 0.5623678646934461,
-    "log_loss_btts": 0.686,
-    "holdout_vs_market_1x2": {
-      "n": 473,
-      "model_log_loss": 1.0255,
-      "market_log_loss": 1.0234,
-      "log_loss_skill": 0.0021,
-      "model_brier": 0.6159,
-      "market_brier": 0.6149
-    },
-    "holdout_vs_market_1x2_ml_only": {
-      "n": 473,
-      "model_log_loss": 1.0465,
-      "market_log_loss": 1.0234,
-      "log_loss_skill": 0.0231,
-      "model_brier": 0.6294,
-      "market_brier": 0.6149
-    },
-    "holdout_vs_market_over25": {
-      "n": 473,
-      "model_log_loss": 0.6867,
-      "market_log_loss": 0.6918,
-      "log_loss_skill": -0.0052,
-      "model_brier": 0.2467,
-      "market_brier": 0.2492
-    },
-    "heuristic_corners_o95": {
-      "n": 473,
-      "log_loss": 0.6904,
-      "base_rate_log_loss": 0.6913,
-      "skill": -0.0009
-    },
-    "heuristic_cards_o35": {
-      "n": 473,
-      "log_loss": 0.6894,
-      "base_rate_log_loss": 0.7053,
-      "skill": -0.0159
-    },
-    "holdout_final_vs_market_1x2": {
-      "n": 473,
-      "model_log_loss": 1.0234,
-      "market_log_loss": 1.0234,
-      "log_loss_skill": 0.0,
-      "model_brier": 0.6149,
-      "market_brier": 0.6149
-    },
-    "backtest_1x2_model_only": {
-      "events": 473,
-      "bets": 102,
-      "wins": 40,
-      "roi_pct": -3.4,
-      "claimed_ev_pct": 10.6
-    },
-    "backtest_1x2_market_aware": {
-      "events": 473,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    },
-    "backtest_over25_model_only": {
-      "events": 473,
-      "bets": 179,
-      "wins": 91,
-      "roi_pct": 7.6,
-      "claimed_ev_pct": 9.8
-    },
-    "backtest_over25_market_aware": {
-      "events": 473,
-      "bets": 5,
-      "wins": 2,
-      "roi_pct": 10.0,
-      "claimed_ev_pct": 5.6
-    },
-    "holdout_vs_market_btts": {
-      "n": 411,
-      "model_log_loss": 0.6819,
-      "market_log_loss": 0.6791,
-      "log_loss_skill": 0.0027,
-      "model_brier": 0.2444,
-      "market_brier": 0.243
-    },
-    "holdout_final_vs_market_btts": {
-      "n": 411,
-      "model_log_loss": 0.6791,
-      "market_log_loss": 0.6791,
-      "log_loss_skill": 0.0,
-      "model_brier": 0.243,
-      "market_brier": 0.243
-    },
-    "backtest_btts_market_aware": {
-      "events": 411,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    }
-  },
-  "LaLiga": {
-    "schema_version": 4,
-    "trained_at": "2026-11-30T05:04:26+00:00",
-    "data_end": "2026-11-23",
-    "n_train": 2218,
+    "trained_at": "2026-12-07T05:05:15+00:00",
+    "data_end": "2026-12-03",
+    "n_train": 2219,
     "n_validation": 475,
     "n_test": 476,
     "blend_weights": {
       "ml_1x2": 0.0,
-      "ml_over25": 0.0,
-      "ml_btts": 0.35
-    },
-    "market_weights": {
-      "1x2": 0.0,
-      "over25": 0.25,
-      "btts": 0.0
-    },
-    "btts_gate": {
-      "btts_fitted": true,
-      "btts_validated": false,
-      "btts_test_vs_market": {
-        "n": 416,
-        "mean": 0.00245,
-        "se": 0.0011
-      }
-    },
-    "market_validated_markets": [
-      "1X2",
-      "Goals"
-    ],
-    "acc_1x2": 0.5336134453781513,
-    "log_loss_1x2": 0.9676,
-    "brier_1x2": 0.573,
-    "acc_over25": 0.5966386554621849,
-    "log_loss_over25": 0.6673,
-    "acc_btts": 0.5441176470588235,
-    "log_loss_btts": 0.6829,
-    "holdout_vs_market_1x2": {
-      "n": 476,
-      "model_log_loss": 0.9676,
-      "market_log_loss": 0.9513,
-      "log_loss_skill": 0.0163,
-      "model_brier": 0.573,
-      "market_brier": 0.5624
-    },
-    "holdout_vs_market_1x2_ml_only": {
-      "n": 476,
-      "model_log_loss": 0.9953,
-      "market_log_loss": 0.9513,
-      "log_loss_skill": 0.044,
-      "model_brier": 0.5903,
-      "market_brier": 0.5624
-    },
-    "holdout_vs_market_over25": {
-      "n": 476,
-      "model_log_loss": 0.6673,
-      "market_log_loss": 0.6616,
-      "log_loss_skill": 0.0056,
-      "model_brier": 0.2374,
-      "market_brier": 0.2349
-    },
-    "heuristic_corners_o95": {
-      "n": 476,
-      "log_loss": 0.69,
-      "base_rate_log_loss": 0.6947,
-      "skill": -0.0047
-    },
-    "heuristic_cards_o35": {
-      "n": 476,
-      "log_loss": 0.6459,
-      "base_rate_log_loss": 0.644,
-      "skill": 0.0019
-    },
-    "holdout_final_vs_market_1x2": {
-      "n": 476,
-      "model_log_loss": 0.9513,
-      "market_log_loss": 0.9513,
-      "log_loss_skill": 0.0,
-      "model_brier": 0.5624,
-      "market_brier": 0.5624
-    },
-    "backtest_1x2_model_only": {
-      "events": 476,
-      "bets": 138,
-      "wins": 56,
-      "roi_pct": -6.9,
-      "claimed_ev_pct": 11.0
-    },
-    "backtest_1x2_market_aware": {
-      "events": 476,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    },
-    "backtest_over25_model_only": {
-      "events": 476,
-      "bets": 167,
-      "wins": 78,
-      "roi_pct": -1.1,
-      "claimed_ev_pct": 10.0
-    },
-    "backtest_over25_market_aware": {
-      "events": 476,
-      "bets": 6,
-      "wins": 1,
-      "roi_pct": -46.7,
-      "claimed_ev_pct": 4.7
-    },
-    "holdout_vs_market_btts": {
-      "n": 416,
-      "model_log_loss": 0.683,
-      "market_log_loss": 0.6728,
-      "log_loss_skill": 0.0102,
-      "model_brier": 0.245,
-      "market_brier": 0.24
-    },
-    "holdout_final_vs_market_btts": {
-      "n": 416,
-      "model_log_loss": 0.6728,
-      "market_log_loss": 0.6728,
-      "log_loss_skill": 0.0,
-      "model_brier": 0.24,
-      "market_brier": 0.24
-    },
-    "backtest_btts_market_aware": {
-      "events": 416,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    }
-  },
-  "SerieA": {
-    "schema_version": 4,
-    "trained_at": "2026-11-30T05:04:35+00:00",
-    "data_end": "2026-11-23",
-    "n_train": 2212,
-    "n_validation": 474,
-    "n_test": 474,
-    "blend_weights": {
-      "ml_1x2": 0.0,
-      "ml_over25": 0.0,
-      "ml_btts": 0.25
-    },
-    "market_weights": {
-      "1x2": 0.0,
-      "over25": 0.0,
-      "btts": 0.0
-    },
-    "btts_gate": {
-      "btts_fitted": true,
-      "btts_validated": false,
-      "btts_test_vs_market": {
-        "n": 402,
-        "mean": 0.0,
-        "se": 0.0
-      }
-    },
-    "market_validated_markets": [
-      "1X2",
-      "Goals"
-    ],
-    "acc_1x2": 0.5421940928270043,
-    "log_loss_1x2": 0.9674,
-    "brier_1x2": 0.574,
-    "acc_over25": 0.5232067510548524,
-    "log_loss_over25": 0.6984,
-    "acc_btts": 0.5358649789029536,
-    "log_loss_btts": 0.6925,
-    "holdout_vs_market_1x2": {
-      "n": 474,
-      "model_log_loss": 0.9674,
-      "market_log_loss": 0.9562,
-      "log_loss_skill": 0.0112,
-      "model_brier": 0.574,
-      "market_brier": 0.5659
-    },
-    "holdout_vs_market_1x2_ml_only": {
-      "n": 474,
-      "model_log_loss": 0.9906,
-      "market_log_loss": 0.9562,
-      "log_loss_skill": 0.0344,
-      "model_brier": 0.5886,
-      "market_brier": 0.5659
-    },
-    "holdout_vs_market_over25": {
-      "n": 474,
-      "model_log_loss": 0.6984,
-      "market_log_loss": 0.6958,
-      "log_loss_skill": 0.0026,
-      "model_brier": 0.2525,
-      "market_brier": 0.2512
-    },
-    "heuristic_corners_o95": {
-      "n": 474,
-      "log_loss": 0.6901,
-      "base_rate_log_loss": 0.7079,
-      "skill": -0.0178
-    },
-    "heuristic_cards_o35": {
-      "n": 474,
-      "log_loss": 0.6931,
-      "base_rate_log_loss": 0.7818,
-      "skill": -0.0887
-    },
-    "holdout_final_vs_market_1x2": {
-      "n": 474,
-      "model_log_loss": 0.9562,
-      "market_log_loss": 0.9562,
-      "log_loss_skill": 0.0,
-      "model_brier": 0.5659,
-      "market_brier": 0.5659
-    },
-    "backtest_1x2_model_only": {
-      "events": 474,
-      "bets": 82,
-      "wins": 26,
-      "roi_pct": -19.6,
-      "claimed_ev_pct": 11.3
-    },
-    "backtest_1x2_market_aware": {
-      "events": 474,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    },
-    "backtest_over25_model_only": {
-      "events": 474,
-      "bets": 196,
-      "wins": 88,
-      "roi_pct": -3.3,
-      "claimed_ev_pct": 9.5
-    },
-    "backtest_over25_market_aware": {
-      "events": 474,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    },
-    "holdout_vs_market_btts": {
-      "n": 402,
-      "model_log_loss": 0.6935,
-      "market_log_loss": 0.6926,
-      "log_loss_skill": 0.0009,
-      "model_brier": 0.2502,
-      "market_brier": 0.2497
-    },
-    "holdout_final_vs_market_btts": {
-      "n": 402,
-      "model_log_loss": 0.6926,
-      "market_log_loss": 0.6926,
-      "log_loss_skill": 0.0,
-      "model_brier": 0.2497,
-      "market_brier": 0.2497
-    },
-    "backtest_btts_market_aware": {
-      "events": 402,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    }
-  },
-  "Bundesliga": {
-    "schema_version": 4,
-    "trained_at": "2026-11-30T05:04:42+00:00",
-    "data_end": "2026-11-22",
-    "n_train": 1776,
-    "n_validation": 381,
-    "n_test": 381,
-    "blend_weights": {
-      "ml_1x2": 0.25,
-      "ml_over25": 0.0,
-      "ml_btts": 0.0
+      "ml_over25": 0.2,
+      "ml_btts": 0.6
     },
     "market_weights": {
       "1x2": 0.0,
@@ -419,395 +20,129 @@
       "btts_fitted": true,
       "btts_validated": false,
       "btts_test_vs_market": {
-        "n": 326,
-        "mean": -0.00033,
-        "se": 0.00223
+        "n": 394,
+        "mean": 0.00041,
+        "se": 0.00249
       }
     },
     "market_validated_markets": [
       "1X2",
       "Goals"
     ],
-    "acc_1x2": 0.5564304461942258,
-    "log_loss_1x2": 0.9666,
-    "brier_1x2": 0.573,
-    "acc_over25": 0.6272965879265092,
-    "log_loss_over25": 0.6453,
-    "acc_btts": 0.5958005249343832,
-    "log_loss_btts": 0.6708,
+    "acc_1x2": 0.4789915966386555,
+    "log_loss_1x2": 1.0257,
+    "brier_1x2": 0.6158,
+    "acc_over25": 0.5819327731092437,
+    "log_loss_over25": 0.6852,
+    "acc_btts": 0.5630252100840336,
+    "log_loss_btts": 0.6838,
     "holdout_vs_market_1x2": {
-      "n": 381,
-      "model_log_loss": 0.9666,
-      "market_log_loss": 0.9518,
-      "log_loss_skill": 0.0149,
-      "model_brier": 0.573,
-      "market_brier": 0.5627
+      "n": 476,
+      "model_log_loss": 1.0257,
+      "market_log_loss": 1.0231,
+      "log_loss_skill": 0.0026,
+      "model_brier": 0.6158,
+      "market_brier": 0.6149
     },
     "holdout_vs_market_1x2_ml_only": {
-      "n": 381,
-      "model_log_loss": 0.9964,
-      "market_log_loss": 0.9518,
-      "log_loss_skill": 0.0447,
-      "model_brier": 0.5944,
-      "market_brier": 0.5627
+      "n": 476,
+      "model_log_loss": 1.0463,
+      "market_log_loss": 1.0231,
+      "log_loss_skill": 0.0233,
+      "model_brier": 0.629,
+      "market_brier": 0.6149
     },
     "holdout_vs_market_over25": {
-      "n": 381,
-      "model_log_loss": 0.6453,
-      "market_log_loss": 0.6355,
-      "log_loss_skill": 0.0098,
-      "model_brier": 0.2269,
-      "market_brier": 0.2225
+      "n": 476,
+      "model_log_loss": 0.6852,
+      "market_log_loss": 0.6903,
+      "log_loss_skill": -0.0051,
+      "model_brier": 0.246,
+      "market_brier": 0.2485
     },
     "heuristic_corners_o95": {
-      "n": 381,
-      "log_loss": 0.6887,
-      "base_rate_log_loss": 0.6924,
-      "skill": -0.0037
+      "n": 476,
+      "log_loss": 0.6907,
+      "base_rate_log_loss": 0.6912,
+      "skill": -0.0005
     },
     "heuristic_cards_o35": {
-      "n": 381,
-      "log_loss": 0.685,
-      "base_rate_log_loss": 0.693,
-      "skill": -0.008
+      "n": 476,
+      "log_loss": 0.6862,
+      "base_rate_log_loss": 0.7047,
+      "skill": -0.0185
     },
     "holdout_final_vs_market_1x2": {
-      "n": 381,
-      "model_log_loss": 0.9518,
-      "market_log_loss": 0.9518,
+      "n": 476,
+      "model_log_loss": 1.0231,
+      "market_log_loss": 1.0231,
       "log_loss_skill": 0.0,
-      "model_brier": 0.5627,
-      "market_brier": 0.5627
+      "model_brier": 0.6149,
+      "market_brier": 0.6149
     },
     "backtest_1x2_model_only": {
-      "events": 381,
-      "bets": 80,
-      "wins": 31,
-      "roi_pct": -5.6,
-      "claimed_ev_pct": 10.8
+      "events": 476,
+      "bets": 101,
+      "wins": 42,
+      "roi_pct": 2.3,
+      "claimed_ev_pct": 10.6
     },
     "backtest_1x2_market_aware": {
-      "events": 381,
+      "events": 476,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     },
     "backtest_over25_model_only": {
-      "events": 381,
-      "bets": 131,
-      "wins": 54,
-      "roi_pct": -5.8,
-      "claimed_ev_pct": 12.6
+      "events": 476,
+      "bets": 186,
+      "wins": 97,
+      "roi_pct": 12.6,
+      "claimed_ev_pct": 9.4
     },
     "backtest_over25_market_aware": {
-      "events": 381,
-      "bets": 34,
+      "events": 476,
+      "bets": 40,
       "wins": 15,
-      "roi_pct": 9.8,
-      "claimed_ev_pct": 7.1
+      "roi_pct": -9.7,
+      "claimed_ev_pct": 5.5
     },
     "holdout_vs_market_btts": {
-      "n": 326,
-      "model_log_loss": 0.6705,
-      "market_log_loss": 0.6684,
-      "log_loss_skill": 0.0021,
-      "model_brier": 0.2388,
-      "market_brier": 0.2377
+      "n": 394,
+      "model_log_loss": 0.6801,
+      "market_log_loss": 0.6781,
+      "log_loss_skill": 0.002,
+      "model_brier": 0.2435,
+      "market_brier": 0.2425
     },
     "holdout_final_vs_market_btts": {
-      "n": 326,
-      "model_log_loss": 0.6684,
-      "market_log_loss": 0.6684,
+      "n": 394,
+      "model_log_loss": 0.6781,
+      "market_log_loss": 0.6781,
       "log_loss_skill": 0.0,
-      "model_brier": 0.2377,
-      "market_brier": 0.2377
+      "model_brier": 0.2425,
+      "market_brier": 0.2425
     },
     "backtest_btts_market_aware": {
-      "events": 326,
+      "events": 394,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     }
   },
-  "Ligue1": {
+  "LaLiga": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:04:51+00:00",
-    "data_end": "2026-11-22",
-    "n_train": 1971,
-    "n_validation": 422,
-    "n_test": 423,
-    "blend_weights": {
-      "ml_1x2": 0.0,
-      "ml_over25": 0.55,
-      "ml_btts": 0.65
-    },
-    "market_weights": {
-      "1x2": 0.0,
-      "over25": 0.05,
-      "btts": 0.0
-    },
-    "btts_gate": {
-      "btts_fitted": true,
-      "btts_validated": false,
-      "btts_test_vs_market": {
-        "n": 364,
-        "mean": 0.0,
-        "se": 0.0
-      }
-    },
-    "market_validated_markets": [
-      "1X2",
-      "Goals"
-    ],
-    "acc_1x2": 0.541371158392435,
-    "log_loss_1x2": 0.9848,
-    "brier_1x2": 0.5869,
-    "acc_over25": 0.5721040189125296,
-    "log_loss_over25": 0.6815,
-    "acc_btts": 0.5366430260047281,
-    "log_loss_btts": 0.6892,
-    "holdout_vs_market_1x2": {
-      "n": 423,
-      "model_log_loss": 0.9848,
-      "market_log_loss": 0.9706,
-      "log_loss_skill": 0.0142,
-      "model_brier": 0.5869,
-      "market_brier": 0.5779
-    },
-    "holdout_vs_market_1x2_ml_only": {
-      "n": 423,
-      "model_log_loss": 0.9987,
-      "market_log_loss": 0.9706,
-      "log_loss_skill": 0.0282,
-      "model_brier": 0.5959,
-      "market_brier": 0.5779
-    },
-    "holdout_vs_market_over25": {
-      "n": 423,
-      "model_log_loss": 0.6815,
-      "market_log_loss": 0.6698,
-      "log_loss_skill": 0.0116,
-      "model_brier": 0.2442,
-      "market_brier": 0.2384
-    },
-    "heuristic_corners_o95": {
-      "n": 423,
-      "log_loss": 0.688,
-      "base_rate_log_loss": 0.6911,
-      "skill": -0.0032
-    },
-    "heuristic_cards_o35": {
-      "n": 423,
-      "log_loss": 0.6812,
-      "base_rate_log_loss": 0.6859,
-      "skill": -0.0046
-    },
-    "holdout_final_vs_market_1x2": {
-      "n": 423,
-      "model_log_loss": 0.9706,
-      "market_log_loss": 0.9706,
-      "log_loss_skill": 0.0,
-      "model_brier": 0.5779,
-      "market_brier": 0.5779
-    },
-    "backtest_1x2_model_only": {
-      "events": 423,
-      "bets": 126,
-      "wins": 44,
-      "roi_pct": -18.2,
-      "claimed_ev_pct": 12.9
-    },
-    "backtest_1x2_market_aware": {
-      "events": 423,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    },
-    "backtest_over25_model_only": {
-      "events": 423,
-      "bets": 183,
-      "wins": 65,
-      "roi_pct": -16.2,
-      "claimed_ev_pct": 10.2
-    },
-    "backtest_over25_market_aware": {
-      "events": 423,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    },
-    "holdout_vs_market_btts": {
-      "n": 364,
-      "model_log_loss": 0.6909,
-      "market_log_loss": 0.6847,
-      "log_loss_skill": 0.0062,
-      "model_brier": 0.2489,
-      "market_brier": 0.2458
-    },
-    "holdout_final_vs_market_btts": {
-      "n": 364,
-      "model_log_loss": 0.6847,
-      "market_log_loss": 0.6847,
-      "log_loss_skill": 0.0,
-      "model_brier": 0.2458,
-      "market_brier": 0.2458
-    },
-    "backtest_btts_market_aware": {
-      "events": 364,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    }
-  },
-  "Belgium": {
-    "schema_version": 4,
-    "trained_at": "2026-11-30T05:04:58+00:00",
-    "data_end": "2026-11-22",
-    "n_train": 1703,
-    "n_validation": 365,
-    "n_test": 365,
+    "trained_at": "2026-12-07T05:05:32+00:00",
+    "data_end": "2026-12-02",
+    "n_train": 2226,
+    "n_validation": 477,
+    "n_test": 478,
     "blend_weights": {
       "ml_1x2": 0.0,
       "ml_over25": 0.0,
-      "ml_btts": 0.3
-    },
-    "market_weights": {
-      "1x2": 0.1,
-      "over25": 0.0,
-      "btts": 0.0
-    },
-    "btts_gate": {
-      "btts_fitted": true,
-      "btts_validated": false,
-      "btts_test_vs_market": {
-        "n": 320,
-        "mean": 0.0,
-        "se": 0.0
-      }
-    },
-    "market_validated_markets": [
-      "1X2",
-      "Goals"
-    ],
-    "acc_1x2": 0.5041095890410959,
-    "log_loss_1x2": 0.999,
-    "brier_1x2": 0.5976,
-    "acc_over25": 0.5150684931506849,
-    "log_loss_over25": 0.6966,
-    "acc_btts": 0.5068493150684932,
-    "log_loss_btts": 0.6937,
-    "holdout_vs_market_1x2": {
-      "n": 365,
-      "model_log_loss": 0.999,
-      "market_log_loss": 0.9888,
-      "log_loss_skill": 0.0101,
-      "model_brier": 0.5976,
-      "market_brier": 0.5893
-    },
-    "holdout_vs_market_1x2_ml_only": {
-      "n": 365,
-      "model_log_loss": 1.0369,
-      "market_log_loss": 0.9888,
-      "log_loss_skill": 0.0481,
-      "model_brier": 0.6225,
-      "market_brier": 0.5893
-    },
-    "holdout_vs_market_over25": {
-      "n": 365,
-      "model_log_loss": 0.6966,
-      "market_log_loss": 0.6848,
-      "log_loss_skill": 0.0118,
-      "model_brier": 0.2516,
-      "market_brier": 0.2459
-    },
-    "heuristic_corners_o95": {
-      "n": 365,
-      "log_loss": 0.6859,
-      "base_rate_log_loss": 0.686,
-      "skill": -0.0001
-    },
-    "heuristic_cards_o35": {
-      "n": 365,
-      "log_loss": 0.6841,
-      "base_rate_log_loss": 0.6953,
-      "skill": -0.0113
-    },
-    "holdout_final_vs_market_1x2": {
-      "n": 365,
-      "model_log_loss": 0.9891,
-      "market_log_loss": 0.9888,
-      "log_loss_skill": 0.0003,
-      "model_brier": 0.5896,
-      "market_brier": 0.5893
-    },
-    "backtest_1x2_model_only": {
-      "events": 365,
-      "bets": 70,
-      "wins": 22,
-      "roi_pct": -20.2,
-      "claimed_ev_pct": 10.5
-    },
-    "backtest_1x2_market_aware": {
-      "events": 365,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    },
-    "backtest_over25_model_only": {
-      "events": 365,
-      "bets": 153,
-      "wins": 66,
-      "roi_pct": -13.5,
-      "claimed_ev_pct": 11.4
-    },
-    "backtest_over25_market_aware": {
-      "events": 365,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    },
-    "holdout_vs_market_btts": {
-      "n": 320,
-      "model_log_loss": 0.696,
-      "market_log_loss": 0.7042,
-      "log_loss_skill": -0.0082,
-      "model_brier": 0.2514,
-      "market_brier": 0.2554
-    },
-    "holdout_final_vs_market_btts": {
-      "n": 320,
-      "model_log_loss": 0.7042,
-      "market_log_loss": 0.7042,
-      "log_loss_skill": 0.0,
-      "model_brier": 0.2554,
-      "market_brier": 0.2554
-    },
-    "backtest_btts_market_aware": {
-      "events": 320,
-      "bets": 0,
-      "wins": 0,
-      "roi_pct": null,
-      "claimed_ev_pct": null
-    }
-  },
-  "Eredivisie": {
-    "schema_version": 4,
-    "trained_at": "2026-11-30T05:05:05+00:00",
-    "data_end": "2026-11-22",
-    "n_train": 1743,
-    "n_validation": 374,
-    "n_test": 374,
-    "blend_weights": {
-      "ml_1x2": 0.0,
-      "ml_over25": 0.6,
-      "ml_btts": 0.75
+      "ml_btts": 0.2
     },
     "market_weights": {
       "1x2": 0.0,
@@ -818,129 +153,129 @@
       "btts_fitted": true,
       "btts_validated": false,
       "btts_test_vs_market": {
-        "n": 319,
-        "mean": 0.00497,
-        "se": 0.00289
+        "n": 406,
+        "mean": 0.0014,
+        "se": 0.00073
       }
     },
     "market_validated_markets": [
       "1X2",
       "Goals"
     ],
-    "acc_1x2": 0.5080213903743316,
-    "log_loss_1x2": 1.0077,
-    "brier_1x2": 0.6036,
-    "acc_over25": 0.6497326203208557,
-    "log_loss_over25": 0.6412,
-    "acc_btts": 0.6657754010695187,
-    "log_loss_btts": 0.6608,
+    "acc_1x2": 0.5292887029288703,
+    "log_loss_1x2": 0.9705,
+    "brier_1x2": 0.575,
+    "acc_over25": 0.602510460251046,
+    "log_loss_over25": 0.6648,
+    "acc_btts": 0.5481171548117155,
+    "log_loss_btts": 0.682,
     "holdout_vs_market_1x2": {
-      "n": 374,
-      "model_log_loss": 1.0077,
-      "market_log_loss": 0.9996,
-      "log_loss_skill": 0.0081,
-      "model_brier": 0.6036,
-      "market_brier": 0.5974
+      "n": 478,
+      "model_log_loss": 0.9705,
+      "market_log_loss": 0.9535,
+      "log_loss_skill": 0.017,
+      "model_brier": 0.575,
+      "market_brier": 0.5634
     },
     "holdout_vs_market_1x2_ml_only": {
-      "n": 374,
-      "model_log_loss": 1.0183,
-      "market_log_loss": 0.9996,
-      "log_loss_skill": 0.0188,
-      "model_brier": 0.6104,
-      "market_brier": 0.5974
+      "n": 478,
+      "model_log_loss": 0.9983,
+      "market_log_loss": 0.9535,
+      "log_loss_skill": 0.0448,
+      "model_brier": 0.5927,
+      "market_brier": 0.5634
     },
     "holdout_vs_market_over25": {
-      "n": 374,
-      "model_log_loss": 0.6412,
-      "market_log_loss": 0.632,
-      "log_loss_skill": 0.0092,
-      "model_brier": 0.2248,
-      "market_brier": 0.2205
+      "n": 478,
+      "model_log_loss": 0.6648,
+      "market_log_loss": 0.6588,
+      "log_loss_skill": 0.006,
+      "model_brier": 0.2363,
+      "market_brier": 0.2336
     },
     "heuristic_corners_o95": {
-      "n": 374,
-      "log_loss": 0.6993,
-      "base_rate_log_loss": 0.6849,
-      "skill": 0.0144
+      "n": 478,
+      "log_loss": 0.6896,
+      "base_rate_log_loss": 0.6949,
+      "skill": -0.0054
     },
     "heuristic_cards_o35": {
-      "n": 374,
-      "log_loss": 0.6931,
-      "base_rate_log_loss": 0.6689,
-      "skill": 0.0242
+      "n": 478,
+      "log_loss": 0.6429,
+      "base_rate_log_loss": 0.6385,
+      "skill": 0.0044
     },
     "holdout_final_vs_market_1x2": {
-      "n": 374,
-      "model_log_loss": 0.9996,
-      "market_log_loss": 0.9996,
+      "n": 478,
+      "model_log_loss": 0.9535,
+      "market_log_loss": 0.9535,
       "log_loss_skill": 0.0,
-      "model_brier": 0.5974,
-      "market_brier": 0.5974
+      "model_brier": 0.5634,
+      "market_brier": 0.5634
     },
     "backtest_1x2_model_only": {
-      "events": 374,
-      "bets": 89,
-      "wins": 29,
-      "roi_pct": -22.4,
-      "claimed_ev_pct": 10.5
+      "events": 478,
+      "bets": 137,
+      "wins": 54,
+      "roi_pct": -9.5,
+      "claimed_ev_pct": 11.2
     },
     "backtest_1x2_market_aware": {
-      "events": 374,
+      "events": 478,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     },
     "backtest_over25_model_only": {
-      "events": 374,
-      "bets": 131,
-      "wins": 44,
-      "roi_pct": -10.6,
-      "claimed_ev_pct": 11.4
+      "events": 478,
+      "bets": 167,
+      "wins": 79,
+      "roi_pct": -0.1,
+      "claimed_ev_pct": 10.0
     },
     "backtest_over25_market_aware": {
-      "events": 374,
-      "bets": 1,
+      "events": 478,
+      "bets": 2,
       "wins": 1,
-      "roi_pct": 155.0,
-      "claimed_ev_pct": 6.1
+      "roi_pct": 60.0,
+      "claimed_ev_pct": 3.5
     },
     "holdout_vs_market_btts": {
-      "n": 319,
-      "model_log_loss": 0.6637,
-      "market_log_loss": 0.649,
-      "log_loss_skill": 0.0146,
-      "model_brier": 0.2353,
-      "market_brier": 0.2284
+      "n": 406,
+      "model_log_loss": 0.6835,
+      "market_log_loss": 0.6743,
+      "log_loss_skill": 0.0092,
+      "model_brier": 0.2452,
+      "market_brier": 0.2408
     },
     "holdout_final_vs_market_btts": {
-      "n": 319,
-      "model_log_loss": 0.649,
-      "market_log_loss": 0.649,
+      "n": 406,
+      "model_log_loss": 0.6743,
+      "market_log_loss": 0.6743,
       "log_loss_skill": 0.0,
-      "model_brier": 0.2284,
-      "market_brier": 0.2284
+      "model_brier": 0.2408,
+      "market_brier": 0.2408
     },
     "backtest_btts_market_aware": {
-      "events": 319,
+      "events": 406,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     }
   },
-  "PrimeiraLiga": {
+  "SerieA": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:05:13+00:00",
-    "data_end": "2026-11-08",
-    "n_train": 1782,
-    "n_validation": 382,
-    "n_test": 382,
+    "trained_at": "2026-12-07T05:05:50+00:00",
+    "data_end": "2026-11-30",
+    "n_train": 2219,
+    "n_validation": 475,
+    "n_test": 476,
     "blend_weights": {
       "ml_1x2": 0.0,
-      "ml_over25": 0.1,
-      "ml_btts": 0.55
+      "ml_over25": 0.05,
+      "ml_btts": 0.35
     },
     "market_weights": {
       "1x2": 0.0,
@@ -951,112 +286,777 @@
       "btts_fitted": true,
       "btts_validated": false,
       "btts_test_vs_market": {
-        "n": 346,
-        "mean": -3e-05,
-        "se": 0.00194
+        "n": 395,
+        "mean": 0.0,
+        "se": 0.0
       }
     },
     "market_validated_markets": [
       "1X2",
       "Goals"
     ],
-    "acc_1x2": 0.5523560209424084,
-    "log_loss_1x2": 0.9376,
-    "brier_1x2": 0.5547,
-    "acc_over25": 0.5654450261780105,
-    "log_loss_over25": 0.6776,
-    "acc_btts": 0.518324607329843,
-    "log_loss_btts": 0.6894,
+    "acc_1x2": 0.5462184873949579,
+    "log_loss_1x2": 0.9626,
+    "brier_1x2": 0.5705,
+    "acc_over25": 0.5273109243697479,
+    "log_loss_over25": 0.6964,
+    "acc_btts": 0.5315126050420168,
+    "log_loss_btts": 0.6929,
     "holdout_vs_market_1x2": {
-      "n": 382,
-      "model_log_loss": 0.9376,
-      "market_log_loss": 0.9282,
-      "log_loss_skill": 0.0095,
-      "model_brier": 0.5547,
-      "market_brier": 0.5495
+      "n": 476,
+      "model_log_loss": 0.9626,
+      "market_log_loss": 0.9507,
+      "log_loss_skill": 0.0119,
+      "model_brier": 0.5705,
+      "market_brier": 0.5617
     },
     "holdout_vs_market_1x2_ml_only": {
-      "n": 382,
-      "model_log_loss": 0.9598,
-      "market_log_loss": 0.9282,
-      "log_loss_skill": 0.0316,
-      "model_brier": 0.5696,
-      "market_brier": 0.5495
+      "n": 476,
+      "model_log_loss": 0.9844,
+      "market_log_loss": 0.9507,
+      "log_loss_skill": 0.0338,
+      "model_brier": 0.5847,
+      "market_brier": 0.5617
     },
     "holdout_vs_market_over25": {
-      "n": 382,
-      "model_log_loss": 0.6776,
-      "market_log_loss": 0.6806,
-      "log_loss_skill": -0.0031,
-      "model_brier": 0.2424,
-      "market_brier": 0.2439
+      "n": 476,
+      "model_log_loss": 0.6964,
+      "market_log_loss": 0.6935,
+      "log_loss_skill": 0.0029,
+      "model_brier": 0.2516,
+      "market_brier": 0.2501
     },
     "heuristic_corners_o95": {
-      "n": 382,
-      "log_loss": 0.6982,
-      "base_rate_log_loss": 0.7041,
-      "skill": -0.0059
+      "n": 476,
+      "log_loss": 0.6889,
+      "base_rate_log_loss": 0.7074,
+      "skill": -0.0186
     },
     "heuristic_cards_o35": {
-      "n": 382,
-      "log_loss": 0.6304,
-      "base_rate_log_loss": 0.6226,
-      "skill": 0.0078
+      "n": 476,
+      "log_loss": 0.6942,
+      "base_rate_log_loss": 0.7887,
+      "skill": -0.0946
     },
     "holdout_final_vs_market_1x2": {
-      "n": 382,
-      "model_log_loss": 0.9282,
-      "market_log_loss": 0.9282,
+      "n": 476,
+      "model_log_loss": 0.9507,
+      "market_log_loss": 0.9507,
       "log_loss_skill": 0.0,
-      "model_brier": 0.5495,
-      "market_brier": 0.5495
+      "model_brier": 0.5617,
+      "market_brier": 0.5617
     },
     "backtest_1x2_model_only": {
-      "events": 382,
-      "bets": 61,
-      "wins": 28,
-      "roi_pct": 11.6,
-      "claimed_ev_pct": 10.1
+      "events": 476,
+      "bets": 82,
+      "wins": 27,
+      "roi_pct": -15.8,
+      "claimed_ev_pct": 11.4
     },
     "backtest_1x2_market_aware": {
-      "events": 382,
+      "events": 476,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     },
     "backtest_over25_model_only": {
-      "events": 382,
-      "bets": 125,
-      "wins": 68,
-      "roi_pct": 12.4,
-      "claimed_ev_pct": 9.1
+      "events": 476,
+      "bets": 203,
+      "wins": 89,
+      "roi_pct": -3.9,
+      "claimed_ev_pct": 9.4
     },
     "backtest_over25_market_aware": {
-      "events": 382,
+      "events": 476,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     },
     "holdout_vs_market_btts": {
-      "n": 346,
-      "model_log_loss": 0.6901,
-      "market_log_loss": 0.6885,
-      "log_loss_skill": 0.0016,
-      "model_brier": 0.2485,
-      "market_brier": 0.2477
+      "n": 395,
+      "model_log_loss": 0.6929,
+      "market_log_loss": 0.6912,
+      "log_loss_skill": 0.0017,
+      "model_brier": 0.2498,
+      "market_brier": 0.249
     },
     "holdout_final_vs_market_btts": {
-      "n": 346,
-      "model_log_loss": 0.6885,
-      "market_log_loss": 0.6885,
+      "n": 395,
+      "model_log_loss": 0.6912,
+      "market_log_loss": 0.6912,
       "log_loss_skill": 0.0,
-      "model_brier": 0.2477,
-      "market_brier": 0.2477
+      "model_brier": 0.249,
+      "market_brier": 0.249
     },
     "backtest_btts_market_aware": {
-      "events": 346,
+      "events": 395,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    }
+  },
+  "Bundesliga": {
+    "schema_version": 4,
+    "trained_at": "2026-12-07T05:06:05+00:00",
+    "data_end": "2026-11-29",
+    "n_train": 1782,
+    "n_validation": 382,
+    "n_test": 383,
+    "blend_weights": {
+      "ml_1x2": 0.25,
+      "ml_over25": 0.0,
+      "ml_btts": 0.0
+    },
+    "market_weights": {
+      "1x2": 0.0,
+      "over25": 0.4,
+      "btts": 0.0
+    },
+    "btts_gate": {
+      "btts_fitted": true,
+      "btts_validated": false,
+      "btts_test_vs_market": {
+        "n": 319,
+        "mean": -8e-05,
+        "se": 0.00253
+      }
+    },
+    "market_validated_markets": [
+      "1X2",
+      "Goals"
+    ],
+    "acc_1x2": 0.5535248041775457,
+    "log_loss_1x2": 0.9735,
+    "brier_1x2": 0.5781,
+    "acc_over25": 0.6266318537859008,
+    "log_loss_over25": 0.6459,
+    "acc_btts": 0.5900783289817232,
+    "log_loss_btts": 0.6736,
+    "holdout_vs_market_1x2": {
+      "n": 383,
+      "model_log_loss": 0.9735,
+      "market_log_loss": 0.9605,
+      "log_loss_skill": 0.013,
+      "model_brier": 0.5781,
+      "market_brier": 0.5688
+    },
+    "holdout_vs_market_1x2_ml_only": {
+      "n": 383,
+      "model_log_loss": 0.9989,
+      "market_log_loss": 0.9605,
+      "log_loss_skill": 0.0384,
+      "model_brier": 0.5964,
+      "market_brier": 0.5688
+    },
+    "holdout_vs_market_over25": {
+      "n": 383,
+      "model_log_loss": 0.6459,
+      "market_log_loss": 0.6347,
+      "log_loss_skill": 0.0112,
+      "model_brier": 0.2271,
+      "market_brier": 0.2221
+    },
+    "heuristic_corners_o95": {
+      "n": 383,
+      "log_loss": 0.6882,
+      "base_rate_log_loss": 0.6925,
+      "skill": -0.0043
+    },
+    "heuristic_cards_o35": {
+      "n": 383,
+      "log_loss": 0.6863,
+      "base_rate_log_loss": 0.6941,
+      "skill": -0.0078
+    },
+    "holdout_final_vs_market_1x2": {
+      "n": 383,
+      "model_log_loss": 0.9605,
+      "market_log_loss": 0.9605,
+      "log_loss_skill": 0.0,
+      "model_brier": 0.5688,
+      "market_brier": 0.5688
+    },
+    "backtest_1x2_model_only": {
+      "events": 383,
+      "bets": 83,
+      "wins": 31,
+      "roi_pct": -8.4,
+      "claimed_ev_pct": 10.7
+    },
+    "backtest_1x2_market_aware": {
+      "events": 383,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    },
+    "backtest_over25_model_only": {
+      "events": 383,
+      "bets": 131,
+      "wins": 54,
+      "roi_pct": -6.2,
+      "claimed_ev_pct": 12.9
+    },
+    "backtest_over25_market_aware": {
+      "events": 383,
+      "bets": 34,
+      "wins": 16,
+      "roi_pct": 16.8,
+      "claimed_ev_pct": 7.1
+    },
+    "holdout_vs_market_btts": {
+      "n": 319,
+      "model_log_loss": 0.6727,
+      "market_log_loss": 0.6702,
+      "log_loss_skill": 0.0025,
+      "model_brier": 0.2399,
+      "market_brier": 0.2386
+    },
+    "holdout_final_vs_market_btts": {
+      "n": 319,
+      "model_log_loss": 0.6702,
+      "market_log_loss": 0.6702,
+      "log_loss_skill": 0.0,
+      "model_brier": 0.2386,
+      "market_brier": 0.2386
+    },
+    "backtest_btts_market_aware": {
+      "events": 319,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    }
+  },
+  "Ligue1": {
+    "schema_version": 4,
+    "trained_at": "2026-12-07T05:06:21+00:00",
+    "data_end": "2026-11-29",
+    "n_train": 1977,
+    "n_validation": 424,
+    "n_test": 424,
+    "blend_weights": {
+      "ml_1x2": 0.0,
+      "ml_over25": 0.55,
+      "ml_btts": 0.6
+    },
+    "market_weights": {
+      "1x2": 0.0,
+      "over25": 0.1,
+      "btts": 0.0
+    },
+    "btts_gate": {
+      "btts_fitted": true,
+      "btts_validated": false,
+      "btts_test_vs_market": {
+        "n": 356,
+        "mean": 0.0,
+        "se": 0.0
+      }
+    },
+    "market_validated_markets": [
+      "1X2",
+      "Goals"
+    ],
+    "acc_1x2": 0.5495283018867925,
+    "log_loss_1x2": 0.9806,
+    "brier_1x2": 0.5839,
+    "acc_over25": 0.5707547169811321,
+    "log_loss_over25": 0.6823,
+    "acc_btts": 0.5495283018867925,
+    "log_loss_btts": 0.6883,
+    "holdout_vs_market_1x2": {
+      "n": 424,
+      "model_log_loss": 0.9806,
+      "market_log_loss": 0.9655,
+      "log_loss_skill": 0.0151,
+      "model_brier": 0.5839,
+      "market_brier": 0.5744
+    },
+    "holdout_vs_market_1x2_ml_only": {
+      "n": 424,
+      "model_log_loss": 0.9904,
+      "market_log_loss": 0.9655,
+      "log_loss_skill": 0.0249,
+      "model_brier": 0.59,
+      "market_brier": 0.5744
+    },
+    "holdout_vs_market_over25": {
+      "n": 424,
+      "model_log_loss": 0.6823,
+      "market_log_loss": 0.6711,
+      "log_loss_skill": 0.0112,
+      "model_brier": 0.2446,
+      "market_brier": 0.239
+    },
+    "heuristic_corners_o95": {
+      "n": 424,
+      "log_loss": 0.6878,
+      "base_rate_log_loss": 0.6913,
+      "skill": -0.0035
+    },
+    "heuristic_cards_o35": {
+      "n": 424,
+      "log_loss": 0.6811,
+      "base_rate_log_loss": 0.6856,
+      "skill": -0.0045
+    },
+    "holdout_final_vs_market_1x2": {
+      "n": 424,
+      "model_log_loss": 0.9655,
+      "market_log_loss": 0.9655,
+      "log_loss_skill": 0.0,
+      "model_brier": 0.5744,
+      "market_brier": 0.5744
+    },
+    "backtest_1x2_model_only": {
+      "events": 424,
+      "bets": 126,
+      "wins": 45,
+      "roi_pct": -16.2,
+      "claimed_ev_pct": 12.7
+    },
+    "backtest_1x2_market_aware": {
+      "events": 424,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    },
+    "backtest_over25_model_only": {
+      "events": 424,
+      "bets": 186,
+      "wins": 67,
+      "roi_pct": -15.3,
+      "claimed_ev_pct": 10.0
+    },
+    "backtest_over25_market_aware": {
+      "events": 424,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    },
+    "holdout_vs_market_btts": {
+      "n": 356,
+      "model_log_loss": 0.6904,
+      "market_log_loss": 0.6844,
+      "log_loss_skill": 0.006,
+      "model_brier": 0.2486,
+      "market_brier": 0.2456
+    },
+    "holdout_final_vs_market_btts": {
+      "n": 356,
+      "model_log_loss": 0.6844,
+      "market_log_loss": 0.6844,
+      "log_loss_skill": 0.0,
+      "model_brier": 0.2456,
+      "market_brier": 0.2456
+    },
+    "backtest_btts_market_aware": {
+      "events": 356,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    }
+  },
+  "Belgium": {
+    "schema_version": 4,
+    "trained_at": "2026-12-07T05:06:35+00:00",
+    "data_end": "2026-11-29",
+    "n_train": 1709,
+    "n_validation": 366,
+    "n_test": 367,
+    "blend_weights": {
+      "ml_1x2": 0.0,
+      "ml_over25": 0.0,
+      "ml_btts": 0.5
+    },
+    "market_weights": {
+      "1x2": 0.1,
+      "over25": 0.0,
+      "btts": 0.0
+    },
+    "btts_gate": {
+      "btts_fitted": true,
+      "btts_validated": false,
+      "btts_test_vs_market": {
+        "n": 313,
+        "mean": 0.0,
+        "se": 0.0
+      }
+    },
+    "market_validated_markets": [
+      "1X2",
+      "Goals"
+    ],
+    "acc_1x2": 0.4986376021798365,
+    "log_loss_1x2": 1.0013,
+    "brier_1x2": 0.5996,
+    "acc_over25": 0.5149863760217984,
+    "log_loss_over25": 0.6959,
+    "acc_btts": 0.5122615803814714,
+    "log_loss_btts": 0.6929,
+    "holdout_vs_market_1x2": {
+      "n": 367,
+      "model_log_loss": 1.0013,
+      "market_log_loss": 0.9904,
+      "log_loss_skill": 0.0109,
+      "model_brier": 0.5996,
+      "market_brier": 0.5905
+    },
+    "holdout_vs_market_1x2_ml_only": {
+      "n": 367,
+      "model_log_loss": 1.0387,
+      "market_log_loss": 0.9904,
+      "log_loss_skill": 0.0484,
+      "model_brier": 0.6243,
+      "market_brier": 0.5905
+    },
+    "holdout_vs_market_over25": {
+      "n": 367,
+      "model_log_loss": 0.6959,
+      "market_log_loss": 0.6835,
+      "log_loss_skill": 0.0124,
+      "model_brier": 0.2513,
+      "market_brier": 0.2453
+    },
+    "heuristic_corners_o95": {
+      "n": 367,
+      "log_loss": 0.6854,
+      "base_rate_log_loss": 0.6856,
+      "skill": -0.0002
+    },
+    "heuristic_cards_o35": {
+      "n": 367,
+      "log_loss": 0.6867,
+      "base_rate_log_loss": 0.6976,
+      "skill": -0.0109
+    },
+    "holdout_final_vs_market_1x2": {
+      "n": 367,
+      "model_log_loss": 0.9907,
+      "market_log_loss": 0.9904,
+      "log_loss_skill": 0.0003,
+      "model_brier": 0.5909,
+      "market_brier": 0.5905
+    },
+    "backtest_1x2_model_only": {
+      "events": 367,
+      "bets": 71,
+      "wins": 22,
+      "roi_pct": -21.3,
+      "claimed_ev_pct": 10.5
+    },
+    "backtest_1x2_market_aware": {
+      "events": 367,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    },
+    "backtest_over25_model_only": {
+      "events": 367,
+      "bets": 158,
+      "wins": 67,
+      "roi_pct": -14.7,
+      "claimed_ev_pct": 11.6
+    },
+    "backtest_over25_market_aware": {
+      "events": 367,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    },
+    "holdout_vs_market_btts": {
+      "n": 313,
+      "model_log_loss": 0.6951,
+      "market_log_loss": 0.7036,
+      "log_loss_skill": -0.0086,
+      "model_brier": 0.2509,
+      "market_brier": 0.2551
+    },
+    "holdout_final_vs_market_btts": {
+      "n": 313,
+      "model_log_loss": 0.7036,
+      "market_log_loss": 0.7036,
+      "log_loss_skill": 0.0,
+      "model_brier": 0.2551,
+      "market_brier": 0.2551
+    },
+    "backtest_btts_market_aware": {
+      "events": 313,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    }
+  },
+  "Eredivisie": {
+    "schema_version": 4,
+    "trained_at": "2026-12-07T05:06:48+00:00",
+    "data_end": "2026-11-29",
+    "n_train": 1750,
+    "n_validation": 375,
+    "n_test": 375,
+    "blend_weights": {
+      "ml_1x2": 0.0,
+      "ml_over25": 0.55,
+      "ml_btts": 0.7
+    },
+    "market_weights": {
+      "1x2": 0.0,
+      "over25": 0.1,
+      "btts": 0.0
+    },
+    "btts_gate": {
+      "btts_fitted": true,
+      "btts_validated": false,
+      "btts_test_vs_market": {
+        "n": 311,
+        "mean": 0.00313,
+        "se": 0.00219
+      }
+    },
+    "market_validated_markets": [
+      "1X2",
+      "Goals"
+    ],
+    "acc_1x2": 0.512,
+    "log_loss_1x2": 1.0086,
+    "brier_1x2": 0.6043,
+    "acc_over25": 0.64,
+    "log_loss_over25": 0.6432,
+    "acc_btts": 0.6613333333333333,
+    "log_loss_btts": 0.6601,
+    "holdout_vs_market_1x2": {
+      "n": 375,
+      "model_log_loss": 1.0086,
+      "market_log_loss": 1.0001,
+      "log_loss_skill": 0.0085,
+      "model_brier": 0.6043,
+      "market_brier": 0.5977
+    },
+    "holdout_vs_market_1x2_ml_only": {
+      "n": 375,
+      "model_log_loss": 1.0196,
+      "market_log_loss": 1.0001,
+      "log_loss_skill": 0.0195,
+      "model_brier": 0.6116,
+      "market_brier": 0.5977
+    },
+    "holdout_vs_market_over25": {
+      "n": 375,
+      "model_log_loss": 0.6432,
+      "market_log_loss": 0.6371,
+      "log_loss_skill": 0.0061,
+      "model_brier": 0.2259,
+      "market_brier": 0.2231
+    },
+    "heuristic_corners_o95": {
+      "n": 375,
+      "log_loss": 0.6998,
+      "base_rate_log_loss": 0.6853,
+      "skill": 0.0145
+    },
+    "heuristic_cards_o35": {
+      "n": 375,
+      "log_loss": 0.6937,
+      "base_rate_log_loss": 0.6648,
+      "skill": 0.0289
+    },
+    "holdout_final_vs_market_1x2": {
+      "n": 375,
+      "model_log_loss": 1.0001,
+      "market_log_loss": 1.0001,
+      "log_loss_skill": 0.0,
+      "model_brier": 0.5977,
+      "market_brier": 0.5977
+    },
+    "backtest_1x2_model_only": {
+      "events": 375,
+      "bets": 89,
+      "wins": 30,
+      "roi_pct": -19.7,
+      "claimed_ev_pct": 10.5
+    },
+    "backtest_1x2_market_aware": {
+      "events": 375,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    },
+    "backtest_over25_model_only": {
+      "events": 375,
+      "bets": 120,
+      "wins": 43,
+      "roi_pct": -3.6,
+      "claimed_ev_pct": 11.7
+    },
+    "backtest_over25_market_aware": {
+      "events": 375,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    },
+    "holdout_vs_market_btts": {
+      "n": 311,
+      "model_log_loss": 0.6635,
+      "market_log_loss": 0.6507,
+      "log_loss_skill": 0.0128,
+      "model_brier": 0.2353,
+      "market_brier": 0.2292
+    },
+    "holdout_final_vs_market_btts": {
+      "n": 311,
+      "model_log_loss": 0.6507,
+      "market_log_loss": 0.6507,
+      "log_loss_skill": 0.0,
+      "model_brier": 0.2292,
+      "market_brier": 0.2292
+    },
+    "backtest_btts_market_aware": {
+      "events": 311,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    }
+  },
+  "PrimeiraLiga": {
+    "schema_version": 4,
+    "trained_at": "2026-12-07T05:07:02+00:00",
+    "data_end": "2026-11-30",
+    "n_train": 1788,
+    "n_validation": 383,
+    "n_test": 384,
+    "blend_weights": {
+      "ml_1x2": 0.0,
+      "ml_over25": 0.0,
+      "ml_btts": 0.45
+    },
+    "market_weights": {
+      "1x2": 0.0,
+      "over25": 0.0,
+      "btts": 0.0
+    },
+    "btts_gate": {
+      "btts_fitted": true,
+      "btts_validated": false,
+      "btts_test_vs_market": {
+        "n": 339,
+        "mean": -0.00018,
+        "se": 0.00184
+      }
+    },
+    "market_validated_markets": [
+      "1X2",
+      "Goals"
+    ],
+    "acc_1x2": 0.5572916666666666,
+    "log_loss_1x2": 0.9345,
+    "brier_1x2": 0.5523,
+    "acc_over25": 0.5494791666666666,
+    "log_loss_over25": 0.6785,
+    "acc_btts": 0.5104166666666666,
+    "log_loss_btts": 0.6892,
+    "holdout_vs_market_1x2": {
+      "n": 384,
+      "model_log_loss": 0.9345,
+      "market_log_loss": 0.9252,
+      "log_loss_skill": 0.0093,
+      "model_brier": 0.5523,
+      "market_brier": 0.5475
+    },
+    "holdout_vs_market_1x2_ml_only": {
+      "n": 384,
+      "model_log_loss": 0.9572,
+      "market_log_loss": 0.9252,
+      "log_loss_skill": 0.032,
+      "model_brier": 0.5678,
+      "market_brier": 0.5475
+    },
+    "holdout_vs_market_over25": {
+      "n": 384,
+      "model_log_loss": 0.6785,
+      "market_log_loss": 0.6822,
+      "log_loss_skill": -0.0037,
+      "model_brier": 0.2429,
+      "market_brier": 0.2446
+    },
+    "heuristic_corners_o95": {
+      "n": 384,
+      "log_loss": 0.6976,
+      "base_rate_log_loss": 0.703,
+      "skill": -0.0054
+    },
+    "heuristic_cards_o35": {
+      "n": 384,
+      "log_loss": 0.6314,
+      "base_rate_log_loss": 0.6237,
+      "skill": 0.0077
+    },
+    "holdout_final_vs_market_1x2": {
+      "n": 384,
+      "model_log_loss": 0.9252,
+      "market_log_loss": 0.9252,
+      "log_loss_skill": 0.0,
+      "model_brier": 0.5475,
+      "market_brier": 0.5475
+    },
+    "backtest_1x2_model_only": {
+      "events": 384,
+      "bets": 62,
+      "wins": 28,
+      "roi_pct": 9.8,
+      "claimed_ev_pct": 10.1
+    },
+    "backtest_1x2_market_aware": {
+      "events": 384,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    },
+    "backtest_over25_model_only": {
+      "events": 384,
+      "bets": 133,
+      "wins": 72,
+      "roi_pct": 10.5,
+      "claimed_ev_pct": 9.1
+    },
+    "backtest_over25_market_aware": {
+      "events": 384,
+      "bets": 0,
+      "wins": 0,
+      "roi_pct": null,
+      "claimed_ev_pct": null
+    },
+    "holdout_vs_market_btts": {
+      "n": 339,
+      "model_log_loss": 0.6899,
+      "market_log_loss": 0.6888,
+      "log_loss_skill": 0.0011,
+      "model_brier": 0.2484,
+      "market_brier": 0.2478
+    },
+    "holdout_final_vs_market_btts": {
+      "n": 339,
+      "model_log_loss": 0.6888,
+      "market_log_loss": 0.6888,
+      "log_loss_skill": 0.0,
+      "model_brier": 0.2478,
+      "market_brier": 0.2478
+    },
+    "backtest_btts_market_aware": {
+      "events": 339,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
@@ -1065,14 +1065,14 @@
   },
   "ScottishPrem": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:05:19+00:00",
-    "data_end": "2026-11-24",
-    "n_train": 1300,
-    "n_validation": 279,
-    "n_test": 279,
+    "trained_at": "2026-12-07T05:07:14+00:00",
+    "data_end": "2026-12-02",
+    "n_train": 1309,
+    "n_validation": 280,
+    "n_test": 281,
     "blend_weights": {
-      "ml_1x2": 0.25,
-      "ml_over25": 0.4,
+      "ml_1x2": 0.3,
+      "ml_over25": 0.45,
       "ml_btts": 0.0
     },
     "market_weights": {
@@ -1084,7 +1084,7 @@
       "btts_fitted": true,
       "btts_validated": false,
       "btts_test_vs_market": {
-        "n": 235,
+        "n": 225,
         "mean": 0.0,
         "se": 0.0
       }
@@ -1093,103 +1093,103 @@
       "1X2",
       "Goals"
     ],
-    "acc_1x2": 0.5376344086021505,
-    "log_loss_1x2": 0.9692,
-    "brier_1x2": 0.5744,
-    "acc_over25": 0.5698924731182796,
-    "log_loss_over25": 0.6794,
-    "acc_btts": 0.5412186379928315,
-    "log_loss_btts": 0.6878,
+    "acc_1x2": 0.5338078291814946,
+    "log_loss_1x2": 0.9695,
+    "brier_1x2": 0.5743,
+    "acc_over25": 0.5587188612099644,
+    "log_loss_over25": 0.6782,
+    "acc_btts": 0.5622775800711743,
+    "log_loss_btts": 0.6843,
     "holdout_vs_market_1x2": {
-      "n": 279,
-      "model_log_loss": 0.9692,
-      "market_log_loss": 0.9512,
-      "log_loss_skill": 0.018,
-      "model_brier": 0.5744,
-      "market_brier": 0.5629
+      "n": 281,
+      "model_log_loss": 0.9695,
+      "market_log_loss": 0.952,
+      "log_loss_skill": 0.0175,
+      "model_brier": 0.5743,
+      "market_brier": 0.5633
     },
     "holdout_vs_market_1x2_ml_only": {
-      "n": 279,
-      "model_log_loss": 0.9839,
-      "market_log_loss": 0.9512,
-      "log_loss_skill": 0.0327,
-      "model_brier": 0.5844,
-      "market_brier": 0.5629
+      "n": 281,
+      "model_log_loss": 0.9846,
+      "market_log_loss": 0.952,
+      "log_loss_skill": 0.0326,
+      "model_brier": 0.5848,
+      "market_brier": 0.5633
     },
     "holdout_vs_market_over25": {
-      "n": 279,
-      "model_log_loss": 0.6794,
-      "market_log_loss": 0.6758,
-      "log_loss_skill": 0.0036,
-      "model_brier": 0.2432,
-      "market_brier": 0.2414
+      "n": 281,
+      "model_log_loss": 0.6782,
+      "market_log_loss": 0.6696,
+      "log_loss_skill": 0.0087,
+      "model_brier": 0.2426,
+      "market_brier": 0.2384
     },
     "heuristic_corners_o95": {
-      "n": 279,
-      "log_loss": 0.6889,
-      "base_rate_log_loss": 0.6804,
-      "skill": 0.0085
+      "n": 281,
+      "log_loss": 0.6903,
+      "base_rate_log_loss": 0.6835,
+      "skill": 0.0068
     },
     "heuristic_cards_o35": {
-      "n": 279,
-      "log_loss": 0.7067,
-      "base_rate_log_loss": 0.6883,
-      "skill": 0.0185
+      "n": 281,
+      "log_loss": 0.7019,
+      "base_rate_log_loss": 0.6882,
+      "skill": 0.0137
     },
     "holdout_final_vs_market_1x2": {
-      "n": 279,
-      "model_log_loss": 0.9517,
-      "market_log_loss": 0.9512,
-      "log_loss_skill": 0.0006,
-      "model_brier": 0.5632,
-      "market_brier": 0.5629
+      "n": 281,
+      "model_log_loss": 0.9526,
+      "market_log_loss": 0.952,
+      "log_loss_skill": 0.0005,
+      "model_brier": 0.5636,
+      "market_brier": 0.5633
     },
     "backtest_1x2_model_only": {
-      "events": 279,
-      "bets": 43,
+      "events": 281,
+      "bets": 39,
       "wins": 15,
-      "roi_pct": -21.4,
-      "claimed_ev_pct": 10.3
+      "roi_pct": -11.3,
+      "claimed_ev_pct": 11.0
     },
     "backtest_1x2_market_aware": {
-      "events": 279,
+      "events": 281,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     },
     "backtest_over25_model_only": {
-      "events": 279,
-      "bets": 108,
+      "events": 281,
+      "bets": 118,
       "wins": 44,
-      "roi_pct": -7.0,
-      "claimed_ev_pct": 9.7
+      "roi_pct": -15.2,
+      "claimed_ev_pct": 10.2
     },
     "backtest_over25_market_aware": {
-      "events": 279,
+      "events": 281,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     },
     "holdout_vs_market_btts": {
-      "n": 235,
-      "model_log_loss": 0.6903,
-      "market_log_loss": 0.6827,
-      "log_loss_skill": 0.0075,
-      "model_brier": 0.2486,
-      "market_brier": 0.2448
+      "n": 225,
+      "model_log_loss": 0.6881,
+      "market_log_loss": 0.6809,
+      "log_loss_skill": 0.0071,
+      "model_brier": 0.2475,
+      "market_brier": 0.2439
     },
     "holdout_final_vs_market_btts": {
-      "n": 235,
-      "model_log_loss": 0.6827,
-      "market_log_loss": 0.6827,
+      "n": 225,
+      "model_log_loss": 0.6809,
+      "market_log_loss": 0.6809,
       "log_loss_skill": 0.0,
-      "model_brier": 0.2448,
-      "market_brier": 0.2448
+      "model_brier": 0.2439,
+      "market_brier": 0.2439
     },
     "backtest_btts_market_aware": {
-      "events": 235,
+      "events": 225,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
@@ -1198,18 +1198,18 @@
   },
   "Championship": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:05:31+00:00",
-    "data_end": "2026-11-25",
-    "n_train": 3234,
-    "n_validation": 693,
-    "n_test": 693,
+    "trained_at": "2026-12-07T05:07:36+00:00",
+    "data_end": "2026-11-29",
+    "n_train": 3242,
+    "n_validation": 695,
+    "n_test": 695,
     "blend_weights": {
       "ml_1x2": 0.0,
-      "ml_over25": 0.4,
-      "ml_btts": 0.25
+      "ml_over25": 0.35,
+      "ml_btts": 0.15
     },
     "market_weights": {
-      "1x2": 0.5,
+      "1x2": 0.45,
       "over25": 0.25,
       "btts": 0.25
     },
@@ -1220,96 +1220,96 @@
       "1X2",
       "Goals"
     ],
-    "acc_1x2": 0.443001443001443,
-    "log_loss_1x2": 1.0574,
-    "brier_1x2": 0.6385,
-    "acc_over25": 0.4790764790764791,
-    "log_loss_over25": 0.7043,
-    "acc_btts": 0.5295815295815296,
-    "log_loss_btts": 0.691,
+    "acc_1x2": 0.4446043165467626,
+    "log_loss_1x2": 1.0551,
+    "brier_1x2": 0.6368,
+    "acc_over25": 0.4920863309352518,
+    "log_loss_over25": 0.7051,
+    "acc_btts": 0.5309352517985612,
+    "log_loss_btts": 0.6921,
     "holdout_vs_market_1x2": {
-      "n": 693,
-      "model_log_loss": 1.0574,
-      "market_log_loss": 1.0325,
-      "log_loss_skill": 0.0249,
-      "model_brier": 0.6385,
-      "market_brier": 0.6216
+      "n": 695,
+      "model_log_loss": 1.0551,
+      "market_log_loss": 1.0311,
+      "log_loss_skill": 0.024,
+      "model_brier": 0.6368,
+      "market_brier": 0.6207
     },
     "holdout_vs_market_1x2_ml_only": {
-      "n": 693,
-      "model_log_loss": 1.0588,
-      "market_log_loss": 1.0325,
-      "log_loss_skill": 0.0263,
-      "model_brier": 0.6391,
-      "market_brier": 0.6216
+      "n": 695,
+      "model_log_loss": 1.0576,
+      "market_log_loss": 1.0311,
+      "log_loss_skill": 0.0265,
+      "model_brier": 0.638,
+      "market_brier": 0.6207
     },
     "holdout_vs_market_over25": {
-      "n": 693,
-      "model_log_loss": 0.7043,
-      "market_log_loss": 0.6891,
-      "log_loss_skill": 0.0152,
-      "model_brier": 0.2555,
-      "market_brier": 0.2479
+      "n": 695,
+      "model_log_loss": 0.7051,
+      "market_log_loss": 0.6905,
+      "log_loss_skill": 0.0146,
+      "model_brier": 0.2559,
+      "market_brier": 0.2487
     },
     "heuristic_corners_o95": {
-      "n": 693,
-      "log_loss": 0.6895,
-      "base_rate_log_loss": 0.6863,
-      "skill": 0.0032
+      "n": 695,
+      "log_loss": 0.6882,
+      "base_rate_log_loss": 0.6848,
+      "skill": 0.0034
     },
     "heuristic_cards_o35": {
-      "n": 693,
-      "log_loss": 0.6934,
-      "base_rate_log_loss": 0.6952,
-      "skill": -0.0018
+      "n": 695,
+      "log_loss": 0.6937,
+      "base_rate_log_loss": 0.6951,
+      "skill": -0.0013
     },
     "holdout_final_vs_market_1x2": {
-      "n": 693,
-      "model_log_loss": 1.041,
-      "market_log_loss": 1.0325,
-      "log_loss_skill": 0.0085,
-      "model_brier": 0.6269,
-      "market_brier": 0.6216
+      "n": 695,
+      "model_log_loss": 1.038,
+      "market_log_loss": 1.0311,
+      "log_loss_skill": 0.0069,
+      "model_brier": 0.6248,
+      "market_brier": 0.6207
     },
     "backtest_1x2_model_only": {
-      "events": 693,
-      "bets": 171,
+      "events": 695,
+      "bets": 169,
       "wins": 54,
-      "roi_pct": -19.5,
+      "roi_pct": -19.0,
       "claimed_ev_pct": 12.7
     },
     "backtest_1x2_market_aware": {
-      "events": 693,
-      "bets": 53,
-      "wins": 20,
-      "roi_pct": 2.0,
+      "events": 695,
+      "bets": 38,
+      "wins": 17,
+      "roi_pct": 18.2,
       "claimed_ev_pct": 6.2
     },
     "backtest_over25_model_only": {
-      "events": 693,
-      "bets": 271,
-      "wins": 105,
-      "roi_pct": -18.1,
-      "claimed_ev_pct": 11.2
+      "events": 695,
+      "bets": 283,
+      "wins": 112,
+      "roi_pct": -17.1,
+      "claimed_ev_pct": 11.0
     },
     "backtest_over25_market_aware": {
-      "events": 693,
-      "bets": 17,
+      "events": 695,
+      "bets": 19,
       "wins": 6,
-      "roi_pct": -6.3,
-      "claimed_ev_pct": 5.1
+      "roi_pct": -16.2,
+      "claimed_ev_pct": 4.8
     }
   },
   "LeagueOne": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:05:42+00:00",
-    "data_end": "2026-11-24",
-    "n_train": 3110,
-    "n_validation": 666,
-    "n_test": 667,
+    "trained_at": "2026-12-07T05:07:57+00:00",
+    "data_end": "2026-12-01",
+    "n_train": 3126,
+    "n_validation": 670,
+    "n_test": 671,
     "blend_weights": {
-      "ml_1x2": 0.45,
-      "ml_over25": 0.35,
+      "ml_1x2": 0.6,
+      "ml_over25": 0.45,
       "ml_btts": 0.0
     },
     "market_weights": {
@@ -1324,80 +1324,80 @@
       "1X2",
       "Goals"
     ],
-    "acc_1x2": 0.4752623688155922,
-    "log_loss_1x2": 1.0494,
-    "brier_1x2": 0.6313,
-    "acc_over25": 0.527736131934033,
-    "log_loss_over25": 0.693,
-    "acc_btts": 0.5472263868065967,
-    "log_loss_btts": 0.6849,
+    "acc_1x2": 0.46497764530551416,
+    "log_loss_1x2": 1.0545,
+    "brier_1x2": 0.635,
+    "acc_over25": 0.5350223546944859,
+    "log_loss_over25": 0.6905,
+    "acc_btts": 0.5499254843517138,
+    "log_loss_btts": 0.6847,
     "holdout_vs_market_1x2": {
-      "n": 667,
-      "model_log_loss": 1.0494,
-      "market_log_loss": 1.0266,
-      "log_loss_skill": 0.0229,
-      "model_brier": 0.6313,
-      "market_brier": 0.615
+      "n": 671,
+      "model_log_loss": 1.0545,
+      "market_log_loss": 1.0334,
+      "log_loss_skill": 0.0211,
+      "model_brier": 0.635,
+      "market_brier": 0.62
     },
     "holdout_vs_market_1x2_ml_only": {
-      "n": 667,
-      "model_log_loss": 1.0554,
-      "market_log_loss": 1.0266,
-      "log_loss_skill": 0.0288,
-      "model_brier": 0.6355,
-      "market_brier": 0.615
+      "n": 671,
+      "model_log_loss": 1.0605,
+      "market_log_loss": 1.0334,
+      "log_loss_skill": 0.0272,
+      "model_brier": 0.6391,
+      "market_brier": 0.62
     },
     "holdout_vs_market_over25": {
-      "n": 667,
-      "model_log_loss": 0.693,
-      "market_log_loss": 0.6856,
-      "log_loss_skill": 0.0073,
-      "model_brier": 0.2499,
-      "market_brier": 0.2462
+      "n": 671,
+      "model_log_loss": 0.6905,
+      "market_log_loss": 0.6844,
+      "log_loss_skill": 0.0061,
+      "model_brier": 0.2487,
+      "market_brier": 0.2456
     },
     "heuristic_corners_o95": {
-      "n": 667,
-      "log_loss": 0.6814,
-      "base_rate_log_loss": 0.683,
-      "skill": -0.0016
+      "n": 671,
+      "log_loss": 0.6825,
+      "base_rate_log_loss": 0.6848,
+      "skill": -0.0023
     },
     "heuristic_cards_o35": {
-      "n": 667,
-      "log_loss": 0.6852,
-      "base_rate_log_loss": 0.6944,
-      "skill": -0.0092
+      "n": 671,
+      "log_loss": 0.6881,
+      "base_rate_log_loss": 0.6945,
+      "skill": -0.0064
     },
     "holdout_final_vs_market_1x2": {
-      "n": 667,
-      "model_log_loss": 1.0266,
-      "market_log_loss": 1.0266,
+      "n": 671,
+      "model_log_loss": 1.0334,
+      "market_log_loss": 1.0334,
       "log_loss_skill": 0.0,
-      "model_brier": 0.615,
-      "market_brier": 0.615
+      "model_brier": 0.62,
+      "market_brier": 0.62
     },
     "backtest_1x2_model_only": {
-      "events": 667,
-      "bets": 192,
-      "wins": 63,
-      "roi_pct": -14.4,
-      "claimed_ev_pct": 13.2
+      "events": 671,
+      "bets": 180,
+      "wins": 61,
+      "roi_pct": -11.8,
+      "claimed_ev_pct": 13.0
     },
     "backtest_1x2_market_aware": {
-      "events": 667,
+      "events": 671,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     },
     "backtest_over25_model_only": {
-      "events": 667,
-      "bets": 266,
-      "wins": 120,
-      "roi_pct": -5.6,
-      "claimed_ev_pct": 10.1
+      "events": 671,
+      "bets": 278,
+      "wins": 126,
+      "roi_pct": -3.4,
+      "claimed_ev_pct": 10.5
     },
     "backtest_over25_market_aware": {
-      "events": 667,
+      "events": 671,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
@@ -1406,15 +1406,15 @@
   },
   "LeagueTwo": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:05:54+00:00",
-    "data_end": "2026-11-24",
-    "n_train": 3144,
-    "n_validation": 674,
-    "n_test": 674,
+    "trained_at": "2026-12-07T05:08:19+00:00",
+    "data_end": "2026-12-01",
+    "n_train": 3160,
+    "n_validation": 677,
+    "n_test": 678,
     "blend_weights": {
-      "ml_1x2": 0.05,
-      "ml_over25": 0.35,
-      "ml_btts": 0.65
+      "ml_1x2": 0.25,
+      "ml_over25": 0.3,
+      "ml_btts": 0.7
     },
     "market_weights": {
       "1x2": 0.0,
@@ -1428,80 +1428,80 @@
       "1X2",
       "Goals"
     ],
-    "acc_1x2": 0.47032640949554894,
+    "acc_1x2": 0.46755162241887904,
     "log_loss_1x2": 1.0504,
-    "brier_1x2": 0.6329,
-    "acc_over25": 0.516320474777448,
-    "log_loss_over25": 0.6926,
-    "acc_btts": 0.5178041543026706,
-    "log_loss_btts": 0.6911,
+    "brier_1x2": 0.633,
+    "acc_over25": 0.5058997050147492,
+    "log_loss_over25": 0.6925,
+    "acc_btts": 0.5265486725663717,
+    "log_loss_btts": 0.6908,
     "holdout_vs_market_1x2": {
-      "n": 674,
+      "n": 678,
       "model_log_loss": 1.0504,
-      "market_log_loss": 1.0309,
-      "log_loss_skill": 0.0195,
-      "model_brier": 0.6329,
-      "market_brier": 0.6201
+      "market_log_loss": 1.0305,
+      "log_loss_skill": 0.0199,
+      "model_brier": 0.633,
+      "market_brier": 0.6196
     },
     "holdout_vs_market_1x2_ml_only": {
-      "n": 674,
-      "model_log_loss": 1.0647,
-      "market_log_loss": 1.0309,
-      "log_loss_skill": 0.0338,
-      "model_brier": 0.6432,
-      "market_brier": 0.6201
+      "n": 678,
+      "model_log_loss": 1.0631,
+      "market_log_loss": 1.0305,
+      "log_loss_skill": 0.0326,
+      "model_brier": 0.642,
+      "market_brier": 0.6196
     },
     "holdout_vs_market_over25": {
-      "n": 674,
-      "model_log_loss": 0.6926,
-      "market_log_loss": 0.6911,
-      "log_loss_skill": 0.0016,
-      "model_brier": 0.2498,
-      "market_brier": 0.249
+      "n": 678,
+      "model_log_loss": 0.6925,
+      "market_log_loss": 0.6907,
+      "log_loss_skill": 0.0018,
+      "model_brier": 0.2497,
+      "market_brier": 0.2488
     },
     "heuristic_corners_o95": {
-      "n": 674,
-      "log_loss": 0.6873,
-      "base_rate_log_loss": 0.6885,
-      "skill": -0.0012
+      "n": 678,
+      "log_loss": 0.6865,
+      "base_rate_log_loss": 0.6883,
+      "skill": -0.0017
     },
     "heuristic_cards_o35": {
-      "n": 674,
-      "log_loss": 0.6883,
-      "base_rate_log_loss": 0.7032,
-      "skill": -0.015
+      "n": 678,
+      "log_loss": 0.6937,
+      "base_rate_log_loss": 0.7022,
+      "skill": -0.0085
     },
     "holdout_final_vs_market_1x2": {
-      "n": 674,
-      "model_log_loss": 1.0309,
-      "market_log_loss": 1.0309,
+      "n": 678,
+      "model_log_loss": 1.0305,
+      "market_log_loss": 1.0305,
       "log_loss_skill": 0.0,
-      "model_brier": 0.6201,
-      "market_brier": 0.6201
+      "model_brier": 0.6196,
+      "market_brier": 0.6196
     },
     "backtest_1x2_model_only": {
-      "events": 674,
-      "bets": 164,
-      "wins": 66,
-      "roi_pct": 3.4,
-      "claimed_ev_pct": 12.9
+      "events": 678,
+      "bets": 156,
+      "wins": 58,
+      "roi_pct": -1.8,
+      "claimed_ev_pct": 11.7
     },
     "backtest_1x2_market_aware": {
-      "events": 674,
+      "events": 678,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     },
     "backtest_over25_model_only": {
-      "events": 674,
-      "bets": 305,
-      "wins": 158,
-      "roi_pct": 2.3,
-      "claimed_ev_pct": 9.0
+      "events": 678,
+      "bets": 317,
+      "wins": 161,
+      "roi_pct": -0.1,
+      "claimed_ev_pct": 9.3
     },
     "backtest_over25_market_aware": {
-      "events": 674,
+      "events": 678,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
@@ -1613,10 +1613,10 @@
     },
     "rejected_candidate": {
       "schema_version": 4,
-      "trained_at": "2026-11-30T05:06:00+00:00",
-      "data_end": "2026-11-21",
+      "trained_at": "2026-12-07T05:08:30+00:00",
+      "data_end": "2026-12-01",
       "n_train": 1000,
-      "n_validation": 214,
+      "n_validation": 215,
       "n_test": 215,
       "blend_weights": {
         "ml_1x2": 0.2,
@@ -1636,55 +1636,55 @@
         "Goals"
       ],
       "acc_1x2": 0.4604651162790698,
-      "log_loss_1x2": 1.0557,
-      "brier_1x2": 0.637,
+      "log_loss_1x2": 1.0539,
+      "brier_1x2": 0.6357,
       "acc_over25": 0.5348837209302325,
-      "log_loss_over25": 0.6887,
+      "log_loss_over25": 0.6886,
       "acc_btts": 0.5209302325581395,
-      "log_loss_btts": 0.6886,
+      "log_loss_btts": 0.6881,
       "holdout_vs_market_1x2": {
         "n": 215,
-        "model_log_loss": 1.0557,
-        "market_log_loss": 1.0347,
-        "log_loss_skill": 0.021,
-        "model_brier": 0.637,
-        "market_brier": 0.6215
+        "model_log_loss": 1.0539,
+        "market_log_loss": 1.0319,
+        "log_loss_skill": 0.022,
+        "model_brier": 0.6357,
+        "market_brier": 0.6194
       },
       "holdout_vs_market_1x2_ml_only": {
         "n": 215,
-        "model_log_loss": 1.0751,
-        "market_log_loss": 1.0347,
-        "log_loss_skill": 0.0404,
-        "model_brier": 0.6502,
-        "market_brier": 0.6215
+        "model_log_loss": 1.0738,
+        "market_log_loss": 1.0319,
+        "log_loss_skill": 0.0419,
+        "model_brier": 0.6493,
+        "market_brier": 0.6194
       },
       "holdout_vs_market_over25": {
         "n": 215,
-        "model_log_loss": 0.6887,
-        "market_log_loss": 0.6935,
+        "model_log_loss": 0.6886,
+        "market_log_loss": 0.6934,
         "log_loss_skill": -0.0048,
-        "model_brier": 0.2478,
-        "market_brier": 0.2502
+        "model_brier": 0.2477,
+        "market_brier": 0.2501
       },
       "heuristic_corners_o95": {
         "n": 215,
-        "log_loss": 0.7037,
+        "log_loss": 0.7024,
         "base_rate_log_loss": 0.7206,
-        "skill": -0.0169
+        "skill": -0.0182
       },
       "heuristic_cards_o35": {
         "n": 215,
-        "log_loss": 0.6829,
-        "base_rate_log_loss": 0.7141,
-        "skill": -0.0312
+        "log_loss": 0.6817,
+        "base_rate_log_loss": 0.7142,
+        "skill": -0.0325
       },
       "holdout_final_vs_market_1x2": {
         "n": 215,
-        "model_log_loss": 1.0347,
-        "market_log_loss": 1.0347,
+        "model_log_loss": 1.0319,
+        "market_log_loss": 1.0319,
         "log_loss_skill": 0.0,
-        "model_brier": 0.6215,
-        "market_brier": 0.6215
+        "model_brier": 0.6194,
+        "market_brier": 0.6194
       },
       "backtest_1x2_model_only": {
         "events": 215,
@@ -1702,10 +1702,10 @@
       },
       "backtest_over25_model_only": {
         "events": 215,
-        "bets": 83,
+        "bets": 84,
         "wins": 42,
-        "roi_pct": 8.5,
-        "claimed_ev_pct": 8.5
+        "roi_pct": 7.2,
+        "claimed_ev_pct": 8.4
       },
       "backtest_over25_market_aware": {
         "events": 215,
@@ -1715,22 +1715,22 @@
         "claimed_ev_pct": null
       }
     },
-    "checked_at": "2026-11-30T05:06:00+00:00"
+    "checked_at": "2026-12-07T05:08:30+00:00"
   },
   "Bundesliga2": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:06:07+00:00",
-    "data_end": "2026-11-22",
-    "n_train": 1789,
-    "n_validation": 383,
-    "n_test": 384,
+    "trained_at": "2026-12-07T05:08:43+00:00",
+    "data_end": "2026-11-29",
+    "n_train": 1795,
+    "n_validation": 385,
+    "n_test": 385,
     "blend_weights": {
       "ml_1x2": 0.0,
-      "ml_over25": 0.2,
-      "ml_btts": 0.5
+      "ml_over25": 0.25,
+      "ml_btts": 0.55
     },
     "market_weights": {
-      "1x2": 0.2,
+      "1x2": 0.3,
       "over25": 0.0,
       "btts": 0.0
     },
@@ -1741,80 +1741,80 @@
       "1X2",
       "Goals"
     ],
-    "acc_1x2": 0.4557291666666667,
-    "log_loss_1x2": 1.0435,
-    "brier_1x2": 0.6276,
-    "acc_over25": 0.5729166666666666,
-    "log_loss_over25": 0.6829,
-    "acc_btts": 0.59375,
-    "log_loss_btts": 0.6816,
+    "acc_1x2": 0.4597402597402597,
+    "log_loss_1x2": 1.0408,
+    "brier_1x2": 0.6255,
+    "acc_over25": 0.574025974025974,
+    "log_loss_over25": 0.6811,
+    "acc_btts": 0.5896103896103896,
+    "log_loss_btts": 0.6814,
     "holdout_vs_market_1x2": {
-      "n": 384,
-      "model_log_loss": 1.0435,
-      "market_log_loss": 1.0358,
-      "log_loss_skill": 0.0077,
-      "model_brier": 0.6276,
-      "market_brier": 0.6221
+      "n": 385,
+      "model_log_loss": 1.0408,
+      "market_log_loss": 1.0316,
+      "log_loss_skill": 0.0092,
+      "model_brier": 0.6255,
+      "market_brier": 0.619
     },
     "holdout_vs_market_1x2_ml_only": {
-      "n": 384,
-      "model_log_loss": 1.0608,
-      "market_log_loss": 1.0358,
-      "log_loss_skill": 0.025,
-      "model_brier": 0.6398,
-      "market_brier": 0.6221
+      "n": 385,
+      "model_log_loss": 1.0579,
+      "market_log_loss": 1.0316,
+      "log_loss_skill": 0.0264,
+      "model_brier": 0.6376,
+      "market_brier": 0.619
     },
     "holdout_vs_market_over25": {
-      "n": 384,
-      "model_log_loss": 0.6829,
-      "market_log_loss": 0.6802,
-      "log_loss_skill": 0.0028,
-      "model_brier": 0.2449,
-      "market_brier": 0.2435
+      "n": 385,
+      "model_log_loss": 0.6811,
+      "market_log_loss": 0.6788,
+      "log_loss_skill": 0.0023,
+      "model_brier": 0.244,
+      "market_brier": 0.2429
     },
     "heuristic_corners_o95": {
-      "n": 384,
-      "log_loss": 0.6889,
-      "base_rate_log_loss": 0.6867,
-      "skill": 0.0022
+      "n": 385,
+      "log_loss": 0.6902,
+      "base_rate_log_loss": 0.6868,
+      "skill": 0.0034
     },
     "heuristic_cards_o35": {
-      "n": 384,
-      "log_loss": 0.6439,
-      "base_rate_log_loss": 0.6312,
-      "skill": 0.0127
+      "n": 385,
+      "log_loss": 0.6477,
+      "base_rate_log_loss": 0.637,
+      "skill": 0.0107
     },
     "holdout_final_vs_market_1x2": {
-      "n": 384,
-      "model_log_loss": 1.0354,
-      "market_log_loss": 1.0358,
-      "log_loss_skill": -0.0004,
-      "model_brier": 0.6218,
-      "market_brier": 0.6221
+      "n": 385,
+      "model_log_loss": 1.0318,
+      "market_log_loss": 1.0316,
+      "log_loss_skill": 0.0002,
+      "model_brier": 0.6191,
+      "market_brier": 0.619
     },
     "backtest_1x2_model_only": {
-      "events": 384,
-      "bets": 120,
-      "wins": 41,
-      "roi_pct": -17.7,
+      "events": 385,
+      "bets": 119,
+      "wins": 40,
+      "roi_pct": -18.5,
       "claimed_ev_pct": 14.4
     },
     "backtest_1x2_market_aware": {
-      "events": 384,
-      "bets": 4,
-      "wins": 1,
-      "roi_pct": -20.0,
-      "claimed_ev_pct": 5.7
+      "events": 385,
+      "bets": 15,
+      "wins": 5,
+      "roi_pct": 0.7,
+      "claimed_ev_pct": 5.5
     },
     "backtest_over25_model_only": {
-      "events": 384,
-      "bets": 143,
-      "wins": 59,
-      "roi_pct": -5.4,
-      "claimed_ev_pct": 11.1
+      "events": 385,
+      "bets": 147,
+      "wins": 58,
+      "roi_pct": -8.2,
+      "claimed_ev_pct": 10.5
     },
     "backtest_over25_market_aware": {
-      "events": 384,
+      "events": 385,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
@@ -1823,11 +1823,11 @@
   },
   "SerieB": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:06:14+00:00",
-    "data_end": "2026-11-25",
-    "n_train": 2192,
-    "n_validation": 470,
-    "n_test": 470,
+    "trained_at": "2026-12-07T05:08:57+00:00",
+    "data_end": "2026-11-30",
+    "n_train": 2199,
+    "n_validation": 471,
+    "n_test": 472,
     "blend_weights": {
       "ml_1x2": 0.15,
       "ml_over25": 1.0,
@@ -1835,8 +1835,8 @@
     },
     "market_weights": {
       "1x2": 0.0,
-      "over25": 1.0,
-      "btts": 1.0
+      "over25": 0.9,
+      "btts": 0.9
     },
     "btts_gate": {
       "btts_validated": false
@@ -1845,95 +1845,95 @@
       "1X2",
       "Goals"
     ],
-    "acc_1x2": 0.4787234042553192,
-    "log_loss_1x2": 1.0438,
-    "brier_1x2": 0.6278,
-    "acc_over25": 0.5127659574468085,
-    "log_loss_over25": 0.6988,
-    "acc_btts": 0.548936170212766,
+    "acc_1x2": 0.4830508474576271,
+    "log_loss_1x2": 1.0414,
+    "brier_1x2": 0.6261,
+    "acc_over25": 0.5084745762711864,
+    "log_loss_over25": 0.6996,
+    "acc_btts": 0.5466101694915254,
     "log_loss_btts": 0.6906,
     "holdout_vs_market_1x2": {
-      "n": 470,
-      "model_log_loss": 1.0438,
-      "market_log_loss": 1.0228,
-      "log_loss_skill": 0.021,
-      "model_brier": 0.6278,
-      "market_brier": 0.6128
+      "n": 472,
+      "model_log_loss": 1.0414,
+      "market_log_loss": 1.0199,
+      "log_loss_skill": 0.0214,
+      "model_brier": 0.6261,
+      "market_brier": 0.6109
     },
     "holdout_vs_market_1x2_ml_only": {
-      "n": 470,
-      "model_log_loss": 1.0638,
-      "market_log_loss": 1.0228,
-      "log_loss_skill": 0.0409,
-      "model_brier": 0.6423,
-      "market_brier": 0.6128
+      "n": 472,
+      "model_log_loss": 1.0599,
+      "market_log_loss": 1.0199,
+      "log_loss_skill": 0.0399,
+      "model_brier": 0.6395,
+      "market_brier": 0.6109
     },
     "holdout_vs_market_over25": {
-      "n": 470,
-      "model_log_loss": 0.6988,
-      "market_log_loss": 0.6843,
-      "log_loss_skill": 0.0145,
-      "model_brier": 0.2528,
-      "market_brier": 0.2456
+      "n": 472,
+      "model_log_loss": 0.6996,
+      "market_log_loss": 0.6846,
+      "log_loss_skill": 0.015,
+      "model_brier": 0.2532,
+      "market_brier": 0.2458
     },
     "heuristic_corners_o95": {
-      "n": 470,
-      "log_loss": 0.6896,
-      "base_rate_log_loss": 0.6948,
-      "skill": -0.0052
+      "n": 472,
+      "log_loss": 0.6907,
+      "base_rate_log_loss": 0.6944,
+      "skill": -0.0037
     },
     "heuristic_cards_o35": {
-      "n": 470,
-      "log_loss": 0.6546,
-      "base_rate_log_loss": 0.6779,
-      "skill": -0.0234
+      "n": 472,
+      "log_loss": 0.6528,
+      "base_rate_log_loss": 0.6703,
+      "skill": -0.0175
     },
     "holdout_final_vs_market_1x2": {
-      "n": 470,
-      "model_log_loss": 1.0228,
-      "market_log_loss": 1.0228,
+      "n": 472,
+      "model_log_loss": 1.0199,
+      "market_log_loss": 1.0199,
       "log_loss_skill": 0.0,
-      "model_brier": 0.6128,
-      "market_brier": 0.6128
+      "model_brier": 0.6109,
+      "market_brier": 0.6109
     },
     "backtest_1x2_model_only": {
-      "events": 470,
-      "bets": 91,
-      "wins": 27,
-      "roi_pct": -18.5,
-      "claimed_ev_pct": 11.7
+      "events": 472,
+      "bets": 93,
+      "wins": 29,
+      "roi_pct": -14.4,
+      "claimed_ev_pct": 11.5
     },
     "backtest_1x2_market_aware": {
-      "events": 470,
+      "events": 472,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     },
     "backtest_over25_model_only": {
-      "events": 470,
-      "bets": 205,
-      "wins": 87,
-      "roi_pct": -11.2,
+      "events": 472,
+      "bets": 210,
+      "wins": 88,
+      "roi_pct": -13.4,
       "claimed_ev_pct": 12.4
     },
     "backtest_over25_market_aware": {
-      "events": 470,
-      "bets": 150,
-      "wins": 67,
-      "roi_pct": -7.8,
-      "claimed_ev_pct": 8.0
+      "events": 472,
+      "bets": 133,
+      "wins": 57,
+      "roi_pct": -12.6,
+      "claimed_ev_pct": 7.7
     }
   },
   "LaLiga2": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:06:24+00:00",
-    "data_end": "2026-11-23",
-    "n_train": 2700,
-    "n_validation": 579,
-    "n_test": 579,
+    "trained_at": "2026-12-07T05:09:15+00:00",
+    "data_end": "2026-11-30",
+    "n_train": 2708,
+    "n_validation": 580,
+    "n_test": 581,
     "blend_weights": {
-      "ml_1x2": 0.0,
+      "ml_1x2": 0.05,
       "ml_over25": 0.0,
       "ml_btts": 0.0
     },
@@ -1949,80 +1949,80 @@
       "1X2",
       "Goals"
     ],
-    "acc_1x2": 0.47668393782383417,
-    "log_loss_1x2": 1.0467,
-    "brier_1x2": 0.6304,
-    "acc_over25": 0.5354058721934369,
-    "log_loss_over25": 0.6932,
-    "acc_btts": 0.531951640759931,
-    "log_loss_btts": 0.6919,
+    "acc_1x2": 0.47676419965576594,
+    "log_loss_1x2": 1.0418,
+    "brier_1x2": 0.627,
+    "acc_over25": 0.5335628227194492,
+    "log_loss_over25": 0.6943,
+    "acc_btts": 0.5370051635111877,
+    "log_loss_btts": 0.691,
     "holdout_vs_market_1x2": {
-      "n": 579,
-      "model_log_loss": 1.0467,
-      "market_log_loss": 1.0187,
-      "log_loss_skill": 0.028,
-      "model_brier": 0.6304,
-      "market_brier": 0.6104
+      "n": 581,
+      "model_log_loss": 1.0418,
+      "market_log_loss": 1.0145,
+      "log_loss_skill": 0.0273,
+      "model_brier": 0.627,
+      "market_brier": 0.6076
     },
     "holdout_vs_market_1x2_ml_only": {
-      "n": 579,
-      "model_log_loss": 1.0656,
-      "market_log_loss": 1.0187,
-      "log_loss_skill": 0.047,
-      "model_brier": 0.6427,
-      "market_brier": 0.6104
+      "n": 581,
+      "model_log_loss": 1.0638,
+      "market_log_loss": 1.0145,
+      "log_loss_skill": 0.0493,
+      "model_brier": 0.6416,
+      "market_brier": 0.6076
     },
     "holdout_vs_market_over25": {
-      "n": 579,
-      "model_log_loss": 0.6932,
-      "market_log_loss": 0.6786,
-      "log_loss_skill": 0.0145,
-      "model_brier": 0.2499,
-      "market_brier": 0.2428
+      "n": 581,
+      "model_log_loss": 0.6943,
+      "market_log_loss": 0.6784,
+      "log_loss_skill": 0.0159,
+      "model_brier": 0.2504,
+      "market_brier": 0.2427
     },
     "heuristic_corners_o95": {
-      "n": 579,
-      "log_loss": 0.6954,
+      "n": 581,
+      "log_loss": 0.696,
       "base_rate_log_loss": 0.6986,
-      "skill": -0.0031
+      "skill": -0.0025
     },
     "heuristic_cards_o35": {
-      "n": 579,
-      "log_loss": 0.5582,
-      "base_rate_log_loss": 0.4952,
-      "skill": 0.063
+      "n": 581,
+      "log_loss": 0.5578,
+      "base_rate_log_loss": 0.4944,
+      "skill": 0.0635
     },
     "holdout_final_vs_market_1x2": {
-      "n": 579,
-      "model_log_loss": 1.0187,
-      "market_log_loss": 1.0187,
+      "n": 581,
+      "model_log_loss": 1.0145,
+      "market_log_loss": 1.0145,
       "log_loss_skill": 0.0,
-      "model_brier": 0.6104,
-      "market_brier": 0.6104
+      "model_brier": 0.6076,
+      "market_brier": 0.6076
     },
     "backtest_1x2_model_only": {
-      "events": 579,
+      "events": 581,
       "bets": 122,
       "wins": 36,
-      "roi_pct": -21.9,
-      "claimed_ev_pct": 13.9
+      "roi_pct": -21.4,
+      "claimed_ev_pct": 13.5
     },
     "backtest_1x2_market_aware": {
-      "events": 579,
+      "events": 581,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     },
     "backtest_over25_model_only": {
-      "events": 579,
-      "bets": 231,
-      "wins": 106,
-      "roi_pct": -12.7,
-      "claimed_ev_pct": 9.6
+      "events": 581,
+      "bets": 235,
+      "wins": 105,
+      "roi_pct": -15.2,
+      "claimed_ev_pct": 9.7
     },
     "backtest_over25_market_aware": {
-      "events": 579,
+      "events": 581,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
@@ -2031,7 +2031,7 @@
   },
   "Ligue2": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:06:31+00:00",
+    "trained_at": "2026-12-07T05:09:30+00:00",
     "data_end": "2026-11-23",
     "n_train": 2034,
     "n_validation": 436,
@@ -2135,15 +2135,15 @@
   },
   "SuperLig": {
     "schema_version": 4,
-    "trained_at": "2026-11-30T05:06:40+00:00",
-    "data_end": "2026-11-23",
-    "n_train": 2022,
-    "n_validation": 434,
-    "n_test": 434,
+    "trained_at": "2026-12-07T05:09:46+00:00",
+    "data_end": "2026-11-30",
+    "n_train": 2029,
+    "n_validation": 435,
+    "n_test": 435,
     "blend_weights": {
       "ml_1x2": 0.0,
-      "ml_over25": 0.15,
-      "ml_btts": 0.75
+      "ml_over25": 0.35,
+      "ml_btts": 0.7
     },
     "market_weights": {
       "1x2": 0.0,
@@ -2157,84 +2157,84 @@
       "1X2",
       "Goals"
     ],
-    "acc_1x2": 0.5161290322580645,
-    "log_loss_1x2": 0.9912,
-    "brier_1x2": 0.5922,
-    "acc_over25": 0.5529953917050692,
-    "log_loss_over25": 0.6725,
-    "acc_btts": 0.5368663594470046,
-    "log_loss_btts": 0.6894,
+    "acc_1x2": 0.5195402298850574,
+    "log_loss_1x2": 0.9872,
+    "brier_1x2": 0.5896,
+    "acc_over25": 0.5747126436781609,
+    "log_loss_over25": 0.6722,
+    "acc_btts": 0.5448275862068965,
+    "log_loss_btts": 0.69,
     "holdout_vs_market_1x2": {
-      "n": 434,
-      "model_log_loss": 0.9912,
-      "market_log_loss": 0.9624,
-      "log_loss_skill": 0.0288,
-      "model_brier": 0.5922,
-      "market_brier": 0.5715
+      "n": 435,
+      "model_log_loss": 0.9872,
+      "market_log_loss": 0.9543,
+      "log_loss_skill": 0.0328,
+      "model_brier": 0.5896,
+      "market_brier": 0.5667
     },
     "holdout_vs_market_1x2_ml_only": {
-      "n": 434,
-      "model_log_loss": 1.017,
-      "market_log_loss": 0.9624,
-      "log_loss_skill": 0.0545,
-      "model_brier": 0.6095,
-      "market_brier": 0.5715
+      "n": 435,
+      "model_log_loss": 1.011,
+      "market_log_loss": 0.9543,
+      "log_loss_skill": 0.0567,
+      "model_brier": 0.6058,
+      "market_brier": 0.5667
     },
     "holdout_vs_market_over25": {
-      "n": 434,
-      "model_log_loss": 0.6725,
-      "market_log_loss": 0.6618,
-      "log_loss_skill": 0.0107,
-      "model_brier": 0.2399,
-      "market_brier": 0.2348
+      "n": 435,
+      "model_log_loss": 0.6722,
+      "market_log_loss": 0.6638,
+      "log_loss_skill": 0.0084,
+      "model_brier": 0.2397,
+      "market_brier": 0.2357
     },
     "heuristic_corners_o95": {
-      "n": 434,
-      "log_loss": 0.6934,
+      "n": 435,
+      "log_loss": 0.6943,
       "base_rate_log_loss": 0.6924,
-      "skill": 0.001
+      "skill": 0.0019
     },
     "heuristic_cards_o35": {
-      "n": 434,
-      "log_loss": 0.6673,
-      "base_rate_log_loss": 0.6667,
-      "skill": 0.0006
+      "n": 435,
+      "log_loss": 0.6675,
+      "base_rate_log_loss": 0.6677,
+      "skill": -0.0001
     },
     "holdout_final_vs_market_1x2": {
-      "n": 434,
-      "model_log_loss": 0.9624,
-      "market_log_loss": 0.9624,
+      "n": 435,
+      "model_log_loss": 0.9543,
+      "market_log_loss": 0.9543,
       "log_loss_skill": 0.0,
-      "model_brier": 0.5715,
-      "market_brier": 0.5715
+      "model_brier": 0.5667,
+      "market_brier": 0.5667
     },
     "backtest_1x2_model_only": {
-      "events": 434,
+      "events": 435,
       "bets": 61,
-      "wins": 22,
-      "roi_pct": -13.7,
-      "claimed_ev_pct": 10.8
+      "wins": 21,
+      "roi_pct": -16.8,
+      "claimed_ev_pct": 10.9
     },
     "backtest_1x2_market_aware": {
-      "events": 434,
+      "events": 435,
       "bets": 0,
       "wins": 0,
       "roi_pct": null,
       "claimed_ev_pct": null
     },
     "backtest_over25_model_only": {
-      "events": 434,
-      "bets": 164,
-      "wins": 72,
-      "roi_pct": -10.4,
-      "claimed_ev_pct": 10.5
+      "events": 435,
+      "bets": 141,
+      "wins": 59,
+      "roi_pct": -12.2,
+      "claimed_ev_pct": 9.9
     },
     "backtest_over25_market_aware": {
-      "events": 434,
-      "bets": 42,
-      "wins": 17,
-      "roi_pct": -8.9,
-      "claimed_ev_pct": 5.7
+      "events": 435,
+      "bets": 30,
+      "wins": 11,
+      "roi_pct": -11.0,
+      "claimed_ev_pct": 6.0
     }
   },
   "GreekSuperLeague": {
@@ -2342,11 +2342,11 @@
     },
     "rejected_candidate": {
       "schema_version": 4,
-      "trained_at": "2026-11-30T05:06:46+00:00",
-      "data_end": "2026-11-23",
-      "n_train": 1388,
-      "n_validation": 298,
-      "n_test": 298,
+      "trained_at": "2026-12-07T05:09:58+00:00",
+      "data_end": "2026-11-29",
+      "n_train": 1393,
+      "n_validation": 299,
+      "n_test": 299,
       "blend_weights": {
         "ml_1x2": 0.0,
         "ml_over25": 0.1,
@@ -2354,8 +2354,8 @@
       },
       "market_weights": {
         "1x2": 0.3,
-        "over25": 0.75,
-        "btts": 0.75
+        "over25": 0.7,
+        "btts": 0.7
       },
       "btts_gate": {
         "btts_validated": false
@@ -2364,86 +2364,86 @@
         "1X2",
         "Goals"
       ],
-      "acc_1x2": 0.540268456375839,
-      "log_loss_1x2": 0.9582,
-      "brier_1x2": 0.5683,
-      "acc_over25": 0.5604026845637584,
-      "log_loss_over25": 0.6869,
-      "acc_btts": 0.5067114093959731,
-      "log_loss_btts": 0.6949,
+      "acc_1x2": 0.5451505016722408,
+      "log_loss_1x2": 0.9572,
+      "brier_1x2": 0.5677,
+      "acc_over25": 0.5518394648829431,
+      "log_loss_over25": 0.6865,
+      "acc_btts": 0.5117056856187291,
+      "log_loss_btts": 0.6938,
       "holdout_vs_market_1x2": {
-        "n": 298,
-        "model_log_loss": 0.9582,
-        "market_log_loss": 0.932,
-        "log_loss_skill": 0.0263,
-        "model_brier": 0.5683,
-        "market_brier": 0.5538
+        "n": 299,
+        "model_log_loss": 0.9572,
+        "market_log_loss": 0.9281,
+        "log_loss_skill": 0.0291,
+        "model_brier": 0.5677,
+        "market_brier": 0.5515
       },
       "holdout_vs_market_1x2_ml_only": {
-        "n": 298,
-        "model_log_loss": 0.9549,
-        "market_log_loss": 0.932,
-        "log_loss_skill": 0.0229,
-        "model_brier": 0.5694,
-        "market_brier": 0.5538
+        "n": 299,
+        "model_log_loss": 0.9576,
+        "market_log_loss": 0.9281,
+        "log_loss_skill": 0.0295,
+        "model_brier": 0.5711,
+        "market_brier": 0.5515
       },
       "holdout_vs_market_over25": {
-        "n": 298,
-        "model_log_loss": 0.6869,
-        "market_log_loss": 0.6794,
-        "log_loss_skill": 0.0076,
-        "model_brier": 0.2468,
-        "market_brier": 0.2432
+        "n": 299,
+        "model_log_loss": 0.6865,
+        "market_log_loss": 0.6778,
+        "log_loss_skill": 0.0086,
+        "model_brier": 0.2466,
+        "market_brier": 0.2424
       },
       "heuristic_corners_o95": {
-        "n": 298,
-        "log_loss": 0.6905,
-        "base_rate_log_loss": 0.6767,
-        "skill": 0.0139
+        "n": 299,
+        "log_loss": 0.6903,
+        "base_rate_log_loss": 0.6742,
+        "skill": 0.0161
       },
       "heuristic_cards_o35": {
-        "n": 298,
-        "log_loss": 0.5881,
-        "base_rate_log_loss": 0.5334,
-        "skill": 0.0547
+        "n": 299,
+        "log_loss": 0.5877,
+        "base_rate_log_loss": 0.5325,
+        "skill": 0.0552
       },
       "holdout_final_vs_market_1x2": {
-        "n": 298,
-        "model_log_loss": 0.9369,
-        "market_log_loss": 0.932,
-        "log_loss_skill": 0.0049,
-        "model_brier": 0.5557,
-        "market_brier": 0.5538
+        "n": 299,
+        "model_log_loss": 0.9339,
+        "market_log_loss": 0.9281,
+        "log_loss_skill": 0.0058,
+        "model_brier": 0.5539,
+        "market_brier": 0.5515
       },
       "backtest_1x2_model_only": {
-        "events": 298,
-        "bets": 31,
+        "events": 299,
+        "bets": 30,
         "wins": 9,
-        "roi_pct": -21.5,
-        "claimed_ev_pct": 7.6
+        "roi_pct": -18.9,
+        "claimed_ev_pct": 7.7
       },
       "backtest_1x2_market_aware": {
-        "events": 298,
+        "events": 299,
         "bets": 0,
         "wins": 0,
         "roi_pct": null,
         "claimed_ev_pct": null
       },
       "backtest_over25_model_only": {
-        "events": 298,
-        "bets": 139,
-        "wins": 59,
-        "roi_pct": -11.1,
-        "claimed_ev_pct": 10.4
+        "events": 299,
+        "bets": 145,
+        "wins": 60,
+        "roi_pct": -13.0,
+        "claimed_ev_pct": 10.3
       },
       "backtest_over25_market_aware": {
-        "events": 298,
-        "bets": 84,
-        "wins": 41,
-        "roi_pct": 3.5,
-        "claimed_ev_pct": 7.1
+        "events": 299,
+        "bets": 82,
+        "wins": 40,
+        "roi_pct": 3.1,
+        "claimed_ev_pct": 6.9
       }
     },
-    "checked_at": "2026-11-30T05:06:46+00:00"
+    "checked_at": "2026-12-07T05:09:58+00:00"
   }
 }
