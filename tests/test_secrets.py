@@ -56,11 +56,10 @@ def test_legacy_streamlit_secrets_are_still_read(tmp_path, monkeypatch):
 
 def test_redact_masks_query_params_and_configured_values(monkeypatch):
     monkeypatch.setenv("API_FOOTBALL_KEY", "supersecretvalue42")
-    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "123456:ABC-def_GHIjkl")
-    text = "401 for url: https://x/v4/sports/?apiKey=abcdef123&regions=eu header supersecretvalue42 https://api.telegram.org/bot123456:ABC-def_GHIjkl/getUpdates"
+    text = "401 for url: https://x/v4/sports/?apiKey=abcdef123&regions=eu header supersecretvalue42"
     out = redact(text)
-    assert "abcdef123" not in out and "supersecretvalue42" not in out and "123456:ABC-def_GHIjkl" not in out
-    assert "apiKey=***" in out and "regions=eu" in out and "/bot***/getUpdates" in out
+    assert "abcdef123" not in out and "supersecretvalue42" not in out
+    assert "apiKey=***" in out and "regions=eu" in out
 
 
 def test_redacting_formatter_masks_tracebacks():

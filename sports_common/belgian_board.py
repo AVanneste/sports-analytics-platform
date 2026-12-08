@@ -499,10 +499,9 @@ def fetch_altenar_board(sport: str, within_hours: float = 36, now: Optional[date
     if sport not in ALTENAR_SPORTS:
         return []
     now = now or datetime.now(timezone.utc)
-    resp = requests.get(ALTENAR_URL, headers=_UA, timeout=30,
-                        params={**_ALTENAR_PARAMS, "eventCount": 0, "sportId": ALTENAR_SPORTS[sport]})
-    resp.raise_for_status()
-    return [r for r in parse_altenar(resp.json(), sport) if _within(r["start"], now, within_hours)]
+    payload = requests.get(ALTENAR_URL, headers=_UA, timeout=30,
+                           params={**_ALTENAR_PARAMS, "eventCount": 0, "sportId": ALTENAR_SPORTS[sport]}).json()
+    return [r for r in parse_altenar(payload, sport) if _within(r["start"], now, within_hours)]
 
 
 def fetch_altenar_details(events: Iterable[Tuple[int, str]], workers: int = 4) -> Tuple[List[Dict], set]:
@@ -589,7 +588,6 @@ def fetch_eurobet_board(sport: str, within_hours: float = 36, now: Optional[date
     if sport not in EUROBET_SPORTS:
         return []
     now = now or datetime.now(timezone.utc)
-    resp = requests.get(EUROBET_URL.format(EUROBET_SPORTS[sport]), headers=EUROBET_HEADERS, timeout=30,
-                        params={"prematch": 1, "live": 0})
-    resp.raise_for_status()
-    return [r for r in parse_eurobet(resp.json(), sport) if _within(r["start"], now, within_hours)]
+    payload = requests.get(EUROBET_URL.format(EUROBET_SPORTS[sport]), headers=EUROBET_HEADERS, timeout=30,
+                           params={"prematch": 1, "live": 0}).json()
+    return [r for r in parse_eurobet(payload, sport) if _within(r["start"], now, within_hours)]

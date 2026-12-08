@@ -29,8 +29,6 @@ import csv
 import gzip
 import json
 import logging
-import os
-import tempfile
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -56,7 +54,6 @@ from sports_common.matching import match_by_players, match_events, unique_events
 from sports_common.settle import KEY as RESULT_KEY
 from sports_common.pinnacle import (BASKETBALL, BOXING, CRICKET, DARTS, ESPORTS, FOOTBALL, HANDBALL, HOCKEY, MMA, RUGBY_UNION, SNOOKER, SOCCER,
                                      TENNIS, VOLLEYBALL, fetch_board)
-from sports_common.secrets import install_log_redaction
 from sports_common.superbet import split_match_name
 
 PINNACLE_SPORTS = {"Soccer": SOCCER, "Tennis": TENNIS, "Basketball": BASKETBALL, "Hockey": HOCKEY,
@@ -357,22 +354,8 @@ def run_once(args: argparse.Namespace, state: Dict, now: datetime, report: Dict)
 
 
 def save_state(state: Dict, path: Path) -> None:
-    path = Path(path)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    fd, tmp_name = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
-    try:
-        with os.fdopen(fd, "wb") as raw_f:
-            with gzip.GzipFile(fileobj=raw_f, mode="wb") as gz:
-                gz.write(json.dumps(state).encode("utf-8"))
-            raw_f.flush()
-            os.fsync(raw_f.fileno())
-        os.replace(tmp_name, path)
-    except BaseException:
-        try:
-            os.unlink(tmp_name)
-        except FileNotFoundError:
-            pass
-        raise
+    with gzip.open(path, "wt") as f:
+        json.dump(state, f)
 
 
 MAX_GAP = 300.0  # seconds: the slowest a loop backs off to after Pinnacle refusals
@@ -435,7 +418,6 @@ def main() -> None:
     parser.add_argument("--every", type=float, default=60, help="seconds between scan starts in a loop (at least)")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
-    install_log_redaction()
     state = load_state(args.state)
     save = (lambda _: None) if args.dry_run else (lambda st: save_state(st, args.state))
     try:

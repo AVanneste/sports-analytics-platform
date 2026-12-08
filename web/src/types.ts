@@ -447,7 +447,7 @@ export interface TennisTrackerEntry {
   p2_name: string;
   p1_prob: number;
   p2_prob: number;
-  status: 'WON' | 'LOST' | 'PENDING' | 'VOID' | 'CANCELLED' | 'NO_BET';
+  status: 'WON' | 'LOST' | 'PENDING' | 'VOID' | 'CANCELLED';
   actual_winner?: string;
   score?: string;
   pnl?: number;

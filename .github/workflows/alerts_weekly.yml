@@ -59,5 +59,4 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          INPUT_DAYS: ${{ inputs.days }}
-        run: python scripts/alerts_report.py --days "${INPUT_DAYS:-7}" --telegram
+        run: python scripts/alerts_report.py --days "${{ inputs.days || '7' }}" --telegram

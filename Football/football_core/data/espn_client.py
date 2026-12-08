@@ -670,13 +670,13 @@ def backfill_missing_corners_cards(tracker) -> int:
                     pred_corn = pred.get("pred_corners_o95", "Over 9.5")
                     actual_corn_str = "Over 9.5" if actual_corners > 9.5 else "Under 9.5"
                     pred["correct_corners_o95"] = bool(pred_corn == actual_corn_str)
-                    pred["corner_error"] = round(abs(float(pred.get("exp_corners") if pred.get("exp_corners") is not None else 9.5) - actual_corners), 2)
+                    pred["corner_error"] = round(abs(float(pred.get("exp_corners", 9.5)) - actual_corners), 2)
 
                     pred["actual_cards"] = actual_cards
                     pred_cards = pred.get("pred_cards_o35", "Over 3.5")
                     actual_cards_str = "Over 3.5" if actual_cards > 3.5 else "Under 3.5"
                     pred["correct_cards_o35"] = bool(pred_cards == actual_cards_str)
-                    pred["card_error"] = round(abs(float(pred.get("exp_cards") if pred.get("exp_cards") is not None else 4.2) - actual_cards), 2)
+                    pred["card_error"] = round(abs(float(pred.get("exp_cards", 4.2)) - actual_cards), 2)
 
                     if ev.get("referee") and (not pred.get("referee") or "Unassigned" in pred.get("referee", "")):
                         pred["referee"] = ev["referee"]
