@@ -46,7 +46,9 @@ jobs:
           pip install requests pandas
 
       - name: 📸 Snapshot prices
-        run: python scripts/collect_odds.py --out odds_archive/snapshots --within-minutes "${{ inputs.within_minutes || '75' }}"
+        env:
+          INPUT_WITHIN_MINUTES: ${{ inputs.within_minutes }}
+        run: python scripts/collect_odds.py --out odds_archive/snapshots --within-minutes "${INPUT_WITHIN_MINUTES:-75}"
 
       - name: ✅ Settle sent alerts against real results
         # hourly: the last 3 days; once a day (03:xx UTC) the last 12, inside the ~13 days Napoleon's results

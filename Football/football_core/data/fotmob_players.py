@@ -125,7 +125,10 @@ def parse_squad(team: Dict) -> List[Dict]:
 
 def fetch_squads(team_ids: Iterable[int]) -> pd.DataFrame:
     rows: List[Dict] = []
-    for team_id in sorted(set(int(t) for t in team_ids)):
+    teams = sorted(set(int(t) for t in team_ids))
+    for i, team_id in enumerate(teams):
+        if i % 100 == 0:
+            logger.info(f"[FotMob] squads {i}/{len(teams)}")
         time.sleep(PAUSE)
         try:
             rows += parse_squad(page_data(f"teams/{team_id}"))
@@ -147,7 +150,10 @@ def add_profiles(players: pd.DataFrame, known: Optional[pd.DataFrame] = None) ->
     """``players`` with foot and contract end, fetching only those not in ``known`` (cached profiles)."""
     known = known if known is not None and not known.empty else pd.DataFrame(columns=["player_id", "foot", "contract_end"])
     fetched = []
-    for pid in sorted(set(players["player_id"]) - set(known["player_id"])):
+    todo = sorted(set(players["player_id"]) - set(known["player_id"]))
+    for i, pid in enumerate(todo):
+        if i % 100 == 0:
+            logger.info(f"[FotMob] profiles {i}/{len(todo)}")
         time.sleep(PAUSE)
         try:
             fetched.append(parse_profile(page_data(f"players/{int(pid)}")))
@@ -168,6 +174,8 @@ def update_scout(leagues: Optional[Iterable[int]] = None) -> pd.DataFrame:
             continue
         logger.info(f"[FotMob] {SCOUT_LEAGUES.get(league_id, league_id)}: {len(df)} players")
         frames.append(df)
+    if not frames:
+        return pd.DataFrame()
     players = pd.concat(frames, ignore_index=True)
     players = players.merge(fetch_squads(players["team_id"].dropna()), on="player_id", how="left")
     SCOUT_DIR.mkdir(parents=True, exist_ok=True)

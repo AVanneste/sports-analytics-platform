@@ -24,6 +24,16 @@ export const fetchAlerts = (): Promise<AlertsData> =>
     return r.json();
   });
 
+export const safeHttpUrl = (raw?: string | null): string | undefined => {
+  if (!raw) return undefined;
+  try {
+    const u = new URL(raw);
+    return u.protocol === 'https:' || u.protocol === 'http:' ? u.href : undefined;
+  } catch {
+    return undefined;
+  }
+};
+
 export const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /** "Genk +0.5", "Over 2.5 (corners)", "Union SG", "Draw": the same wording as the Telegram alerts. */
@@ -91,9 +101,14 @@ export const TeamNewsBox: React.FC<{ news?: TeamNews }> = ({ news }) => {
         <div className="px-3 pb-2 space-y-1">
           <div className="whitespace-pre-line text-slate-300">{news.text.replace(/\*\*/g, '')}</div>
           {news.sources.length > 0 && (
-            <div className="text-slate-500">Sources: {news.sources.map((s, i) => (
-              <a key={i} href={s.url || '#'} target="_blank" rel="noreferrer" className="underline hover:text-slate-300 mr-2">{s.title || 'link'}</a>
-            ))}</div>
+            <div className="text-slate-500">Sources: {news.sources.map((s, i) => {
+              const href = safeHttpUrl(s.url);
+              return href ? (
+                <a key={i} href={href} target="_blank" rel="noreferrer" className="underline hover:text-slate-300 mr-2">{s.title || 'link'}</a>
+              ) : (
+                <span key={i} className="mr-2">{s.title || 'source'}</span>
+              );
+            })}</div>
           )}
         </div>
       )}

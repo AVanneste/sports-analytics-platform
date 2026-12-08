@@ -26,9 +26,8 @@ fi
 export PYTHONPATH="${PROJECT_ROOT}:${PROJECT_ROOT}/Football:${PROJECT_ROOT}/Tennis:${PROJECT_ROOT}/scripts:${PYTHONPATH:-}"
 
 # Execute daily pipeline and append output to log
-"${VENV_PYTHON}" "${PROJECT_ROOT}/scripts/run_daily_pipeline.py" >> "${LOG_FILE}" 2>&1
-
-EXIT_CODE=$?
+EXIT_CODE=0
+"${VENV_PYTHON}" "${PROJECT_ROOT}/scripts/run_daily_pipeline.py" >> "${LOG_FILE}" 2>&1 || EXIT_CODE=$?
 if [ $EXIT_CODE -eq 0 ]; then
     echo "[$(date -u +'%Y-%m-%dT%H:%M:%SZ')] ✅ Daily Pipeline executed successfully." >> "${LOG_FILE}"
 else

@@ -28,10 +28,14 @@ def read_commands(offset: int) -> Tuple[List[str], int]:
     token, chat = get_secret("TELEGRAM_BOT_TOKEN"), get_secret("TELEGRAM_CHAT_ID")
     if not token or not chat:
         return [], offset
-    r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", params={"offset": offset, "timeout": 0}, timeout=20)
-    r.raise_for_status()
+    try:
+        r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", params={"offset": offset, "timeout": 0}, timeout=20)
+        r.raise_for_status()
+        updates = r.json().get("result", [])
+    except requests.RequestException as e:
+        raise RuntimeError(f"Telegram getUpdates failed: {type(e).__name__}") from None
     texts = []
-    for update in r.json().get("result", []):
+    for update in updates:
         offset = max(offset, update["update_id"] + 1)
         message = update.get("message") or {}
         if str((message.get("chat") or {}).get("id")) == str(chat) and message.get("text"):
