@@ -18,7 +18,7 @@ concurrency:
 jobs:
   scout:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240  # FotMob pages (since Dec 2026) are ~1.5 MB each: ~1,100 team pages + profiles
     steps:
       - name: 📥 Check out code
         uses: actions/checkout@v5

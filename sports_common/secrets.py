@@ -23,9 +23,18 @@ LEGACY_SECRETS_FILE = PROJECT_ROOT / ".streamlit" / "secrets.toml"
 # Values that mean "deliberately disabled" (e.g. ODDS_API_KEY=invalid forces the ESPN path).
 PLACEHOLDER_VALUES = {"", "none", "null", "invalid", "false", "test", "dummy"}
 
-KNOWN_SECRET_NAMES = ("ODDS_API_KEY", "API_FOOTBALL_KEY", "GEMINI_API_KEY")
+KNOWN_SECRET_NAMES = (
+    "ODDS_API_KEY",
+    "API_FOOTBALL_KEY",
+    "GEMINI_API_KEY",
+    "TELEGRAM_BOT_TOKEN",
+    "TELEGRAM_CHAT_ID",
+    "PINNACLE_KEY",
+    "DISCORD_WEBHOOK",
+)
 
 _QUERY_KEY_RE = re.compile(r"(?i)\b(api_?key|key|token)=([^&\s'\"]+)")
+_BOT_TOKEN_RE = re.compile(r"(/bot)([0-9]+:[A-Za-z0-9_-]+)")
 
 
 def _parse_env_file(path: Path) -> Dict[str, str]:
@@ -83,7 +92,8 @@ def redact(text: object) -> str:
         value = get_secret(name)
         if value and len(value) >= 8:
             out = out.replace(value, "***")
-    return _QUERY_KEY_RE.sub(lambda m: f"{m.group(1)}=***", out)
+    out = _QUERY_KEY_RE.sub(lambda m: f"{m.group(1)}=***", out)
+    return _BOT_TOKEN_RE.sub(r"\1***", out)
 
 
 class RedactingFormatter(logging.Formatter):
