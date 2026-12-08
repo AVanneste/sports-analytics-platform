@@ -53,6 +53,17 @@ def _get(url: str, params: Optional[Dict] = None, retries: int = 2) -> requests.
         time.sleep(10 * (attempt + 1))
 
 
+def page_data(path: str) -> Dict:
+    """The JSON a FotMob page embeds, e.g. ``page_data("teams/8456")``: the same payload as its
+    /api/data endpoint, which needs a signed browser header since Dec 2026."""
+    found = _NEXT_DATA.search(_get(f"{BASE_URL}/{path}").text)
+    if not found:
+        raise ValueError(f"no __NEXT_DATA__ on {path}")
+    props = json.loads(found.group(1))["props"]["pageProps"]
+    fallback = props.get("fallback") or {}  # team and player pages nest it under one key
+    return next(iter(fallback.values())) if fallback else props
+
+
 def parse_fixtures(next_data: Dict) -> List[Dict]:
     """Finished matches (id, date, teams, score) from a league fixture page's __NEXT_DATA__."""
     rows = []
@@ -96,7 +107,7 @@ def parse_match_xg(details: Dict, league_id: int) -> Optional[Tuple[float, float
 
 
 def match_xg(match_id: int, league_id: int) -> Optional[Tuple[float, float]]:
-    details = _get(f"{BASE_URL}/api/data/matchDetails", {"matchId": match_id}).json()
+    details = page_data(f"match/{match_id}")
     return parse_match_xg(details, league_id)
 
 

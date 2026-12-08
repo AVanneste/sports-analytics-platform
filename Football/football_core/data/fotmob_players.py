@@ -15,7 +15,7 @@ import pandas as pd
 import requests
 
 from football_core.config import PROCESSED_DATA_DIR
-from football_core.data.fotmob_xg import BASE_URL, _get
+from football_core.data.fotmob_xg import _get, page_data
 
 logger = logging.getLogger(__name__)
 
@@ -98,7 +98,7 @@ def past_seasons(league: Dict) -> Dict[str, int]:
 def fetch_league(league_id: int, season: Optional[str] = None) -> pd.DataFrame:
     """Every qualifying player of a league's current season, or of a past ``season`` (a name from
     ``past_seasons``; empty when FotMob has no tables for it): 1 + 38 requests."""
-    league = _get(f"{BASE_URL}/api/data/leagues", {"id": league_id}).json()
+    league = page_data(f"leagues/{league_id}")
     urls = stat_urls(league)
     current = str((league.get("details") or {}).get("selectedSeason") or "")
     if season and season != current:
@@ -128,7 +128,7 @@ def fetch_squads(team_ids: Iterable[int]) -> pd.DataFrame:
     for team_id in sorted(set(int(t) for t in team_ids)):
         time.sleep(PAUSE)
         try:
-            rows += parse_squad(_get(f"{BASE_URL}/api/data/teams", {"id": team_id}).json())
+            rows += parse_squad(page_data(f"teams/{team_id}"))
         except (requests.RequestException, ValueError) as e:
             logger.warning(f"[FotMob] team {team_id}: {e}")
     return pd.DataFrame(rows).drop_duplicates("player_id", keep="last") if rows else pd.DataFrame(columns=["player_id"])
@@ -150,7 +150,7 @@ def add_profiles(players: pd.DataFrame, known: Optional[pd.DataFrame] = None) ->
     for pid in sorted(set(players["player_id"]) - set(known["player_id"])):
         time.sleep(PAUSE)
         try:
-            fetched.append(parse_profile(_get(f"{BASE_URL}/api/data/playerData", {"id": int(pid)}).json()))
+            fetched.append(parse_profile(page_data(f"players/{int(pid)}")))
         except (requests.RequestException, ValueError) as e:
             logger.warning(f"[FotMob] player {pid}: {e}")
     profiles = pd.concat([known, pd.DataFrame(fetched)], ignore_index=True).drop_duplicates("player_id", keep="last")

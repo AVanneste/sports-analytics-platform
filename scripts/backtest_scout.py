@@ -23,7 +23,7 @@ from sklearn.metrics import roc_auc_score
 
 from football_core import scouting
 from football_core.data.opta_power import club_rating
-from football_core.data.fotmob_players import BASE_URL, PAUSE, SCOUT_DIR, SCOUT_LEAGUES, _get, fetch_league
+from football_core.data.fotmob_players import PAUSE, SCOUT_DIR, SCOUT_LEAGUES, fetch_league, page_data
 
 CACHE = SCOUT_DIR / "backtest"
 # base seasons: (European name, calendar-year name) -> date their values are read at
@@ -79,7 +79,7 @@ def histories(player_ids) -> pd.DataFrame:
     for i, pid in enumerate(todo):
         time.sleep(PAUSE)
         try:
-            rows.append(parse_history(_get(f"{BASE_URL}/api/data/playerData", {"id": pid}).json()))
+            rows.append(parse_history(page_data(f"players/{pid}")))
         except (requests.RequestException, ValueError) as e:
             logging.warning(f"player {pid}: {e}")
         if rows and (i % 250 == 249 or i == len(todo) - 1):

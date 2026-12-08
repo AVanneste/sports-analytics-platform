@@ -33,6 +33,21 @@ def test_fotmob_fixtures_keep_played_matches_only():
                      "home_goals": 2, "away_goals": 1}]
 
 
+def test_fotmob_page_data_reads_the_embedded_payload(monkeypatch):
+    import json
+    from types import SimpleNamespace
+    from football_core.data import fotmob_xg
+    pages = {"leagues/47": {"stats": {"players": []}},             # league and match pages: the payload itself
+             "teams/8456": {"fallback": {"team-8456": {"squad": 1}}}}  # team and player pages: under one key
+    html = lambda props: f'<script id="__NEXT_DATA__" type="application/json">{json.dumps({"props": {"pageProps": props}})}</script>'
+    monkeypatch.setattr(fotmob_xg, "_get", lambda url: SimpleNamespace(text=html(pages[url.split(".com/")[1]])))
+    assert fotmob_xg.page_data("leagues/47") == {"stats": {"players": []}}
+    assert fotmob_xg.page_data("teams/8456") == {"squad": 1}
+    monkeypatch.setattr(fotmob_xg, "_get", lambda url: SimpleNamespace(text="<html>blocked</html>"))
+    with pytest.raises(ValueError):
+        fotmob_xg.page_data("teams/1")
+
+
 def test_fotmob_match_xg_needs_the_right_competition_and_both_values():
     from football_core.data.fotmob_xg import parse_match_xg
     assert parse_match_xg(_details(40), 40) == (1.18, 0.26)
