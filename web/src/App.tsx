@@ -773,37 +773,37 @@ const INTERNATIONAL_LEAGUES: { key: string; name: string; flag: string }[] = [
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
                         <span className="text-slate-300">🏆 1X2 Match Outcomes</span>
                         <span className="font-mono font-bold text-emerald-400">
-                          {fbMetrics?.acc_1x2 ? `${fbMetrics.acc_1x2.toFixed(1)}%` : '49.8%'}
+                          {fbMetrics?.acc_1x2 != null ? `${fbMetrics.acc_1x2.toFixed(1)}%` : '—'}
                         </span>
                       </div>
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
                         <span className="text-slate-300">⚽ Over/Under 2.5 Goals</span>
                         <span className="font-mono font-bold text-teal-400">
-                          {fbMetrics?.acc_o25 ? `${fbMetrics.acc_o25.toFixed(1)}%` : '59.1%'}
+                          {fbMetrics?.acc_o25 != null ? `${fbMetrics.acc_o25.toFixed(1)}%` : '—'}
                         </span>
                       </div>
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
                         <span className="text-slate-300">🥅 Both Teams To Score (BTTS)</span>
                         <span className="font-mono font-bold text-sky-400">
-                          {fbMetrics?.acc_btts ? `${fbMetrics.acc_btts.toFixed(1)}%` : '54.2%'}
+                          {fbMetrics?.acc_btts != null ? `${fbMetrics.acc_btts.toFixed(1)}%` : '—'}
                         </span>
                       </div>
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
                         <span className="text-slate-300">🚩 Corners (&gt;9.5 line)</span>
                         <span className="font-mono font-bold text-purple-400">
-                          {fbMetrics?.acc_corners ? `${fbMetrics.acc_corners.toFixed(1)}%` : '54.2%'}
+                          {fbMetrics?.acc_corners != null ? `${fbMetrics.acc_corners.toFixed(1)}%` : '—'}
                         </span>
                       </div>
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
                         <span className="text-slate-300">🟨 Cards (&gt;3.5 line)</span>
                         <span className="font-mono font-bold text-amber-400">
-                          {fbMetrics?.acc_cards ? `${fbMetrics.acc_cards.toFixed(1)}%` : '58.6%'}
+                          {fbMetrics?.acc_cards != null ? `${fbMetrics.acc_cards.toFixed(1)}%` : '—'}
                         </span>
                       </div>
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
                         <span className="text-slate-300">🎯 Exact Scorelines</span>
                         <span className="font-mono font-bold text-rose-400">
-                          {fbMetrics?.exact_score_hits ?? 22} Exact Hits
+                          {fbMetrics?.exact_score_hits != null ? `${fbMetrics.exact_score_hits} Exact Hits` : '—'}
                         </span>
                       </div>
                     </div>
@@ -812,31 +812,31 @@ const INTERNATIONAL_LEAGUES: { key: string; name: string; flag: string }[] = [
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
                         <span className="text-slate-300">🎾 ATP Tour Accuracy</span>
                         <span className="font-mono font-bold text-emerald-400">
-                          {tnSummary?.atp_accuracy ? `${(tnSummary.atp_accuracy > 1 ? tnSummary.atp_accuracy : tnSummary.atp_accuracy * 100).toFixed(1)}%` : '64.9%'}
+                          {tnSummary?.atp_accuracy != null ? `${(tnSummary.atp_accuracy > 1 ? tnSummary.atp_accuracy : tnSummary.atp_accuracy * 100).toFixed(1)}%` : '—'}
                         </span>
                       </div>
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
                         <span className="text-slate-300">🎾 WTA Tour Accuracy</span>
                         <span className="font-mono font-bold text-sky-400">
-                          {tnSummary?.wta_accuracy ? `${(tnSummary.wta_accuracy > 1 ? tnSummary.wta_accuracy : tnSummary.wta_accuracy * 100).toFixed(1)}%` : '65.3%'}
+                          {tnSummary?.wta_accuracy != null ? `${(tnSummary.wta_accuracy > 1 ? tnSummary.wta_accuracy : tnSummary.wta_accuracy * 100).toFixed(1)}%` : '—'}
                         </span>
                       </div>
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
                         <span className="text-slate-300">📊 Sets (≥1 Set) Hit Rate</span>
                         <span className="font-mono font-bold text-teal-400">
-                          {tnSummary?.metrics?.acc_sets_line ? `${tnSummary.metrics.acc_sets_line.toFixed(1)}%` : '88.4%'}
+                          {tnSummary?.metrics?.acc_sets_line != null ? `${tnSummary.metrics.acc_sets_line.toFixed(1)}%` : '—'}
                         </span>
                       </div>
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
                         <span className="text-slate-300">🔢 Games Line O/U</span>
                         <span className="font-mono font-bold text-purple-400">
-                          {tnSummary?.metrics?.acc_games_ou ? `${tnSummary.metrics.acc_games_ou.toFixed(1)}%` : '51.3%'}
+                          {tnSummary?.metrics?.acc_games_ou != null ? `${tnSummary.metrics.acc_games_ou.toFixed(1)}%` : '—'}
                         </span>
                       </div>
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
                         <span className="text-slate-300">🔥 Deciding Set Rate</span>
                         <span className="font-mono font-bold text-amber-400">
-                          {tnSummary?.metrics?.acc_decider ? `${tnSummary.metrics.acc_decider.toFixed(1)}%` : '64.3%'}
+                          {tnSummary?.metrics?.acc_decider != null ? `${tnSummary.metrics.acc_decider.toFixed(1)}%` : '—'}
                         </span>
                       </div>
                       <div className="flex justify-between items-center bg-dark-900 p-2.5 rounded-lg border border-dark-700/60">
