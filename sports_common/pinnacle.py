@@ -37,6 +37,8 @@ def pinnacle_get(path: str, retries: int = 1) -> list:
 
 
 def american_to_decimal(price: float) -> float:
+    if not price:
+        return 0.0
     return round(1 + (price / 100 if price > 0 else 100 / -price), 4)
 
 

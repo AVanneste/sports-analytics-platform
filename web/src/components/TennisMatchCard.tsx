@@ -291,7 +291,9 @@ export const TennisMatchCard: React.FC<TennisMatchCardProps> = ({ match: m, time
               <div className="flex justify-between text-slate-400 text-[11px] font-mono">
                 <span>Kelly Stake:</span>
                 <span className="text-white font-bold">
-                  {m.betting?.best_stake && Number(m.betting.best_stake) > 0 ? `${formatNum(m.betting.best_stake, 1)}% bankroll` : '1.0% flat'}
+                  {m.betting?.has_value && m.betting?.best_stake && Number(m.betting.best_stake) > 0
+                    ? `${formatNum(Number(m.betting.best_stake) / 10, 1)}% bankroll`
+                    : 'No bet'}
                 </span>
               </div>
             </div>

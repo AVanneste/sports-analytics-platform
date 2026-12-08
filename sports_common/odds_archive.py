@@ -14,27 +14,45 @@ ARCHIVE_ROOT = Path(os.environ.get("ODDS_ARCHIVE_DIR", Path(__file__).resolve().
 
 
 def append_rows(rows: List[Dict], columns: Sequence[str], archive_dir: Path) -> Optional[Path]:
-    """Append rows to the capture day's CSV (day from the first row's ``captured_at``); returns its path."""
+    """Append rows to each row's capture day CSV (atomic on header upgrade); returns the last path."""
     if not rows:
         return None
-    path = archive_dir / f"{rows[0]['captured_at'][:10]}.csv"
-    path.parent.mkdir(parents=True, exist_ok=True)
-    new = not path.exists()
-    if not new:  # a file written before a column was added: rewrite it with the wider header
-        with open(path, newline="", encoding="utf-8") as fh:
-            reader = csv.DictReader(fh)
-            old_header, old_rows = reader.fieldnames or [], list(reader)
-        if old_header != list(columns):
-            with open(path, "w", newline="", encoding="utf-8") as fh:
-                writer = csv.DictWriter(fh, fieldnames=list(columns), extrasaction="ignore")
+    by_day: Dict[str, List[Dict]] = {}
+    for row in rows:
+        by_day.setdefault(str(row["captured_at"])[:10], []).append(row)
+    last_path: Optional[Path] = None
+    for day, day_rows in by_day.items():
+        path = archive_dir / f"{day}.csv"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        new = not path.exists()
+        if not new:  # a file written before a column was added: rewrite atomically with the wider header
+            with open(path, newline="", encoding="utf-8") as fh:
+                reader = csv.DictReader(fh)
+                old_header, old_rows = reader.fieldnames or [], list(reader)
+            if old_header != list(columns):
+                import tempfile
+                fd, tmp_name = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
+                try:
+                    with os.fdopen(fd, "w", newline="", encoding="utf-8") as fh:
+                        writer = csv.DictWriter(fh, fieldnames=list(columns), extrasaction="ignore")
+                        writer.writeheader()
+                        writer.writerows(old_rows)
+                        fh.flush()
+                        os.fsync(fh.fileno())
+                    os.replace(tmp_name, path)
+                except BaseException:
+                    try:
+                        os.unlink(tmp_name)
+                    except FileNotFoundError:
+                        pass
+                    raise
+        with open(path, "a", newline="", encoding="utf-8") as fh:
+            writer = csv.DictWriter(fh, fieldnames=list(columns))
+            if new:
                 writer.writeheader()
-                writer.writerows(old_rows)
-    with open(path, "a", newline="", encoding="utf-8") as fh:
-        writer = csv.DictWriter(fh, fieldnames=list(columns))
-        if new:
-            writer.writeheader()
-        writer.writerows(rows)
-    return path
+            writer.writerows(day_rows)
+        last_path = path
+    return last_path
 
 
 def load_days(days: Iterable[str], columns: Sequence[str], archive_dir: Path) -> pd.DataFrame:
