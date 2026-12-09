@@ -281477,11 +281477,11 @@
     "round": "Round of 32",
     "p1_name": "Pierluigi Basile",
     "p2_name": "Moise Kouame",
-    "p1_prob": 24.8,
-    "p2_prob": 75.2,
+    "p1_prob": 25.3,
+    "p2_prob": 74.7,
     "p1_model_prob": 44.5,
-    "p1_odds": 3.75,
-    "p2_odds": 1.24,
+    "p1_odds": 3.7,
+    "p2_odds": 1.25,
     "recommended_pick": "Moise Kouame",
     "best_ev": 0.0,
     "best_edge": 0.0,
@@ -281489,151 +281489,151 @@
     "best_odds": 0.0,
     "sets_games": {
       "best_of": 3,
-      "single_set_prob_p1": 0.3252,
-      "single_set_prob_p2": 0.6748,
-      "p1_win_at_least_1_set_prob": 66.4,
+      "single_set_prob_p1": 0.3283,
+      "single_set_prob_p2": 0.6717,
+      "p1_win_at_least_1_set_prob": 66.8,
       "p2_win_at_least_1_set_prob": 82.5,
-      "p1_win_at_least_1_set_odds": 1.51,
+      "p1_win_at_least_1_set_odds": 1.5,
       "p2_win_at_least_1_set_odds": 1.21,
-      "prob_deciding_set": 49.0,
-      "fair_odds_deciding_set": 2.04,
+      "prob_deciding_set": 49.3,
+      "fair_odds_deciding_set": 2.03,
       "scoreline_probabilities": {
-        "Pierluigi Basile 2-0": 0.1745,
-        "Pierluigi Basile 2-1": 0.1592,
-        "Moise Kouame 2-1": 0.3303,
-        "Moise Kouame 2-0": 0.3359
+        "Pierluigi Basile 2-0": 0.1752,
+        "Pierluigi Basile 2-1": 0.1617,
+        "Moise Kouame 2-1": 0.3309,
+        "Moise Kouame 2-0": 0.3322
       },
-      "expected_total_games": 25.1,
+      "expected_total_games": 25.2,
       "main_games_line": {
         "line": 24.5,
-        "prob_over": 49.1,
-        "prob_under": 50.9,
-        "fair_odds_over": 2.04,
-        "fair_odds_under": 1.96
+        "prob_over": 49.4,
+        "prob_under": 50.6,
+        "fair_odds_over": 2.03,
+        "fair_odds_under": 1.98
       },
       "primary_games_line": 24.5,
       "games_lines": [
         {
           "line": 18.5,
-          "prob_over": 82.5,
-          "prob_under": 17.5,
+          "prob_over": 82.7,
+          "prob_under": 17.3,
           "fair_odds_over": 1.21,
-          "fair_odds_under": 5.71,
+          "fair_odds_under": 5.77,
           "is_primary": false
         },
         {
           "line": 19.5,
-          "prob_over": 74.6,
-          "prob_under": 25.4,
+          "prob_over": 74.8,
+          "prob_under": 25.2,
           "fair_odds_over": 1.34,
-          "fair_odds_under": 3.93,
+          "fair_odds_under": 3.96,
           "is_primary": false
         },
         {
           "line": 20.5,
-          "prob_over": 66.6,
-          "prob_under": 33.4,
+          "prob_over": 66.9,
+          "prob_under": 33.1,
           "fair_odds_over": 1.5,
-          "fair_odds_under": 2.99,
+          "fair_odds_under": 3.02,
           "is_primary": false
         },
         {
           "line": 21.5,
-          "prob_over": 59.8,
-          "prob_under": 40.2,
+          "prob_over": 60.0,
+          "prob_under": 40.0,
           "fair_odds_over": 1.67,
-          "fair_odds_under": 2.48,
+          "fair_odds_under": 2.5,
           "is_primary": false
         },
         {
           "line": 22.5,
-          "prob_over": 54.7,
-          "prob_under": 45.3,
-          "fair_odds_over": 1.83,
-          "fair_odds_under": 2.21,
+          "prob_over": 55.0,
+          "prob_under": 45.0,
+          "fair_odds_over": 1.82,
+          "fair_odds_under": 2.22,
           "is_primary": false
         },
         {
           "line": 23.5,
-          "prob_over": 51.3,
-          "prob_under": 48.7,
-          "fair_odds_over": 1.95,
-          "fair_odds_under": 2.05,
+          "prob_over": 51.6,
+          "prob_under": 48.4,
+          "fair_odds_over": 1.94,
+          "fair_odds_under": 2.07,
           "is_primary": false
         },
         {
           "line": 24.5,
-          "prob_over": 49.1,
-          "prob_under": 50.9,
-          "fair_odds_over": 2.04,
-          "fair_odds_under": 1.96,
+          "prob_over": 49.4,
+          "prob_under": 50.6,
+          "fair_odds_over": 2.03,
+          "fair_odds_under": 1.98,
           "is_primary": true
         },
         {
           "line": 25.5,
-          "prob_over": 47.2,
-          "prob_under": 52.8,
-          "fair_odds_over": 2.12,
-          "fair_odds_under": 1.89,
+          "prob_over": 47.5,
+          "prob_under": 52.5,
+          "fair_odds_over": 2.1,
+          "fair_odds_under": 1.91,
           "is_primary": false
         }
       ],
       "games_market_table": [
         {
           "Line": "O/U 18.5",
-          "P(Over) %": "82.5%",
+          "P(Over) %": "82.7%",
           "Fair Odds (Over)": 1.21,
-          "P(Under) %": "17.5%",
-          "Fair Odds (Under)": 5.71
+          "P(Under) %": "17.3%",
+          "Fair Odds (Under)": 5.77
         },
         {
           "Line": "O/U 19.5",
-          "P(Over) %": "74.6%",
+          "P(Over) %": "74.8%",
           "Fair Odds (Over)": 1.34,
-          "P(Under) %": "25.4%",
-          "Fair Odds (Under)": 3.93
+          "P(Under) %": "25.2%",
+          "Fair Odds (Under)": 3.96
         },
         {
           "Line": "O/U 20.5",
-          "P(Over) %": "66.6%",
+          "P(Over) %": "66.9%",
           "Fair Odds (Over)": 1.5,
-          "P(Under) %": "33.4%",
-          "Fair Odds (Under)": 2.99
+          "P(Under) %": "33.1%",
+          "Fair Odds (Under)": 3.02
         },
         {
           "Line": "O/U 21.5",
-          "P(Over) %": "59.8%",
+          "P(Over) %": "60.0%",
           "Fair Odds (Over)": 1.67,
-          "P(Under) %": "40.2%",
-          "Fair Odds (Under)": 2.48
+          "P(Under) %": "40.0%",
+          "Fair Odds (Under)": 2.5
         },
         {
           "Line": "O/U 22.5",
-          "P(Over) %": "54.7%",
-          "Fair Odds (Over)": 1.83,
-          "P(Under) %": "45.3%",
-          "Fair Odds (Under)": 2.21
+          "P(Over) %": "55.0%",
+          "Fair Odds (Over)": 1.82,
+          "P(Under) %": "45.0%",
+          "Fair Odds (Under)": 2.22
         },
         {
           "Line": "O/U 23.5",
-          "P(Over) %": "51.3%",
-          "Fair Odds (Over)": 1.95,
-          "P(Under) %": "48.7%",
-          "Fair Odds (Under)": 2.05
+          "P(Over) %": "51.6%",
+          "Fair Odds (Over)": 1.94,
+          "P(Under) %": "48.4%",
+          "Fair Odds (Under)": 2.07
         },
         {
           "Line": "O/U 24.5",
-          "P(Over) %": "49.1%",
-          "Fair Odds (Over)": 2.04,
-          "P(Under) %": "50.9%",
-          "Fair Odds (Under)": 1.96
+          "P(Over) %": "49.4%",
+          "Fair Odds (Over)": 2.03,
+          "P(Under) %": "50.6%",
+          "Fair Odds (Under)": 1.98
         },
         {
           "Line": "O/U 25.5",
-          "P(Over) %": "47.2%",
-          "Fair Odds (Over)": 2.12,
-          "P(Under) %": "52.8%",
-          "Fair Odds (Under)": 1.89
+          "P(Over) %": "47.5%",
+          "Fair Odds (Over)": 2.1,
+          "P(Under) %": "52.5%",
+          "Fair Odds (Under)": 1.91
         }
       ]
     },
@@ -281643,7 +281643,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": 3.75,
     "opening_p2_odds": 1.24,
     "first_pick": null
@@ -281663,11 +281663,11 @@
     "round": "Round of 32",
     "p1_name": "Jan Kumstat",
     "p2_name": "Rei Sakamoto",
-    "p1_prob": 39.7,
-    "p2_prob": 60.3,
+    "p1_prob": 37.5,
+    "p2_prob": 62.5,
     "p1_model_prob": 29.0,
-    "p1_odds": 2.35,
-    "p2_odds": 1.55,
+    "p1_odds": 2.5,
+    "p2_odds": 1.5,
     "recommended_pick": "Rei Sakamoto",
     "best_ev": 0.0,
     "best_edge": 0.0,
@@ -281675,151 +281675,151 @@
     "best_odds": 0.0,
     "sets_games": {
       "best_of": 3,
-      "single_set_prob_p1": 0.4312,
-      "single_set_prob_p2": 0.5688,
-      "p1_win_at_least_1_set_prob": 77.2,
-      "p2_win_at_least_1_set_prob": 80.5,
-      "p1_win_at_least_1_set_odds": 1.3,
+      "single_set_prob_p1": 0.4159,
+      "single_set_prob_p2": 0.5841,
+      "p1_win_at_least_1_set_prob": 75.9,
+      "p2_win_at_least_1_set_prob": 80.8,
+      "p1_win_at_least_1_set_odds": 1.32,
       "p2_win_at_least_1_set_odds": 1.24,
-      "prob_deciding_set": 57.7,
-      "fair_odds_deciding_set": 1.73,
+      "prob_deciding_set": 56.7,
+      "fair_odds_deciding_set": 1.76,
       "scoreline_probabilities": {
-        "Jan Kumstat 2-0": 0.195,
-        "Jan Kumstat 2-1": 0.2488,
-        "Rei Sakamoto 2-1": 0.3282,
-        "Rei Sakamoto 2-0": 0.228
+        "Jan Kumstat 2-0": 0.1921,
+        "Jan Kumstat 2-1": 0.2358,
+        "Rei Sakamoto 2-1": 0.3312,
+        "Rei Sakamoto 2-0": 0.241
       },
-      "expected_total_games": 26.6,
+      "expected_total_games": 26.4,
       "main_games_line": {
         "line": 25.5,
-        "prob_over": 56.6,
-        "prob_under": 43.4,
-        "fair_odds_over": 1.77,
-        "fair_odds_under": 2.3
+        "prob_over": 55.5,
+        "prob_under": 44.5,
+        "fair_odds_over": 1.8,
+        "fair_odds_under": 2.25
       },
       "primary_games_line": 25.5,
       "games_lines": [
         {
           "line": 18.5,
-          "prob_over": 87.3,
-          "prob_under": 12.7,
+          "prob_over": 86.7,
+          "prob_under": 13.3,
           "fair_odds_over": 1.15,
-          "fair_odds_under": 7.87,
+          "fair_odds_under": 7.53,
           "is_primary": false
         },
         {
           "line": 19.5,
-          "prob_over": 80.9,
-          "prob_under": 19.1,
-          "fair_odds_over": 1.24,
-          "fair_odds_under": 5.24,
+          "prob_over": 80.2,
+          "prob_under": 19.8,
+          "fair_odds_over": 1.25,
+          "fair_odds_under": 5.04,
           "is_primary": false
         },
         {
           "line": 20.5,
-          "prob_over": 74.2,
-          "prob_under": 25.8,
-          "fair_odds_over": 1.35,
-          "fair_odds_under": 3.88,
+          "prob_over": 73.3,
+          "prob_under": 26.7,
+          "fair_odds_over": 1.36,
+          "fair_odds_under": 3.75,
           "is_primary": false
         },
         {
           "line": 21.5,
-          "prob_over": 68.2,
-          "prob_under": 31.8,
-          "fair_odds_over": 1.47,
-          "fair_odds_under": 3.14,
+          "prob_over": 67.2,
+          "prob_under": 32.8,
+          "fair_odds_over": 1.49,
+          "fair_odds_under": 3.05,
           "is_primary": false
         },
         {
           "line": 22.5,
-          "prob_over": 63.5,
-          "prob_under": 36.5,
-          "fair_odds_over": 1.57,
-          "fair_odds_under": 2.74,
+          "prob_over": 62.5,
+          "prob_under": 37.5,
+          "fair_odds_over": 1.6,
+          "fair_odds_under": 2.67,
           "is_primary": false
         },
         {
           "line": 23.5,
-          "prob_over": 60.3,
-          "prob_under": 39.7,
-          "fair_odds_over": 1.66,
-          "fair_odds_under": 2.52,
+          "prob_over": 59.3,
+          "prob_under": 40.7,
+          "fair_odds_over": 1.69,
+          "fair_odds_under": 2.46,
           "is_primary": false
         },
         {
           "line": 24.5,
-          "prob_over": 58.2,
-          "prob_under": 41.8,
-          "fair_odds_over": 1.72,
-          "fair_odds_under": 2.39,
+          "prob_over": 57.2,
+          "prob_under": 42.8,
+          "fair_odds_over": 1.75,
+          "fair_odds_under": 2.33,
           "is_primary": false
         },
         {
           "line": 25.5,
-          "prob_over": 56.6,
-          "prob_under": 43.4,
-          "fair_odds_over": 1.77,
-          "fair_odds_under": 2.3,
+          "prob_over": 55.5,
+          "prob_under": 44.5,
+          "fair_odds_over": 1.8,
+          "fair_odds_under": 2.25,
           "is_primary": true
         }
       ],
       "games_market_table": [
         {
           "Line": "O/U 18.5",
-          "P(Over) %": "87.3%",
+          "P(Over) %": "86.7%",
           "Fair Odds (Over)": 1.15,
-          "P(Under) %": "12.7%",
-          "Fair Odds (Under)": 7.87
+          "P(Under) %": "13.3%",
+          "Fair Odds (Under)": 7.53
         },
         {
           "Line": "O/U 19.5",
-          "P(Over) %": "80.9%",
-          "Fair Odds (Over)": 1.24,
-          "P(Under) %": "19.1%",
-          "Fair Odds (Under)": 5.24
+          "P(Over) %": "80.2%",
+          "Fair Odds (Over)": 1.25,
+          "P(Under) %": "19.8%",
+          "Fair Odds (Under)": 5.04
         },
         {
           "Line": "O/U 20.5",
-          "P(Over) %": "74.2%",
-          "Fair Odds (Over)": 1.35,
-          "P(Under) %": "25.8%",
-          "Fair Odds (Under)": 3.88
+          "P(Over) %": "73.3%",
+          "Fair Odds (Over)": 1.36,
+          "P(Under) %": "26.7%",
+          "Fair Odds (Under)": 3.75
         },
         {
           "Line": "O/U 21.5",
-          "P(Over) %": "68.2%",
-          "Fair Odds (Over)": 1.47,
-          "P(Under) %": "31.8%",
-          "Fair Odds (Under)": 3.14
+          "P(Over) %": "67.2%",
+          "Fair Odds (Over)": 1.49,
+          "P(Under) %": "32.8%",
+          "Fair Odds (Under)": 3.05
         },
         {
           "Line": "O/U 22.5",
-          "P(Over) %": "63.5%",
-          "Fair Odds (Over)": 1.57,
-          "P(Under) %": "36.5%",
-          "Fair Odds (Under)": 2.74
+          "P(Over) %": "62.5%",
+          "Fair Odds (Over)": 1.6,
+          "P(Under) %": "37.5%",
+          "Fair Odds (Under)": 2.67
         },
         {
           "Line": "O/U 23.5",
-          "P(Over) %": "60.3%",
-          "Fair Odds (Over)": 1.66,
-          "P(Under) %": "39.7%",
-          "Fair Odds (Under)": 2.52
+          "P(Over) %": "59.3%",
+          "Fair Odds (Over)": 1.69,
+          "P(Under) %": "40.7%",
+          "Fair Odds (Under)": 2.46
         },
         {
           "Line": "O/U 24.5",
-          "P(Over) %": "58.2%",
-          "Fair Odds (Over)": 1.72,
-          "P(Under) %": "41.8%",
-          "Fair Odds (Under)": 2.39
+          "P(Over) %": "57.2%",
+          "Fair Odds (Over)": 1.75,
+          "P(Under) %": "42.8%",
+          "Fair Odds (Under)": 2.33
         },
         {
           "Line": "O/U 25.5",
-          "P(Over) %": "56.6%",
-          "Fair Odds (Over)": 1.77,
-          "P(Under) %": "43.4%",
-          "Fair Odds (Under)": 2.3
+          "P(Over) %": "55.5%",
+          "Fair Odds (Over)": 1.8,
+          "P(Under) %": "44.5%",
+          "Fair Odds (Under)": 2.25
         }
       ]
     },
@@ -281829,7 +281829,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": 2.35,
     "opening_p2_odds": 1.55,
     "first_pick": null
@@ -281849,163 +281849,163 @@
     "round": "Round of 32",
     "p1_name": "Darwin Blanch",
     "p2_name": "Federico Cina",
-    "p1_prob": 45.9,
-    "p2_prob": 54.1,
+    "p1_prob": 50.7,
+    "p2_prob": 49.3,
     "p1_model_prob": 38.3,
-    "p1_odds": 2.05,
-    "p2_odds": 1.74,
-    "recommended_pick": "Federico Cina",
+    "p1_odds": 1.85,
+    "p2_odds": 1.9,
+    "recommended_pick": "Darwin Blanch",
     "best_ev": 0.0,
     "best_edge": 0.0,
     "best_stake": 0.0,
     "best_odds": 0.0,
     "sets_games": {
       "best_of": 3,
-      "single_set_prob_p1": 0.4727,
-      "single_set_prob_p2": 0.5273,
-      "p1_win_at_least_1_set_prob": 80.3,
-      "p2_win_at_least_1_set_prob": 79.6,
-      "p1_win_at_least_1_set_odds": 1.25,
-      "p2_win_at_least_1_set_odds": 1.26,
-      "prob_deciding_set": 59.9,
-      "fair_odds_deciding_set": 1.67,
+      "single_set_prob_p1": 0.5044,
+      "single_set_prob_p2": 0.4956,
+      "p1_win_at_least_1_set_prob": 82.2,
+      "p2_win_at_least_1_set_prob": 78.7,
+      "p1_win_at_least_1_set_odds": 1.22,
+      "p2_win_at_least_1_set_odds": 1.27,
+      "prob_deciding_set": 60.8,
+      "fair_odds_deciding_set": 1.64,
       "scoreline_probabilities": {
-        "Darwin Blanch 2-0": 0.2039,
-        "Darwin Blanch 2-1": 0.2833,
-        "Federico Cina 2-1": 0.316,
-        "Federico Cina 2-0": 0.1968
+        "Darwin Blanch 2-0": 0.2134,
+        "Darwin Blanch 2-1": 0.3069,
+        "Federico Cina 2-1": 0.3015,
+        "Federico Cina 2-0": 0.1782
       },
-      "expected_total_games": 27.1,
+      "expected_total_games": 27.3,
       "main_games_line": {
         "line": 25.5,
-        "prob_over": 59.1,
-        "prob_under": 40.9,
-        "fair_odds_over": 1.69,
-        "fair_odds_under": 2.45
+        "prob_over": 60.2,
+        "prob_under": 39.8,
+        "fair_odds_over": 1.66,
+        "fair_odds_under": 2.51
       },
       "primary_games_line": 25.5,
       "games_lines": [
         {
           "line": 18.5,
-          "prob_over": 88.6,
-          "prob_under": 11.4,
-          "fair_odds_over": 1.13,
-          "fair_odds_under": 8.77,
+          "prob_over": 89.2,
+          "prob_under": 10.8,
+          "fair_odds_over": 1.12,
+          "fair_odds_under": 9.26,
           "is_primary": false
         },
         {
           "line": 19.5,
-          "prob_over": 82.7,
-          "prob_under": 17.3,
-          "fair_odds_over": 1.21,
-          "fair_odds_under": 5.77,
+          "prob_over": 83.4,
+          "prob_under": 16.6,
+          "fair_odds_over": 1.2,
+          "fair_odds_under": 6.04,
           "is_primary": false
         },
         {
           "line": 20.5,
-          "prob_over": 76.3,
-          "prob_under": 23.7,
-          "fair_odds_over": 1.31,
-          "fair_odds_under": 4.22,
+          "prob_over": 77.2,
+          "prob_under": 22.8,
+          "fair_odds_over": 1.29,
+          "fair_odds_under": 4.39,
           "is_primary": false
         },
         {
           "line": 21.5,
-          "prob_over": 70.5,
-          "prob_under": 29.5,
-          "fair_odds_over": 1.42,
-          "fair_odds_under": 3.39,
+          "prob_over": 71.5,
+          "prob_under": 28.5,
+          "fair_odds_over": 1.4,
+          "fair_odds_under": 3.51,
           "is_primary": false
         },
         {
           "line": 22.5,
-          "prob_over": 65.9,
-          "prob_under": 34.1,
-          "fair_odds_over": 1.52,
-          "fair_odds_under": 2.93,
+          "prob_over": 66.9,
+          "prob_under": 33.1,
+          "fair_odds_over": 1.49,
+          "fair_odds_under": 3.02,
           "is_primary": false
         },
         {
           "line": 23.5,
-          "prob_over": 62.7,
-          "prob_under": 37.3,
-          "fair_odds_over": 1.59,
-          "fair_odds_under": 2.68,
+          "prob_over": 63.8,
+          "prob_under": 36.2,
+          "fair_odds_over": 1.57,
+          "fair_odds_under": 2.76,
           "is_primary": false
         },
         {
           "line": 24.5,
-          "prob_over": 60.7,
-          "prob_under": 39.3,
-          "fair_odds_over": 1.65,
-          "fair_odds_under": 2.54,
+          "prob_over": 61.7,
+          "prob_under": 38.3,
+          "fair_odds_over": 1.62,
+          "fair_odds_under": 2.61,
           "is_primary": false
         },
         {
           "line": 25.5,
-          "prob_over": 59.1,
-          "prob_under": 40.9,
-          "fair_odds_over": 1.69,
-          "fair_odds_under": 2.45,
+          "prob_over": 60.2,
+          "prob_under": 39.8,
+          "fair_odds_over": 1.66,
+          "fair_odds_under": 2.51,
           "is_primary": true
         }
       ],
       "games_market_table": [
         {
           "Line": "O/U 18.5",
-          "P(Over) %": "88.6%",
-          "Fair Odds (Over)": 1.13,
-          "P(Under) %": "11.4%",
-          "Fair Odds (Under)": 8.77
+          "P(Over) %": "89.2%",
+          "Fair Odds (Over)": 1.12,
+          "P(Under) %": "10.8%",
+          "Fair Odds (Under)": 9.26
         },
         {
           "Line": "O/U 19.5",
-          "P(Over) %": "82.7%",
-          "Fair Odds (Over)": 1.21,
-          "P(Under) %": "17.3%",
-          "Fair Odds (Under)": 5.77
+          "P(Over) %": "83.4%",
+          "Fair Odds (Over)": 1.2,
+          "P(Under) %": "16.6%",
+          "Fair Odds (Under)": 6.04
         },
         {
           "Line": "O/U 20.5",
-          "P(Over) %": "76.3%",
-          "Fair Odds (Over)": 1.31,
-          "P(Under) %": "23.7%",
-          "Fair Odds (Under)": 4.22
+          "P(Over) %": "77.2%",
+          "Fair Odds (Over)": 1.29,
+          "P(Under) %": "22.8%",
+          "Fair Odds (Under)": 4.39
         },
         {
           "Line": "O/U 21.5",
-          "P(Over) %": "70.5%",
-          "Fair Odds (Over)": 1.42,
-          "P(Under) %": "29.5%",
-          "Fair Odds (Under)": 3.39
+          "P(Over) %": "71.5%",
+          "Fair Odds (Over)": 1.4,
+          "P(Under) %": "28.5%",
+          "Fair Odds (Under)": 3.51
         },
         {
           "Line": "O/U 22.5",
-          "P(Over) %": "65.9%",
-          "Fair Odds (Over)": 1.52,
-          "P(Under) %": "34.1%",
-          "Fair Odds (Under)": 2.93
+          "P(Over) %": "66.9%",
+          "Fair Odds (Over)": 1.49,
+          "P(Under) %": "33.1%",
+          "Fair Odds (Under)": 3.02
         },
         {
           "Line": "O/U 23.5",
-          "P(Over) %": "62.7%",
-          "Fair Odds (Over)": 1.59,
-          "P(Under) %": "37.3%",
-          "Fair Odds (Under)": 2.68
+          "P(Over) %": "63.8%",
+          "Fair Odds (Over)": 1.57,
+          "P(Under) %": "36.2%",
+          "Fair Odds (Under)": 2.76
         },
         {
           "Line": "O/U 24.5",
-          "P(Over) %": "60.7%",
-          "Fair Odds (Over)": 1.65,
-          "P(Under) %": "39.3%",
-          "Fair Odds (Under)": 2.54
+          "P(Over) %": "61.7%",
+          "Fair Odds (Over)": 1.62,
+          "P(Under) %": "38.3%",
+          "Fair Odds (Under)": 2.61
         },
         {
           "Line": "O/U 25.5",
-          "P(Over) %": "59.1%",
-          "Fair Odds (Over)": 1.69,
-          "P(Under) %": "40.9%",
-          "Fair Odds (Under)": 2.45
+          "P(Over) %": "60.2%",
+          "Fair Odds (Over)": 1.66,
+          "P(Under) %": "39.8%",
+          "Fair Odds (Under)": 2.51
         }
       ]
     },
@@ -282015,7 +282015,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": 2.05,
     "opening_p2_odds": 1.74,
     "first_pick": null
@@ -282035,11 +282035,11 @@
     "round": "Round of 32",
     "p1_name": "Joel Josef Schwaerzler",
     "p2_name": "Martin Landaluce",
-    "p1_prob": 33.3,
-    "p2_prob": 66.7,
+    "p1_prob": 37.9,
+    "p2_prob": 62.1,
     "p1_model_prob": 28.1,
-    "p1_odds": 2.8,
-    "p2_odds": 1.4,
+    "p1_odds": 2.47,
+    "p2_odds": 1.51,
     "recommended_pick": "Martin Landaluce",
     "best_ev": 0.0,
     "best_edge": 0.0,
@@ -282047,151 +282047,151 @@
     "best_odds": 0.0,
     "sets_games": {
       "best_of": 3,
-      "single_set_prob_p1": 0.387,
-      "single_set_prob_p2": 0.613,
-      "p1_win_at_least_1_set_prob": 73.2,
-      "p2_win_at_least_1_set_prob": 81.3,
-      "p1_win_at_least_1_set_odds": 1.37,
-      "p2_win_at_least_1_set_odds": 1.23,
-      "prob_deciding_set": 54.6,
-      "fair_odds_deciding_set": 1.83,
+      "single_set_prob_p1": 0.4189,
+      "single_set_prob_p2": 0.5811,
+      "p1_win_at_least_1_set_prob": 76.2,
+      "p2_win_at_least_1_set_prob": 80.7,
+      "p1_win_at_least_1_set_odds": 1.31,
+      "p2_win_at_least_1_set_odds": 1.24,
+      "prob_deciding_set": 56.9,
+      "fair_odds_deciding_set": 1.76,
       "scoreline_probabilities": {
-        "Joel Josef Schwaerzler 2-0": 0.1867,
-        "Joel Josef Schwaerzler 2-1": 0.2111,
-        "Martin Landaluce 2-1": 0.3344,
-        "Martin Landaluce 2-0": 0.2678
+        "Joel Josef Schwaerzler 2-0": 0.1927,
+        "Joel Josef Schwaerzler 2-1": 0.2383,
+        "Martin Landaluce 2-1": 0.3306,
+        "Martin Landaluce 2-0": 0.2384
       },
-      "expected_total_games": 26.0,
+      "expected_total_games": 26.5,
       "main_games_line": {
         "line": 25.5,
-        "prob_over": 53.2,
-        "prob_under": 46.8,
-        "fair_odds_over": 1.88,
-        "fair_odds_under": 2.14
+        "prob_over": 55.7,
+        "prob_under": 44.3,
+        "fair_odds_over": 1.79,
+        "fair_odds_under": 2.26
       },
       "primary_games_line": 25.5,
       "games_lines": [
         {
           "line": 18.5,
-          "prob_over": 85.5,
-          "prob_under": 14.5,
-          "fair_odds_over": 1.17,
-          "fair_odds_under": 6.92,
+          "prob_over": 86.8,
+          "prob_under": 13.2,
+          "fair_odds_over": 1.15,
+          "fair_odds_under": 7.6,
           "is_primary": false
         },
         {
           "line": 19.5,
-          "prob_over": 78.6,
-          "prob_under": 21.4,
-          "fair_odds_over": 1.27,
-          "fair_odds_under": 4.67,
+          "prob_over": 80.3,
+          "prob_under": 19.7,
+          "fair_odds_over": 1.25,
+          "fair_odds_under": 5.08,
           "is_primary": false
         },
         {
           "line": 20.5,
-          "prob_over": 71.4,
-          "prob_under": 28.6,
-          "fair_odds_over": 1.4,
-          "fair_odds_under": 3.5,
+          "prob_over": 73.5,
+          "prob_under": 26.5,
+          "fair_odds_over": 1.36,
+          "fair_odds_under": 3.77,
           "is_primary": false
         },
         {
           "line": 21.5,
-          "prob_over": 65.1,
-          "prob_under": 34.9,
-          "fair_odds_over": 1.54,
-          "fair_odds_under": 2.87,
+          "prob_over": 67.4,
+          "prob_under": 32.6,
+          "fair_odds_over": 1.48,
+          "fair_odds_under": 3.07,
           "is_primary": false
         },
         {
           "line": 22.5,
-          "prob_over": 60.3,
-          "prob_under": 39.7,
-          "fair_odds_over": 1.66,
-          "fair_odds_under": 2.52,
+          "prob_over": 62.7,
+          "prob_under": 37.3,
+          "fair_odds_over": 1.59,
+          "fair_odds_under": 2.68,
           "is_primary": false
         },
         {
           "line": 23.5,
-          "prob_over": 57.0,
-          "prob_under": 43.0,
-          "fair_odds_over": 1.75,
-          "fair_odds_under": 2.33,
+          "prob_over": 59.5,
+          "prob_under": 40.5,
+          "fair_odds_over": 1.68,
+          "fair_odds_under": 2.47,
           "is_primary": false
         },
         {
           "line": 24.5,
-          "prob_over": 54.9,
-          "prob_under": 45.1,
-          "fair_odds_over": 1.82,
-          "fair_odds_under": 2.22,
+          "prob_over": 57.4,
+          "prob_under": 42.6,
+          "fair_odds_over": 1.74,
+          "fair_odds_under": 2.35,
           "is_primary": false
         },
         {
           "line": 25.5,
-          "prob_over": 53.2,
-          "prob_under": 46.8,
-          "fair_odds_over": 1.88,
-          "fair_odds_under": 2.14,
+          "prob_over": 55.7,
+          "prob_under": 44.3,
+          "fair_odds_over": 1.79,
+          "fair_odds_under": 2.26,
           "is_primary": true
         }
       ],
       "games_market_table": [
         {
           "Line": "O/U 18.5",
-          "P(Over) %": "85.5%",
-          "Fair Odds (Over)": 1.17,
-          "P(Under) %": "14.5%",
-          "Fair Odds (Under)": 6.92
+          "P(Over) %": "86.8%",
+          "Fair Odds (Over)": 1.15,
+          "P(Under) %": "13.2%",
+          "Fair Odds (Under)": 7.6
         },
         {
           "Line": "O/U 19.5",
-          "P(Over) %": "78.6%",
-          "Fair Odds (Over)": 1.27,
-          "P(Under) %": "21.4%",
-          "Fair Odds (Under)": 4.67
+          "P(Over) %": "80.3%",
+          "Fair Odds (Over)": 1.25,
+          "P(Under) %": "19.7%",
+          "Fair Odds (Under)": 5.08
         },
         {
           "Line": "O/U 20.5",
-          "P(Over) %": "71.4%",
-          "Fair Odds (Over)": 1.4,
-          "P(Under) %": "28.6%",
-          "Fair Odds (Under)": 3.5
+          "P(Over) %": "73.5%",
+          "Fair Odds (Over)": 1.36,
+          "P(Under) %": "26.5%",
+          "Fair Odds (Under)": 3.77
         },
         {
           "Line": "O/U 21.5",
-          "P(Over) %": "65.1%",
-          "Fair Odds (Over)": 1.54,
-          "P(Under) %": "34.9%",
-          "Fair Odds (Under)": 2.87
+          "P(Over) %": "67.4%",
+          "Fair Odds (Over)": 1.48,
+          "P(Under) %": "32.6%",
+          "Fair Odds (Under)": 3.07
         },
         {
           "Line": "O/U 22.5",
-          "P(Over) %": "60.3%",
-          "Fair Odds (Over)": 1.66,
-          "P(Under) %": "39.7%",
-          "Fair Odds (Under)": 2.52
+          "P(Over) %": "62.7%",
+          "Fair Odds (Over)": 1.59,
+          "P(Under) %": "37.3%",
+          "Fair Odds (Under)": 2.68
         },
         {
           "Line": "O/U 23.5",
-          "P(Over) %": "57.0%",
-          "Fair Odds (Over)": 1.75,
-          "P(Under) %": "43.0%",
-          "Fair Odds (Under)": 2.33
+          "P(Over) %": "59.5%",
+          "Fair Odds (Over)": 1.68,
+          "P(Under) %": "40.5%",
+          "Fair Odds (Under)": 2.47
         },
         {
           "Line": "O/U 24.5",
-          "P(Over) %": "54.9%",
-          "Fair Odds (Over)": 1.82,
-          "P(Under) %": "45.1%",
-          "Fair Odds (Under)": 2.22
+          "P(Over) %": "57.4%",
+          "Fair Odds (Over)": 1.74,
+          "P(Under) %": "42.6%",
+          "Fair Odds (Under)": 2.35
         },
         {
           "Line": "O/U 25.5",
-          "P(Over) %": "53.2%",
-          "Fair Odds (Over)": 1.88,
-          "P(Under) %": "46.8%",
-          "Fair Odds (Under)": 2.14
+          "P(Over) %": "55.7%",
+          "Fair Odds (Over)": 1.79,
+          "P(Under) %": "44.3%",
+          "Fair Odds (Under)": 2.26
         }
       ]
     },
@@ -282201,7 +282201,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": 2.8,
     "opening_p2_odds": 1.4,
     "first_pick": null
@@ -282387,7 +282387,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": null,
     "opening_p2_odds": null,
     "first_pick": null
@@ -282573,7 +282573,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": null,
     "opening_p2_odds": null,
     "first_pick": null
@@ -282759,7 +282759,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": null,
     "opening_p2_odds": null,
     "first_pick": null
@@ -282945,7 +282945,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": null,
     "opening_p2_odds": null,
     "first_pick": null
@@ -283131,7 +283131,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": null,
     "opening_p2_odds": null,
     "first_pick": null
@@ -283317,7 +283317,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": null,
     "opening_p2_odds": null,
     "first_pick": null
@@ -283503,7 +283503,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": null,
     "opening_p2_odds": null,
     "first_pick": null
@@ -283689,7 +283689,7 @@
     "kambi_swapped": null,
     "pick_book": null,
     "pick_better_elsewhere": null,
-    "updated_at": "2026-12-08T05:02:39+00:00",
+    "updated_at": "2026-12-09T05:01:58+00:00",
     "opening_p1_odds": null,
     "opening_p2_odds": null,
     "first_pick": null
