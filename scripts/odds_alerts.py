@@ -121,6 +121,9 @@ def plan_alerts(edges: List[Dict], drops: Dict, state: Dict, collect: Dict, sett
     return received, rows
 
 
+_MATCH_CACHE: Dict[Tuple[str, object], Tuple[object, bool]] = {}
+
+
 def scan(napoleon_hours: float, now: datetime, settings: Dict, report: Optional[Dict] = None) -> Tuple[List[Dict], Dict, set, Dict, Dict]:
     """(every matched book price at EV >= 0 within ``settings``, Pinnacle's fair prices, the matched games,
     every matched book price by (selection key, book), each Pinnacle game's current start): ``settings`` is the
@@ -169,7 +172,7 @@ def scan(napoleon_hours: float, now: datetime, settings: Dict, report: Optional[
     book_rows = kambi + golden + ladbrokes
     napoleon_events = [superbet_event(e) for e in napoleon if split_match_name(e.get("matchName"))[1]]
     events = unique_events(book_rows) + napoleon_events
-    matches = match_events(events, list(games.values()))
+    matches = match_events(events, list(games.values()), cache=_MATCH_CACHE)
     # Pinnacle lists some games only through their player props: match Kambi's events by players,
     # give those games the book's team names, then pair Napoleon's events with them by name
     matches.update(match_by_players(book_rows, pinnacle, matches))
@@ -178,7 +181,7 @@ def scan(napoleon_hours: float, now: datetime, settings: Dict, report: Optional[
         if game is not None and not game.get("home"):
             game.update(home=row["home"], away=row["away"])
     unmatched = [e for e in napoleon_events if ("napoleon", e["event_id"]) not in matches]
-    matches.update(match_events(unmatched, [g for g in games.values() if g.get("home")]))
+    matches.update(match_events(unmatched, [g for g in games.values() if g.get("home")], cache=_MATCH_CACHE))
 
     # Golden Palace soccer kicking off within half the Napoleon window: full markets (corners, Asian lines, halves)
     gp_soon = now + timedelta(hours=napoleon_hours / 2)

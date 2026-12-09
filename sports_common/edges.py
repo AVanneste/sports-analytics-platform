@@ -123,6 +123,115 @@ def find_edges(book_rows: Iterable[Dict], matches: Dict[Tuple, Tuple], fair: Dic
     return sorted(edges, key=lambda e: e["ev"], reverse=True)
 
 
+def find_arbitrage(book_rows: Iterable[Dict], matches: Dict[Tuple, Tuple], games: Dict,
+                   min_roi: float = 0.0, max_roi: float = 0.25, now: Optional[datetime] = None,
+                   within_hours: float = WITHIN_HOURS, total_stake: float = 100.0) -> List[Dict]:
+    """2-way and 3-way surebets across matched books: markets where sum(1 / best_price) < 1.0,
+    with Dutching stakes summing to ``total_stake``, sorted by ROI descending."""
+    now = now or datetime.now(timezone.utc)
+    book_rows = list(book_rows)
+    misread = misread_markets(book_rows)
+    outcomes = _book_outcomes(book_rows)
+    by_market: Dict[Tuple, Dict[str, Dict]] = {}
+    for row in book_rows:
+        match = matches.get((row["book"], row["event_id"]))
+        if match is None or (row["book"], _market_key(row)) in misread:
+            continue
+        game = games.get(match[0])
+        if game is None:
+            continue
+        start = datetime.fromisoformat(str(game["start"]).replace("Z", "+00:00"))
+        if not now < start <= now + timedelta(hours=within_hours):
+            continue
+        priced = oriented(row, *match)
+        mkey = _market_key(priced)
+        sel = priced["selection"]
+        best = by_market.setdefault(mkey, {}).get(sel)
+        if best is None or priced["price"] > best["price"]:
+            by_market[mkey][sel] = {**priced, "sport": game["sport"], "league": game.get("league"),
+                                    "start": game["start"], "home": game["home"], "away": game["away"],
+                                    "book_outcomes": outcomes[(row["book"], _market_key(row))]}
+    arbs = []
+    for mkey, legs_map in by_market.items():
+        expected = 3 if mkey[1] == "moneyline" and "draw" in legs_map else 2
+        if len(legs_map) != expected:
+            continue
+        legs = list(legs_map.values())
+        if any(leg["book_outcomes"] != expected for leg in legs):
+            continue
+        implied = sum(1.0 / leg["price"] for leg in legs)
+        if implied >= 1.0:
+            continue
+        roi = 1.0 / implied - 1.0
+        if not min_roi <= roi <= max_roi:
+            continue
+        first = legs[0]
+        dutch_legs = [{"selection": leg["selection"], "book": leg["book"], "price": leg["price"],
+                       "line": leg.get("line"), "url": leg.get("url"),
+                       "stake": round(total_stake * (1.0 / leg["price"]) / implied, 2)} for leg in legs]
+        arbs.append({"event_id": first["event_id"], "sport": first["sport"], "league": first["league"],
+                     "start": first["start"], "home": first["home"], "away": first["away"],
+                     "market": first["market"], "period": first["period"], "units": first.get("units"),
+                     "side": first.get("side"), "line": mkey[5], "roi": roi,
+                     "profit": round(total_stake * roi, 2), "implied": round(implied, 4), "legs": dutch_legs})
+    return sorted(arbs, key=lambda a: a["roi"], reverse=True)
+
+
+def find_middles(book_rows: Iterable[Dict], matches: Dict[Tuple, Tuple], games: Dict,
+                 min_hold: float = -0.05, max_hold: float = 0.25, now: Optional[datetime] = None,
+                 within_hours: float = WITHIN_HOURS) -> List[Dict]:
+    """Total and spread middles across matched books (e.g., Over 2.5 + Under 3.0, or Home +3.5 + Away -2.5),
+    sorted by hold descending then line gap descending."""
+    now = now or datetime.now(timezone.utc)
+    book_rows = list(book_rows)
+    misread = misread_markets(book_rows)
+    grouped: Dict[Tuple, List[Dict]] = {}
+    for row in book_rows:
+        if row["market"] not in ("total", "spread") or row.get("line") is None:
+            continue
+        match = matches.get((row["book"], row["event_id"]))
+        if match is None or (row["book"], _market_key(row)) in misread:
+            continue
+        game = games.get(match[0])
+        if game is None:
+            continue
+        start = datetime.fromisoformat(str(game["start"]).replace("Z", "+00:00"))
+        if not now < start <= now + timedelta(hours=within_hours):
+            continue
+        priced = oriented(row, *match)
+        gkey = (priced["event_id"], priced["market"], priced["period"], priced.get("units"), priced.get("side"))
+        grouped.setdefault(gkey, []).append({**priced, "sport": game["sport"], "league": game.get("league"),
+                                            "start": game["start"], "home": game["home"], "away": game["away"]})
+    middles = []
+    for gkey, rows in grouped.items():
+        market = gkey[1]
+        side_a_name, side_b_name = ("over", "under") if market == "total" else ("home", "away")
+        best_a: Dict[float, Dict] = {}
+        best_b: Dict[float, Dict] = {}
+        for r in rows:
+            target = best_a if r["selection"] == side_a_name else best_b if r["selection"] == side_b_name else None
+            if target is not None and (r["line"] not in target or r["price"] > target[r["line"]]["price"]):
+                target[r["line"]] = r
+        for line_a, leg_a in best_a.items():
+            for line_b, leg_b in best_b.items():
+                gap = (line_b - line_a) if market == "total" else (line_a + line_b)
+                if gap <= 0:
+                    continue
+                implied = 1.0 / leg_a["price"] + 1.0 / leg_b["price"]
+                hold = 1.0 / implied - 1.0
+                if not min_hold <= hold <= max_hold:
+                    continue
+                middles.append({"event_id": leg_a["event_id"], "sport": leg_a["sport"], "league": leg_a["league"],
+                                "start": leg_a["start"], "home": leg_a["home"], "away": leg_a["away"],
+                                "market": market, "period": leg_a["period"], "units": leg_a.get("units"),
+                                "side": leg_a.get("side"), "gap": round(gap, 2), "hold": hold,
+                                "legs": [{"selection": leg_a["selection"], "line": line_a, "book": leg_a["book"],
+                                          "price": leg_a["price"], "url": leg_a.get("url")},
+                                         {"selection": leg_b["selection"], "line": line_b, "book": leg_b["book"],
+                                          "price": leg_b["price"], "url": leg_b.get("url")}]})
+    return sorted(middles, key=lambda m: (m["hold"], m["gap"]), reverse=True)
+
+
 def selection_key(row: Dict) -> Tuple:
     """Identifies a selection (event, market, period, units, side, line, selection) across rows."""
     return _selection_key(row)

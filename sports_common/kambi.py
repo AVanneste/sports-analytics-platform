@@ -11,15 +11,23 @@ import requests
 BASE_URL = "https://eu-offering-api.kambicdn.com/offering/v2018"
 OPERATORS = {"unibet": "ubbe", "bingoal": "bingoalbe"}  # Napoleon is on Kambi too; its code is unknown
 _PARAMS = {"lang": "en_GB", "market": "BE"}
-_SESSION = requests.Session()
-_SESSION.headers.update({"User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:131.0) Gecko/20100101 Firefox/131.0"})
+_SESSIONS: Dict[str, requests.Session] = {}
+
+
+def _session(operator: str) -> requests.Session:
+    if operator not in _SESSIONS:
+        s = requests.Session()
+        s.headers.update({"User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:131.0) Gecko/20100101 Firefox/131.0"})
+        _SESSIONS[operator] = s
+    return _SESSIONS[operator]
 
 
 def kambi_get(operator: str, path: str, retries: int = 2) -> Dict:
     """GET a feed path for one operator, retrying dropped connections, throttling and 5xx."""
+    session = _session(operator)
     for attempt in range(retries + 1):
         try:
-            response = _SESSION.get(f"{BASE_URL}/{operator}/{path}", params=_PARAMS, timeout=20)
+            response = session.get(f"{BASE_URL}/{operator}/{path}", params=_PARAMS, timeout=20)
         except requests.ConnectionError:
             if attempt == retries:
                 raise

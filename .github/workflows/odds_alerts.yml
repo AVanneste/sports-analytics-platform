@@ -69,7 +69,7 @@ jobs:
           if [ -n "$INPUT_MIN_EV" ]; then
             EXTRA_ARGS="--min-ev $INPUT_MIN_EV"
           fi
-          python scripts/odds_alerts.py $EXTRA_ARGS --loop-minutes 9 --every 60 --archive odds_archive/snapshots/alerts --overrides odds_archive/settings_overrides.json --web-out odds_archive/web/alerts.json --edge-model odds_archive/edge_model.json
+          python scripts/odds_alerts.py $EXTRA_ARGS --loop-minutes 9 --every 45 --archive odds_archive/snapshots/alerts --overrides odds_archive/settings_overrides.json --web-out odds_archive/web/alerts.json --edge-model odds_archive/edge_model.json
 
       - name: 📒 Push closed alerts and Telegram settings
         # also after a failed scan step: alerts closed by its earlier scans are in the files and the saved state

@@ -135,6 +135,7 @@ class FootballPredictor:
 
     def __init__(self):
         self.bundles: Dict[str, Dict[str, Any]] = {}
+        self.market_ratings: Dict[str, MarketRatingEngine] = {}
         self._settled_cache: Optional[tuple] = None
         self._opta: Optional[tuple] = None
         self.aliases = load_aliases()  # fixture name -> rated name, per league (utils/team_resolver.py)

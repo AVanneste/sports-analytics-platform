@@ -305,7 +305,10 @@ def enrich_tennis_upcoming(raw_fixtures: List[Dict], predictor: TennisPredictor)
         p1 = m.get("p1_name")
         p2 = m.get("p2_name")
         surf = m.get("surface", "Hard")
-        fmt = m.get("best_of", 3)
+        from tennis_core.data.espn_tennis import is_grand_slam
+        fmt = m.get("best_of") or (5 if (is_grand_slam(m.get("tourney_name", "")) and circuit == "ATP") else 3)
+        if fmt == 3 and circuit == "ATP" and is_grand_slam(m.get("tourney_name", "")):
+            fmt = 5
         raw_p1_odds = m.get("p1_odds")
         raw_p2_odds = m.get("p2_odds")
 
@@ -317,6 +320,7 @@ def enrich_tennis_upcoming(raw_fixtures: List[Dict], predictor: TennisPredictor)
                 surface=surf,
                 p1_odds=raw_p1_odds,
                 p2_odds=raw_p2_odds,
+                match_date=m.get("date"),
                 best_of=fmt,
                 bankroll=1000.0,
             )
@@ -488,7 +492,18 @@ def build_web_payload(fb_predictor: Optional[FootballPredictor] = None,
     """
     logger.info("Initializing engines and building consolidated web payload...")
 
-    fb_predictor = fb_predictor or FootballPredictor()
+    if fb_predictor is None:
+        fb_predictor = FootballPredictor()
+        from football_core.data.preprocessor import clean_match_data, load_raw_league_data
+        for league_key in list(fb_predictor.bundles):
+            if league_key == "International":
+                continue
+            try:
+                raw_df = load_raw_league_data(league_key)
+                if not raw_df.empty:
+                    fb_predictor.attach_market_ratings(league_key, clean_match_data(raw_df, league_key=league_key))
+            except Exception as e:
+                logger.warning(f"Market ratings unavailable for {league_key}: {e}")
     tn_predictor = tn_predictor or TennisPredictor()
 
     # 1. Pipeline Run Metadata

@@ -16,6 +16,35 @@ logger = logging.getLogger(__name__)
 
 ESPN_TENNIS_BASE_URL = "https://site.api.espn.com/apis/site/v2/sports/tennis"
 
+_CLAY_KEYWORDS = (
+    "clay", "terre", "roland", "french open", "monte-carlo", "monte carlo", "barcelona",
+    "madrid", "roma", "rome", "munich", "geneva", "lyon", "hamburg", "bastad", "gstaad",
+    "kitzbuhel", "umag", "rio open", "buenos aires", "santiago", "houston", "marrakech",
+    "estoril", "bucharest", "charleston", "stuttgart", "strasbourg", "rabat", "palermo",
+    "bogota", "parma", "lausanne", "budapest", "prague", "ljubljana", "valencia",
+)
+_GRASS_KEYWORDS = (
+    "wimbledon", "grass", "queen", "halle", "mallorca", "hertogenbosch", "rosmalen",
+    "eastbourne", "nottingham", "birmingham", "berlin", "bad homburg", "newport",
+)
+_GRAND_SLAM_KEYWORDS = ("us open", "wimbledon", "french open", "roland garros", "australian open", "grand slam")
+
+
+def infer_surface(tourney_name: str) -> str:
+    """Infer court surface ('Clay', 'Grass', or 'Hard') from a tournament name."""
+    low = str(tourney_name or "").lower()
+    if any(w in low for w in _CLAY_KEYWORDS):
+        return "Clay"
+    if any(w in low for w in _GRASS_KEYWORDS):
+        return "Grass"
+    return "Hard"
+
+
+def is_grand_slam(tourney_name: str) -> bool:
+    """True when ``tourney_name`` is one of the four Grand Slam tournaments."""
+    low = str(tourney_name or "").lower()
+    return any(w in low for w in _GRAND_SLAM_KEYWORDS)
+
 
 def _espn_tennis_get(url: str, params: Optional[Dict] = None) -> Optional[Dict]:
     """Query ESPN Tennis endpoint using clean headers and curl fallback."""
@@ -102,12 +131,8 @@ def fetch_espn_upcoming_tennis(circuit: str = "wta", days_ahead: int = 7) -> Lis
 
     for e in events:
         t_name = e.get("name", "Tournament")
-        # Determine surface from tournament name or venue
-        surface = "Hard"
-        if any(w in t_name.lower() for w in ["ljubljana", "valencia", "clay", "terre", "roma", "madrid", "roland"]):
-            surface = "Clay"
-        elif any(w in t_name.lower() for w in ["wimbledon", "grass", "queen", "halle", "mallorca"]):
-            surface = "Grass"
+        surface = infer_surface(t_name)
+        best_of = 5 if (is_grand_slam(t_name) and circuit_code == "atp") else 3
 
         for g in e.get("groupings", []):
             round_name = g.get("group", {}).get("name") or "Round of 32"
@@ -142,7 +167,7 @@ def fetch_espn_upcoming_tennis(circuit: str = "wta", days_ahead: int = 7) -> Lis
                     "surface": surface,
                     "p1_name": p1_norm,
                     "p2_name": p2_norm,
-                    "best_of": 3,
+                    "best_of": best_of,
                     "status": "Scheduled",
                     "is_real_schedule": True,
                 })
@@ -169,14 +194,8 @@ def fetch_espn_recent_completed_matches(circuit: str = "wta", days_back: int = 2
 
     for e in events:
         t_name = e.get("name", "Tournament")
-        surface = "Hard"
-        if any(w in t_name.lower() for w in ["ljubljana", "valencia", "clay", "terre", "roma", "madrid", "roland"]):
-            surface = "Clay"
-        elif any(w in t_name.lower() for w in ["wimbledon", "grass", "queen", "halle", "mallorca"]):
-            surface = "Grass"
-
-        is_grand_slam = "us open" in t_name.lower() or "wimbledon" in t_name.lower() or "french" in t_name.lower() or "australian" in t_name.lower()
-        best_of = 5 if (is_grand_slam and circuit_code == "atp") else 3
+        surface = infer_surface(t_name)
+        best_of = 5 if (is_grand_slam(t_name) and circuit_code == "atp") else 3
 
         for g in e.get("groupings", []):
             round_name = g.get("group", {}).get("name") or "Main Draw"

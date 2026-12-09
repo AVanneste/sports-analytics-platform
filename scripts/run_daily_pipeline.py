@@ -99,6 +99,7 @@ def _log_tennis_predictions(fixtures, predictor, tracker) -> dict:
                 surface=m.get("surface", "Hard"),
                 p1_odds=m.get("p1_odds"),
                 p2_odds=m.get("p2_odds"),
+                match_date=m.get("date"),
                 best_of=5 if (is_slam and m.get("circuit") == "ATP") else 3,
             )
             betting = pred["betting"]

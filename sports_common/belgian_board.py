@@ -216,15 +216,19 @@ def _upcoming(event: Dict, now: datetime, within_hours: float) -> bool:
 def fetch_kambi_board(sport: str, within_hours: float = 36, batch: int = 40, now: Optional[datetime] = None,
                       pause: float = 0.3) -> List[Dict]:
     """All markets of every upcoming match of a sport (Pinnacle's sport name) at Unibet and Bingoal:
-    one list call plus one call per ``batch`` matches, per book."""
+    one list call plus one call per ``batch`` matches, per book (fetched in parallel across operators)."""
+    from concurrent.futures import ThreadPoolExecutor
+
     now = now or datetime.now(timezone.utc)
-    rows: List[Dict] = []
-    for book, operator in OPERATORS.items():
+
+    def one_operator(item: Tuple[str, str]) -> List[Dict]:
+        book, operator = item
+        rows: List[Dict] = []
         try:
             listed = kambi_get(operator, f"listView/{KAMBI_SPORTS[sport]}/all/all/all/matches.json").get("events") or []
         except (requests.RequestException, ValueError) as e:
             logger.warning(f"[Kambi] {book} {sport} list: {e}")
-            continue
+            return rows
         events = {item["event"]["id"]: item["event"] for item in listed if _upcoming(item.get("event") or {}, now, within_hours)}
         ids = list(events)
         for i in range(0, len(ids), batch):
@@ -240,7 +244,10 @@ def fetch_kambi_board(sport: str, within_hours: float = 36, batch: int = 40, now
                 by_event.setdefault(offer.get("eventId"), []).append(offer)
             for event_id in chunk:
                 rows += parse_kambi_event(events[event_id], by_event.get(event_id, []), book, sport)
-    return rows
+        return rows
+
+    with ThreadPoolExecutor(len(OPERATORS)) as pool:
+        return [r for op_rows in pool.map(one_operator, OPERATORS.items()) for r in op_rows]
 
 
 def superbet_market(name: str, home: str, away: str) -> Optional[Dict]:
@@ -494,13 +501,17 @@ _ALTENAR_PARAMS = {"culture": "en-GB", "timezoneOffset": 0, "integration": "gold
                    "numFormat": "en-GB", "countryCode": "BE"}
 
 
+_ALTENAR_SESSION = requests.Session()
+_ALTENAR_SESSION.headers.update(_UA)
+
+
 def fetch_altenar_board(sport: str, within_hours: float = 36, now: Optional[datetime] = None) -> List[Dict]:
     """Golden Palace's upcoming main markets of a sport (Pinnacle's sport name); one call."""
     if sport not in ALTENAR_SPORTS:
         return []
     now = now or datetime.now(timezone.utc)
-    resp = requests.get(ALTENAR_URL, headers=_UA, timeout=30,
-                        params={**_ALTENAR_PARAMS, "eventCount": 0, "sportId": ALTENAR_SPORTS[sport]})
+    resp = _ALTENAR_SESSION.get(ALTENAR_URL, timeout=30,
+                                params={**_ALTENAR_PARAMS, "eventCount": 0, "sportId": ALTENAR_SPORTS[sport]})
     resp.raise_for_status()
     return [r for r in parse_altenar(resp.json(), sport) if _within(r["start"], now, within_hours)]
 
@@ -513,9 +524,10 @@ def fetch_altenar_details(events: Iterable[Tuple[int, str]], workers: int = 4) -
     def one(item):
         event_id, sport = item
         try:
-            payload = requests.get(ALTENAR_URL.replace("GetUpcoming", "GetEventDetails"), headers=_UA, timeout=30,
-                                   params={**_ALTENAR_PARAMS, "eventId": event_id}).json()
-            return event_id, parse_altenar(payload, sport)
+            resp = _ALTENAR_SESSION.get(ALTENAR_URL.replace("GetUpcoming", "GetEventDetails"), timeout=30,
+                                        params={**_ALTENAR_PARAMS, "eventId": event_id})
+            resp.raise_for_status()
+            return event_id, parse_altenar(resp.json(), sport)
         except (requests.RequestException, ValueError, KeyError) as e:
             logger.warning(f"[Golden Palace] event {event_id}: {type(e).__name__}")
             return event_id, None
@@ -584,12 +596,16 @@ def parse_eurobet(payload: Dict, sport: str, book: str = "ladbrokes") -> List[Di
     return rows
 
 
+_EUROBET_SESSION = requests.Session()
+_EUROBET_SESSION.headers.update(EUROBET_HEADERS)
+
+
 def fetch_eurobet_board(sport: str, within_hours: float = 36, now: Optional[datetime] = None) -> List[Dict]:
     """Ladbrokes Belgium's upcoming main markets of a sport (Pinnacle's sport name); one call."""
     if sport not in EUROBET_SPORTS:
         return []
     now = now or datetime.now(timezone.utc)
-    resp = requests.get(EUROBET_URL.format(EUROBET_SPORTS[sport]), headers=EUROBET_HEADERS, timeout=30,
-                        params={"prematch": 1, "live": 0})
+    resp = _EUROBET_SESSION.get(EUROBET_URL.format(EUROBET_SPORTS[sport]), timeout=30,
+                                params={"prematch": 1, "live": 0})
     resp.raise_for_status()
     return [r for r in parse_eurobet(resp.json(), sport) if _within(r["start"], now, within_hours)]

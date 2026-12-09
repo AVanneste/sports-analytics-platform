@@ -14,6 +14,7 @@ import pandas as pd
 
 ALPHA = 3.0          # ridge penalty
 BOOK_ALPHA = 50.0    # heavier on the book terms: a book's correction counts as if it had 50 neutral alerts more
+MOVE_ALPHA = 0.1     # scaled for fractional move magnitudes (~0.02-0.05): shrinks tiny samples without zeroing real steam
 BOOKS = ("unibet", "bingoal", "goldenpalace", "ladbrokes")  # Napoleon is the baseline
 MIN_SEGMENT = 100    # closed alerts a segment needs before it is "proven" (and may be sent)
 HOLDOUT_DAYS = 10
@@ -52,6 +53,10 @@ def design(df: pd.DataFrame, columns: Optional[List[str]] = None) -> pd.DataFram
     X["lineup:soccer_side"] = X["lineup"] * side
     X["drop"], X["drop:ev"] = drop, drop * df["ev"]
     X["loglimit"] = np.log(df["limit"].fillna(250).clip(lower=50)) - 6
+    # Price movements since the previous scan (book lengthened vs Pinnacle shortened): separates stale-book steam from noise
+    for col in ("book_move", "pin_move"):
+        vals = pd.to_numeric(df[col], errors="coerce") if col in df else pd.Series(0.0, index=df.index)
+        X[f"move:{col}"] = vals.fillna(0.0).clip(-0.25, 0.25)
     # The score learned on Napoleon under-rated the others on fresh data (12-13 Nov 2026: actual minus expected
     # +2.7% at Unibet over 180 alerts, +5.2% at Golden Palace over 48): those books follow Pinnacle more slowly
     for book in BOOKS:
@@ -64,7 +69,7 @@ def fit(df: pd.DataFrame, alpha: float = ALPHA) -> Dict:
     X = design(df)
     y = df["ev_at_close"].to_numpy(float)
     A = np.column_stack([np.ones(len(X)), X.to_numpy(float)])
-    penalty = np.diag([0.0] + [BOOK_ALPHA if c.startswith("book:") else alpha for c in X.columns])  # intercept not shrunk
+    penalty = np.diag([0.0] + [BOOK_ALPHA if c.startswith("book:") else MOVE_ALPHA if c.startswith("move:") else alpha for c in X.columns])  # intercept not shrunk
     w = np.linalg.solve(A.T @ A + penalty, A.T @ y)
     counts = df.apply(segment, axis=1).value_counts()
     return {"columns": list(X.columns), "intercept": float(w[0]), "coef": [float(v) for v in w[1:]],
@@ -120,6 +125,9 @@ def closed_frame(rows: Iterable[Dict]) -> pd.DataFrame:
         return df
     for c in ("ev", "ev_at_close", "limit", "price"):
         df[c] = pd.to_numeric(df[c], errors="coerce")
+    for c in ("book_move", "pin_move"):
+        if c in df:
+            df[c] = pd.to_numeric(df[c], errors="coerce")
     df["period"] = pd.to_numeric(df["period"], errors="coerce").fillna(0).astype(int)
     df["hrs"] = (pd.to_datetime(df["start"], utc=True) - pd.to_datetime(df["captured_at"], utc=True)).dt.total_seconds() / 3600
     df["units"] = df["units"].where(df["units"].notna(), None)

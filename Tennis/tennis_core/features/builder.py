@@ -334,7 +334,12 @@ class TennisFeaturePipeline:
         p1 = match_player_to_database(p1_name, known_players)
         p2 = match_player_to_database(p2_name, known_players)
         surf = normalize_surface(surface)
-        date = match_date if match_date is not None else self.last_known_date
+        if match_date is not None:
+            date = pd.Timestamp(match_date)
+            if date.tzinfo is not None:
+                date = date.tz_convert(None)
+        else:
+            date = self.last_known_date
 
         has_history1 = p1 in self.elo_engine.overall_elo
         has_history2 = p2 in self.elo_engine.overall_elo
@@ -371,8 +376,9 @@ class TennisFeaturePipeline:
 
         sr_matrix = self.serve_return_engine.compute_matchup_matrix(p1, p2, surf)
 
-        p1_age = get_player_age(p1_name) or get_player_age(p1)
-        p2_age = get_player_age(p2_name) or get_player_age(p2)
+        as_of = date.date() if hasattr(date, "date") else None
+        p1_age = get_player_age(p1_name, as_of) or get_player_age(p1, as_of)
+        p2_age = get_player_age(p2_name, as_of) or get_player_age(p2, as_of)
 
         # Real serve/return stats from Jeff Sackmann data (None when the player has no history)
         p1_sack = self._sackmann_stats(p1, surf)

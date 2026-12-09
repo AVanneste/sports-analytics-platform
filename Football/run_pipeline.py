@@ -11,7 +11,7 @@ from football_core.config import LEAGUES
 from football_core.data.fetcher import fetch_all_data
 from football_core.data.preprocessor import clean_match_data, load_raw_league_data, save_processed_data
 from football_core.features.builder import FootballFeaturePipeline
-from football_core.models.train import train_league_models, save_trained_bundle
+from football_core.models.train import retrain_league
 from football_core.models.predictor import FootballPredictor
 from football_core.data.odds_api import fetch_all_live_upcoming_fixtures
 from football_core.betting.tracker import PredictionTracker
@@ -49,19 +49,8 @@ def run_training():
             continue
         save_processed_data(cleaned_df, league_key)
 
-        # Build features chronologically
-        pipeline = FootballFeaturePipeline(league_key=league_key)
-        X, y = pipeline.process_historical_matches(cleaned_df)
-
-        if X.empty:
-            logger.warning(f"Could not build features for {league_key}")
-            continue
-
-        # Train and calibrate models
-        models, metrics = train_league_models(X, y, league_key=league_key)
-
-        # Save model bundle
-        save_trained_bundle(pipeline, models, metrics, league_key=league_key)
+        result = retrain_league(league_key, cleaned_df)
+        logger.info(f"{league_key} retrain: {result['status']} ({result['reason']})")
 
     logger.info("\n>>> Model training and artifact saving complete across all leagues!")
 

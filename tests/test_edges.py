@@ -204,3 +204,48 @@ def test_training_drops_bets_archived_with_two_starts():
     assert list(moved_start(df)) == [True, True, False]
     df["units"] = [None, None, float("nan")]                       # moneylines have no units: must not crash
     assert list(moved_start(df)) == [True, True, False]
+
+
+def test_find_arbitrage_detects_surebets_and_dutching_stakes():
+    from sports_common.edges import find_arbitrage
+    rows = [
+        book("over", 2.15, "n1", market="total", line=2.5, name="napoleon"),
+        book("under", 1.75, "n1", market="total", line=2.5, name="napoleon"),
+        book("over", 1.80, "u1", market="total", line=2.5, name="unibet"),
+        book("under", 2.10, "u1", market="total", line=2.5, name="unibet"),
+    ]
+    matches = {("napoleon", "n1"): (1, False), ("unibet", "u1"): (1, False)}
+    arb, = find_arbitrage(rows, matches, GAMES, now=NOW, total_stake=100.0)
+    assert arb["market"] == "total" and arb["roi"] > 0.05
+    assert round(sum(leg["stake"] for leg in arb["legs"]), 2) == 100.0
+    assert {leg["book"] for leg in arb["legs"]} == {"napoleon", "unibet"}
+
+
+def test_find_middles_detects_total_and_spread_middles():
+    from sports_common.edges import find_middles
+    rows = [
+        book("over", 1.95, "n1", market="total", line=2.5, name="napoleon"),
+        book("under", 1.85, "n1", market="total", line=2.5, name="napoleon"),
+        book("over", 1.70, "u1", market="total", line=3.5, name="unibet"),
+        book("under", 2.10, "u1", market="total", line=3.5, name="unibet"),
+        book("home", 1.95, "n1", market="spread", line=3.5, name="napoleon"),
+        book("away", 1.85, "n1", market="spread", line=-3.5, name="napoleon"),
+        book("home", 1.80, "u1", market="spread", line=2.5, name="unibet"),
+        book("away", 2.00, "u1", market="spread", line=-2.5, name="unibet"),
+    ]
+    matches = {("napoleon", "n1"): (1, False), ("unibet", "u1"): (1, False)}
+    middles = find_middles(rows, matches, GAMES, now=NOW)
+    assert len(middles) == 2
+    assert {(m["market"], m["gap"]) for m in middles} == {("total", 1.0), ("spread", 1.0)}
+
+
+def test_match_events_reuses_cache_when_game_still_present():
+    from sports_common.matching import match_events
+    events = [{"book": "napoleon", "event_id": "n1", "sport": "Soccer", "start": "2026-10-12T18:45:00Z", "home": "Union SG", "away": "Genk"}]
+    games = [{**GAMES[1], "event_id": 1}]
+    cache = {}
+    assert match_events(events, games, cache=cache) == {("napoleon", "n1"): (1, False)}
+    assert ("napoleon", "n1") in cache
+    # Even if team names were altered, cached pairing is reused while game_id 1 is in games
+    corrupted = [{**events[0], "home": "Completely Different", "away": "Unknown"}]
+    assert match_events(corrupted, games, cache=cache) == {("napoleon", "n1"): (1, False)}

@@ -66,22 +66,31 @@ def pair_score(event: Dict, game: Dict) -> Tuple[float, bool]:
     return (swapped, True) if swapped > straight else (straight, False)
 
 
-def match_events(events: Iterable[Dict], games: List[Dict]) -> Dict[Tuple[str, object], Tuple[object, bool]]:
+def match_events(events: Iterable[Dict], games: List[Dict],
+                 cache: Optional[Dict[Tuple[str, object], Tuple[object, bool]]] = None) -> Dict[Tuple[str, object], Tuple[object, bool]]:
     """{(book, event_id): (Pinnacle event_id, swapped)} for each book event (dicts with book,
     event_id, sport, start, home, away) whose best game scores at least MIN_SCORE and clearly
-    beats the runner-up."""
+    beats the runner-up. When ``cache`` is given, previously paired events whose Pinnacle game
+    is still in ``games`` are reused without re-scoring."""
+    game_ids = {g["event_id"] for g in games}
     by_sport: Dict[str, List[Dict]] = {}
     for g in games:
         by_sport.setdefault(g["sport"], []).append(g)
     matched = {}
     for e in events:
+        key = (e["book"], e["event_id"])
+        if cache is not None and key in cache and cache[key][0] in game_ids:
+            matched[key] = cache[key]
+            continue
         window = WINDOW_MINUTES.get(e["sport"], DEFAULT_WINDOW)
         scored = sorted(((*pair_score(e, g), g["event_id"]) for g in by_sport.get(e["sport"], [])
                          if _minutes_apart(e["start"], g["start"]) <= window), key=lambda s: s[0], reverse=True)
         if not scored or scored[0][0] < MIN_SCORE or (len(scored) > 1 and scored[1][0] >= scored[0][0] - 0.2):
             continue
         score, swapped, game_id = scored[0]
-        matched[(e["book"], e["event_id"])] = (game_id, swapped)
+        matched[key] = (game_id, swapped)
+        if cache is not None:
+            cache[key] = matched[key]
     return matched
 
 

@@ -11,7 +11,7 @@ from tennis_core.config import CIRCUITS, START_YEAR, END_YEAR
 from tennis_core.data.fetcher import fetch_all_data
 from tennis_core.data.preprocessor import clean_match_data, load_raw_matches
 from tennis_core.features.builder import TennisFeaturePipeline
-from tennis_core.models.train import train_tennis_model, save_trained_pipeline
+from tennis_core.models.train import retrain_circuit
 from tennis_core.models.predictor import TennisPredictor
 from tennis_core.data.scraper import load_upcoming_matches
 from tennis_core.betting.tracker import PredictionTracker
@@ -38,20 +38,8 @@ def run_training():
             continue
             
         cleaned_df = clean_match_data(raw_df, circuit=circuit)
-        
-        # Build features chronologically
-        pipeline = TennisFeaturePipeline(circuit=circuit)
-        X, y = pipeline.process_historical_matches(cleaned_df)
-        
-        if X.empty:
-            logger.warning(f"Could not build features for {circuit.upper()}")
-            continue
-            
-        # Train and calibrate model
-        model, metrics = train_tennis_model(X, y, circuit=circuit)
-        
-        # Save model and feature state
-        save_trained_pipeline(pipeline, model, metrics, circuit=circuit)
+        result = retrain_circuit(circuit, cleaned_df)
+        logger.info(f"{circuit.upper()} retrain: {result['status']} ({result['reason']})")
         
     logger.info("\n>>> Model training and artifact saving complete!")
 
@@ -83,6 +71,8 @@ def run_predictions():
             p2_odds=match.get("p2_odds"),
             p1_rank=match.get("p1_rank"),
             p2_rank=match.get("p2_rank"),
+            match_date=match.get("date"),
+            best_of=match.get("best_of", 3),
         )
         
         # Archive prediction

@@ -92,3 +92,20 @@ def test_tennis_rows_closed_at_the_scheduled_start_never_train_the_score():
     clean = {**early, "captured_at": "2026-11-21T10:00:00Z", "start": "2026-11-21T13:00:00Z"}
     kept = closed_frame([early, clean])
     assert list(kept["captured_at"]) == ["2026-11-21T10:00:00Z"]
+
+
+def test_price_move_features_separate_pinnacle_steam_from_book_lengthening():
+    rng = np.random.default_rng(7)
+    base = {"sport": "Tennis", "market": "total", "units": "Games", "period": 0, "hrs": 3.0, "dropped_from": None, "limit": 500, "ev": 0.04}
+    rows = []
+    for _ in range(300):
+        pin_m = float(rng.uniform(-0.04, 0.06))
+        book_m = float(rng.uniform(-0.04, 0.06))
+        rows.append({**base, "pin_move": pin_m, "book_move": book_m, "ev_at_close": 0.01 + 0.5 * pin_m - 0.3 * book_m + rng.normal(0, 0.005)})
+    model = fit(pd.DataFrame(rows))
+    coef = dict(zip(model["columns"], model["coef"]))
+    assert coef["move:pin_move"] > 0.05
+    assert coef["move:book_move"] < -0.02
+    steam = pd.DataFrame([{**base, "pin_move": 0.05, "book_move": 0.0}])
+    book_up = pd.DataFrame([{**base, "pin_move": 0.0, "book_move": 0.05}])
+    assert predict(model, steam).iloc[0] > predict(model, book_up).iloc[0]
