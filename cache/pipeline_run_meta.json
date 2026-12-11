@@ -1,15 +1,15 @@
 {
-  "last_run_timestamp": "2026-12-10T14:53:56+00:00",
-  "date": "2026-12-10",
-  "duration_seconds": 258.2,
+  "last_run_timestamp": "2026-12-11T05:07:47+00:00",
+  "date": "2026-12-11",
+  "duration_seconds": 354.4,
   "status": "SUCCESS",
   "tennis": {
     "status": "SUCCESS",
-    "fixtures_synced": 7,
-    "predictions_logged": 7,
+    "fixtures_synced": 4,
+    "predictions_logged": 4,
     "prediction_failures": 0,
-    "reconciled": 5,
-    "pending_unverified": 37,
+    "reconciled": 3,
+    "pending_unverified": 41,
     "retrain": {
       "due": false,
       "reason": "deployed models are current; feature state refreshed in memory",
@@ -18,8 +18,8 @@
   },
   "football": {
     "status": "SUCCESS",
-    "fixtures_synced": 85,
-    "predictions_logged": 85,
+    "fixtures_synced": 93,
+    "predictions_logged": 93,
     "prediction_failures": 0,
     "reconciled": 0,
     "pending_unverified": 0,
