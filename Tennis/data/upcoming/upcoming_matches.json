@@ -1,28 +1,478 @@
 [
   {
-    "match_id": "ATP_Rei_Sakamoto_Martin_Landaluce_2026-12-12",
-    "circuit": "ATP",
-    "tourney_name": "Next Gen ATP Finals",
-    "date": "2026-12-12",
+    "match_id": "WTA_Min_Liu_Aneta_Kucmova_2026-12-13",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-13",
     "round": "Round of 32",
     "surface": "Hard",
-    "p1_name": "Rei Sakamoto",
-    "p2_name": "Martin Landaluce",
+    "p1_name": "Min Liu",
+    "p2_name": "Aneta Kucmova",
     "best_of": 3,
     "status": "Scheduled",
-    "is_real_schedule": true
+    "is_real_schedule": true,
+    "p2_odds": 1.005,
+    "p1_odds": 10.0,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 10.0,
+        "p2_odds": 1.005
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
   },
   {
-    "match_id": "ATP_Darwin_Blanch_Jan_Kumstat_2026-12-12",
+    "match_id": "WTA_Liv_Boulard_Mina_Hodzic_2026-12-13",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-13",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Liv Boulard",
+    "p2_name": "Mina Hodzic",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 1.13,
+    "p1_odds": 4.35,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 4.35,
+        "p2_odds": 1.13
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Ekaterina_Kazionova_Aneta_Laboutkova_2026-12-13",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-13",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Ekaterina Kazionova",
+    "p2_name": "Aneta Laboutkova",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 1.44,
+    "p1_odds": 2.45,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 2.45,
+        "p2_odds": 1.44
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Tina_Nadine_Smith_Diana_Martynov_2026-12-13",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-13",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Tina Nadine Smith",
+    "p2_name": "Diana Martynov",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 2.22,
+    "p1_odds": 1.53,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 1.53,
+        "p2_odds": 2.22
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Lucie_Nguyen_Tan_Joanna_Garland_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Lucie Nguyen Tan",
+    "p2_name": "Joanna Garland",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 1.03,
+    "p1_odds": 10.0,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 10.0,
+        "p2_odds": 1.03
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Lucrezia_Stefanini_Jenny_Lim_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Lucrezia Stefanini",
+    "p2_name": "Jenny Lim",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 5.25,
+    "p1_odds": 1.13,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 1.13,
+        "p2_odds": 5.25
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Maria_Timofeeva_Emma_Lene_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Maria Timofeeva",
+    "p2_name": "Emma Lene",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 5.9,
+    "p1_odds": 1.1,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 1.1,
+        "p2_odds": 5.9
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Julia_Avdeeva_Zhang_Shuai_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Julia Avdeeva",
+    "p2_name": "Zhang Shuai",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 1.13,
+    "p1_odds": 5.15,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 5.15,
+        "p2_odds": 1.13
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Jil_Teichmann_Alice_Tubello_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Jil Teichmann",
+    "p2_name": "Alice Tubello",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 2.45,
+    "p1_odds": 1.51,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 1.51,
+        "p2_odds": 2.45
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Gina_Feistel_Greet_Minnen_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Gina Feistel",
+    "p2_name": "Greet Minnen",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 1.07,
+    "p1_odds": 7.0,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 7.0,
+        "p2_odds": 1.07
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Tamara_Korpatsch_Anna-Lena_Friedsam_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Tamara Korpatsch",
+    "p2_name": "Anna-Lena Friedsam",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 2.1,
+    "p1_odds": 1.7,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 1.7,
+        "p2_odds": 2.1
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Weronika_Falkowska_Ekaterina_Alexandrova_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Weronika Falkowska",
+    "p2_name": "Ekaterina Alexandrova",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 1.06,
+    "p1_odds": 7.5,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 7.5,
+        "p2_odds": 1.06
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Polina_Iatcenko_Mia_Ristic_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Polina Iatcenko",
+    "p2_name": "Mia Ristic",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 2.62,
+    "p1_odds": 1.45,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 1.45,
+        "p2_odds": 2.62
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Ekaterine_Gorgodze_Samira_De_Stefano_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Ekaterine Gorgodze",
+    "p2_name": "Samira De Stefano",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 1.21,
+    "p1_odds": 4.1,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 4.1,
+        "p2_odds": 1.21
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Jessika_Ponchet_Amandine_Monnot_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Jessika Ponchet",
+    "p2_name": "Amandine Monnot",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 3.4,
+    "p1_odds": 1.29,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 1.29,
+        "p2_odds": 3.4
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Elsa_Jacquemot_Sara_Sorribes_Tormo_2026-12-14",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-14",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Elsa Jacquemot",
+    "p2_name": "Sara Sorribes Tormo",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 2.12,
+    "p1_odds": 1.68,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 1.68,
+        "p2_odds": 2.12
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "ATP_Darwin_Blanch_Martin_Landaluce_2026-12-13",
     "circuit": "ATP",
     "tourney_name": "Next Gen ATP Finals",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "round": "Round of 32",
     "surface": "Hard",
     "p1_name": "Darwin Blanch",
-    "p2_name": "Jan Kumstat",
+    "p2_name": "Martin Landaluce",
     "best_of": 3,
     "status": "Scheduled",
-    "is_real_schedule": true
+    "is_real_schedule": true,
+    "p2_odds": 1.33,
+    "p1_odds": 3.15,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 3.15,
+        "p2_odds": 1.33
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
   }
 ]
