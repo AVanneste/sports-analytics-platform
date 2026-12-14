@@ -1,32 +1,139 @@
 {
-  "last_run_timestamp": "2026-12-13T05:08:18+00:00",
-  "date": "2026-12-13",
-  "duration_seconds": 391.1,
+  "last_run_timestamp": "2026-12-14T05:08:54+00:00",
+  "date": "2026-12-14",
+  "duration_seconds": 438.7,
   "status": "SUCCESS",
   "tennis": {
     "status": "SUCCESS",
-    "fixtures_synced": 17,
-    "predictions_logged": 17,
+    "fixtures_synced": 16,
+    "predictions_logged": 16,
     "prediction_failures": 0,
-    "reconciled": 3,
+    "reconciled": 4,
     "pending_unverified": 37,
     "retrain": {
-      "due": false,
-      "reason": "deployed models are current; feature state refreshed in memory",
-      "results": []
+      "due": true,
+      "reason": "weekly schedule",
+      "results": [
+        {
+          "circuit": "atp",
+          "status": "promoted",
+          "reason": "skill vs market +0.0102 (deployed +0.0098)"
+        },
+        {
+          "circuit": "wta",
+          "status": "promoted",
+          "reason": "skill vs market +0.0233 (deployed +0.0233)"
+        }
+      ]
     }
   },
   "football": {
     "status": "SUCCESS",
-    "fixtures_synced": 284,
-    "predictions_logged": 284,
+    "fixtures_synced": 213,
+    "predictions_logged": 213,
     "prediction_failures": 0,
     "reconciled": 0,
     "pending_unverified": 0,
     "retrain": {
-      "due": false,
-      "reason": "deployed models are current; feature state refreshed in memory",
-      "results": []
+      "due": true,
+      "reason": "weekly schedule",
+      "results": [
+        {
+          "league": "EPL",
+          "status": "promoted",
+          "reason": "skill vs market +0.0005 (deployed +0.0026)"
+        },
+        {
+          "league": "LaLiga",
+          "status": "promoted",
+          "reason": "skill vs market +0.0162 (deployed +0.0170)"
+        },
+        {
+          "league": "SerieA",
+          "status": "promoted",
+          "reason": "skill vs market +0.0117 (deployed +0.0119)"
+        },
+        {
+          "league": "Bundesliga",
+          "status": "promoted",
+          "reason": "skill vs market +0.0114 (deployed +0.0130)"
+        },
+        {
+          "league": "Ligue1",
+          "status": "promoted",
+          "reason": "skill vs market +0.0164 (deployed +0.0151)"
+        },
+        {
+          "league": "Belgium",
+          "status": "promoted",
+          "reason": "skill vs market +0.0109 (deployed +0.0109)"
+        },
+        {
+          "league": "Eredivisie",
+          "status": "promoted",
+          "reason": "skill vs market +0.0097 (deployed +0.0085)"
+        },
+        {
+          "league": "PrimeiraLiga",
+          "status": "promoted",
+          "reason": "skill vs market +0.0091 (deployed +0.0093)"
+        },
+        {
+          "league": "ScottishPrem",
+          "status": "promoted",
+          "reason": "skill vs market +0.0163 (deployed +0.0175)"
+        },
+        {
+          "league": "Championship",
+          "status": "promoted",
+          "reason": "skill vs market +0.0224 (deployed +0.0240)"
+        },
+        {
+          "league": "LeagueOne",
+          "status": "promoted",
+          "reason": "skill vs market +0.0214 (deployed +0.0211)"
+        },
+        {
+          "league": "LeagueTwo",
+          "status": "promoted",
+          "reason": "skill vs market +0.0200 (deployed +0.0199)"
+        },
+        {
+          "league": "ScottishChamp",
+          "status": "kept_current",
+          "reason": "candidate skill vs market +0.0229 is worse than the deployed +0.0102 by more than 0.005"
+        },
+        {
+          "league": "Bundesliga2",
+          "status": "promoted",
+          "reason": "skill vs market +0.0081 (deployed +0.0092)"
+        },
+        {
+          "league": "SerieB",
+          "status": "promoted",
+          "reason": "skill vs market +0.0209 (deployed +0.0214)"
+        },
+        {
+          "league": "LaLiga2",
+          "status": "promoted",
+          "reason": "skill vs market +0.0274 (deployed +0.0273)"
+        },
+        {
+          "league": "Ligue2",
+          "status": "promoted",
+          "reason": "skill vs market +0.0219 (deployed +0.0208)"
+        },
+        {
+          "league": "SuperLig",
+          "status": "promoted",
+          "reason": "skill vs market +0.0336 (deployed +0.0328)"
+        },
+        {
+          "league": "GreekSuperLeague",
+          "status": "kept_current",
+          "reason": "candidate skill vs market +0.0303 is worse than the deployed +0.0129 by more than 0.005"
+        }
+      ]
     }
   },
   "errors": []
