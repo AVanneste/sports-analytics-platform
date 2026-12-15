@@ -1,8 +1,10 @@
 {
  "Belgium": {
+  "antwerp": "St Truiden",
   "leuven": "OH Leuven",
   "raal la louviere": "RAAL La Louviere",
   "racing genk": "Genk",
+  "st truiden": "Antwerp",
   "standard liege": "Standard",
   "union sg": "St. Gilloise",
   "waasland-beveren": "Beveren",
@@ -55,6 +57,7 @@
   "chelsea": "Bournemouth",
   "coventry city": "Coventry",
   "crystal palace": "Man United",
+  "everton": "Man United",
   "hull city": "Hull",
   "ipswich": "Arsenal",
   "leeds": "Sunderland",
@@ -93,7 +96,9 @@
   "elche cf": "Elche",
   "espanyol": "Espanol",
   "malaga": "Malaga",
-  "racing santander": "Santander"
+  "racing santander": "Santander",
+  "sociedad": "Villarreal",
+  "villarreal": "Sociedad"
  },
  "LaLiga2": {
   "almeria": "Almeria",
@@ -101,6 +106,7 @@
   "castellon": "Castellon",
   "cd sabadell": "Sabadell",
   "cordoba": "Cordoba",
+  "eibar": "Granada",
   "fc andorra": "Andorra",
   "granada": "Valladolid",
   "rc celta fortuna": "Celta B",
@@ -151,11 +157,14 @@
   "angers": "Toulouse",
   "auxerre": "Rennes",
   "le havre": "Paris FC",
+  "le mans": "Lille",
   "le mans fc": "Le Mans",
+  "lorient": "Paris SG",
   "lyon": "Troyes",
   "marseille": "Nice",
   "nice": "Marseille",
   "paris fc": "Le Havre",
+  "paris sg": "Lorient",
   "rennes": "Auxerre",
   "toulouse": "Angers",
   "troyes": "Lorient"
@@ -206,13 +215,16 @@
   "torino": "Napoli"
  },
  "SerieB": {
+  "ascoli": "Benevento",
   "benevento": "Virtus Entella",
   "catanzaro": "Sudtirol",
   "cremonese": "Virtus Entella",
   "mantova": "Padova",
+  "modena": "Sudtirol",
   "padova": "Mantova",
   "sudtirol": "Catanzaro",
   "us avellino": "Avellino",
+  "vicenza": "Catanzaro",
   "virtus entella": "Benevento"
  },
  "SuperLig": {
