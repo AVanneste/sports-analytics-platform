@@ -1,112 +1,56 @@
 [
   {
-    "match_id": "WTA_Greet_Minnen_Lisa_Pigato_2026-12-18",
+    "match_id": "WTA_Zhang_Shuai_Ekaterina_Alexandrova_2026-12-19",
     "circuit": "WTA",
     "tourney_name": "Open BLS de Limoges",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "round": "Round of 32",
     "surface": "Hard",
-    "p1_name": "Greet Minnen",
-    "p2_name": "Lisa Pigato",
-    "best_of": 3,
-    "status": "Scheduled",
-    "is_real_schedule": true,
-    "p1_odds": 1.32,
-    "p2_odds": 3.2,
-    "reference_odds": {},
-    "belgian_books": {
-      "napoleon": {
-        "p1_odds": 1.32,
-        "p2_odds": 3.2
-      }
-    },
-    "price_books": {
-      "p1_odds": "napoleon",
-      "p2_odds": "napoleon"
-    },
-    "better_elsewhere": {},
-    "bookmaker": "Napoleon"
-  },
-  {
-    "match_id": "WTA_Jessika_Ponchet_Joanna_Garland_2026-12-18",
-    "circuit": "WTA",
-    "tourney_name": "Open BLS de Limoges",
-    "date": "2026-12-18",
-    "round": "Round of 32",
-    "surface": "Hard",
-    "p1_name": "Jessika Ponchet",
-    "p2_name": "Joanna Garland",
-    "best_of": 3,
-    "status": "Scheduled",
-    "is_real_schedule": true,
-    "p1_odds": 2.7,
-    "p2_odds": 1.43,
-    "reference_odds": {},
-    "belgian_books": {
-      "napoleon": {
-        "p1_odds": 2.7,
-        "p2_odds": 1.43
-      }
-    },
-    "price_books": {
-      "p1_odds": "napoleon",
-      "p2_odds": "napoleon"
-    },
-    "better_elsewhere": {},
-    "bookmaker": "Napoleon"
-  },
-  {
-    "match_id": "WTA_Jenny_Lim_Zhang_Shuai_2026-12-18",
-    "circuit": "WTA",
-    "tourney_name": "Open BLS de Limoges",
-    "date": "2026-12-18",
-    "round": "Round of 32",
-    "surface": "Hard",
-    "p1_name": "Jenny Lim",
-    "p2_name": "Zhang Shuai",
-    "best_of": 3,
-    "status": "Scheduled",
-    "is_real_schedule": true,
-    "p1_odds": 6.7,
-    "p2_odds": 1.08,
-    "reference_odds": {},
-    "belgian_books": {
-      "napoleon": {
-        "p1_odds": 6.7,
-        "p2_odds": 1.08
-      }
-    },
-    "price_books": {
-      "p1_odds": "napoleon",
-      "p2_odds": "napoleon"
-    },
-    "better_elsewhere": {},
-    "bookmaker": "Napoleon"
-  },
-  {
-    "match_id": "WTA_Alice_Tubello_Ekaterina_Alexandrova_2026-12-18",
-    "circuit": "WTA",
-    "tourney_name": "Open BLS de Limoges",
-    "date": "2026-12-18",
-    "round": "Round of 32",
-    "surface": "Hard",
-    "p1_name": "Alice Tubello",
+    "p1_name": "Zhang Shuai",
     "p2_name": "Ekaterina Alexandrova",
     "best_of": 3,
     "status": "Scheduled",
     "is_real_schedule": true,
-    "p1_odds": 4.5,
-    "p2_odds": 1.17,
+    "p2_odds": 1.4,
+    "p1_odds": 2.82,
     "reference_odds": {},
     "belgian_books": {
       "napoleon": {
-        "p1_odds": 4.5,
-        "p2_odds": 1.17
+        "p1_odds": 2.82,
+        "p2_odds": 1.4
       }
     },
     "price_books": {
-      "p1_odds": "napoleon",
-      "p2_odds": "napoleon"
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
+    },
+    "better_elsewhere": {},
+    "bookmaker": "Napoleon"
+  },
+  {
+    "match_id": "WTA_Greet_Minnen_Joanna_Garland_2026-12-19",
+    "circuit": "WTA",
+    "tourney_name": "Open BLS de Limoges",
+    "date": "2026-12-19",
+    "round": "Round of 32",
+    "surface": "Hard",
+    "p1_name": "Greet Minnen",
+    "p2_name": "Joanna Garland",
+    "best_of": 3,
+    "status": "Scheduled",
+    "is_real_schedule": true,
+    "p2_odds": 1.68,
+    "p1_odds": 2.12,
+    "reference_odds": {},
+    "belgian_books": {
+      "napoleon": {
+        "p1_odds": 2.12,
+        "p2_odds": 1.68
+      }
+    },
+    "price_books": {
+      "p2_odds": "napoleon",
+      "p1_odds": "napoleon"
     },
     "better_elsewhere": {},
     "bookmaker": "Napoleon"
