@@ -294865,9 +294865,9 @@
   {
     "match_id": "WTA_Joanna_Garland_Ekaterina_Alexandrova_2026-12-20",
     "created_at": "2026-12-20T05:02:29+00:00",
-    "status": "PENDING",
-    "actual_winner": null,
-    "score": null,
+    "status": "NO_BET",
+    "actual_winner": "Ekaterina Alexandrova",
+    "score": "7-6(5) 4-6 6-3",
     "pnl": 0.0,
     "flat_pnl": 0.0,
     "circuit": "WTA",
@@ -295046,6 +295046,20 @@
     "updated_at": "2026-12-20T05:02:29+00:00",
     "opening_p1_odds": 2.52,
     "opening_p2_odds": 1.52,
-    "first_pick": null
+    "first_pick": null,
+    "graded_at": "2026-12-21T05:03:13+00:00",
+    "predicted_fav": "Ekaterina Alexandrova",
+    "fav_prob": 62.4,
+    "model_correct": true,
+    "correct_winner": true,
+    "correct_sets_at_least_1": true,
+    "actual_games": 32,
+    "games_line": 25.5,
+    "exp_total_games": 24.4,
+    "correct_games_ou": false,
+    "game_error": 7.6,
+    "correct_deciding_set": true,
+    "stake": 0.0,
+    "is_value_bet": false
   }
 ]
