@@ -112,3 +112,26 @@ def test_the_score_trial_compares_equal_numbers_and_waits_for_enough_alerts():
     text = compare(df, 0.045)
     assert "200 alerts each (0% the same)" in text and "Live score: closing value +2.0%" in text and "New score: closing value +4.0%" in text
     assert "too few" in compare(df.head(100), 0.045)
+
+
+def _bet(event, line, stake, edge, start="2026-12-24T19:00:00Z"):
+    return {**ALERT, "event_id": event, "line": line, "stake": stake, "edge": edge, "ev": 0.06, "start": start}
+
+
+def test_alerts_are_ranked_by_value_and_capped_per_bet_and_match():
+    settings = {"max_stake_pct": 2.0, "max_match_pct": 4.0, "max_alerts_per_run": 15}
+    state = {"exposure": {"9": {"start": "2026-12-24T09:00:00Z", "bets": {"x": 0.02}}}}
+    first = odds_alerts.rank_and_cap([_bet(1, 1.5, 0.010, 0.05), _bet(1, 2.5, 0.045, 0.08), _bet(1, 3.5, 0.018, 0.06)], state, settings, NOW)
+    assert [(a["line"], round(a["stake"], 4)) for a in first] == [(2.5, 0.02), (3.5, 0.018), (1.5, 0.002)]  # 4% in all
+    assert first[2]["full_stake"] == 0.010 and "full_stake" not in first[0] and list(state["exposure"]) == ["1"]
+    state = json.loads(json.dumps(state))  # the state goes through JSON between runs
+    again, other, new = (odds_alerts.rank_and_cap([b], state, settings, NOW)[0] for b in (_bet(1, 2.5, 0.05, 0.09), _bet(2, 2.5, 0.01, 0.05), _bet(1, 4.5, 0.01, 0.05)))
+    assert again["stake"] == 0.02 and other["stake"] == 0.01 and new["stake"] < 1e-9  # a repeat replaces itself, a new line has no room
+
+
+def test_alerts_too_close_to_the_start_are_collected_but_not_sent():
+    file = json.loads(odds_alerts.SETTINGS.read_text())
+    settings = {k: v for k, v in file.items() if k != "collect"}
+    soon, later = (_bet(i, 2.5, 0.01, 0.05, start=f"2026-12-24T10:0{m}:00Z") for i, m in ((1, 2), (2, 4)))
+    sent, rows = odds_alerts.plan_alerts([soon, later], {}, {}, file["collect"], settings, NOW, min_ev=0.04)
+    assert [a["event_id"] for a in sent] == [2] and {(r["event_id"], r["sent"]) for r in rows} == {(1, False), (2, True)}

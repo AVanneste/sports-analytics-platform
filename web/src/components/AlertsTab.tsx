@@ -71,7 +71,7 @@ export const AlertsTab: React.FC<{ data: AlertsData | null; error: string | null
           <p><b>EV at close</b> (CLV): the same price against Pinnacle's last price before kick-off. The closing price is the sharpest estimate there is, so alerts that keep beating it are real value, whatever the results of a few bets.</p>
           <p><b>ROI (settled)</b>: the real return at flat stakes once results are in (settled hourly from final scores; player props are not settled). It swings a lot on a few hundred bets: closing value is the steadier signal, the ROI is the check that it is real.</p>
           <p><b>EV now</b> (open alerts): against Pinnacle's latest price. If it has fallen, the market moved your way; it is still worth betting only while the book keeps the price.</p>
-          <p><b>Stake</b>: quarter-Kelly share of the bankroll (capped at 5%); with /set bankroll 500 the Telegram alerts also show euros (kept private, so not here).</p>
+          <p><b>Stake</b>: quarter-Kelly share of the bankroll (capped at 2% a bet and 4% a match); with /set bankroll 500 the Telegram alerts also show euros (kept private, so not here).</p>
           <p>Settings (EV, odds, sports, books, bankroll…) are changed by messaging the Telegram bot: /settings, /set, /reset.</p>
         </div>
       )}
