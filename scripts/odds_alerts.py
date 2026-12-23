@@ -102,6 +102,30 @@ def score_edges(edges: List[Dict], drops: Dict, model: Optional[Dict], now: date
             e["stake"] = kelly_fraction((1 + e["edge"]) / e["price"], e["price"])
 
 
+def minutes_to_start(edge: Dict, now: datetime) -> float:
+    return (datetime.fromisoformat(edge["start"].replace("Z", "+00:00")) - now).total_seconds() / 60
+
+
+def rank_and_cap(alerts: List[Dict], state: Dict, settings: Dict, now: datetime) -> List[Dict]:
+    """The alerts worth most first (stake x expected edge), each stake capped at ``max_stake_pct`` and the first
+    ``max_alerts_per_run`` (the ones sent) also at what ``max_match_pct`` leaves after the match's earlier alerts:
+    bets on one match win and lose together. ``state["exposure"]`` remembers those until the match starts; a
+    repeated alert replaces its own earlier stake. A lowered stake keeps the original in ``full_stake``."""
+    cap, match_cap = settings.get("max_stake_pct", 5.0) / 100, settings.get("max_match_pct", 100.0) / 100
+    exposure = state["exposure"] = {k: v for k, v in state.get("exposure", {}).items() if minutes_to_start(v, now) > 0}
+    for a in alerts:
+        a["stake"] = min(a["stake"], cap)
+    alerts = sorted(alerts, key=lambda a: a["stake"] * (a["ev"] if a.get("edge") is None else a["edge"]), reverse=True)
+    for a in alerts[:settings["max_alerts_per_run"]]:
+        match = exposure.setdefault(str(a["event_id"]), {"start": a["start"], "bets": {}})
+        key = json.dumps(selection_key(a))
+        left = max(0.0, match_cap - sum(v for k, v in match["bets"].items() if k != key))
+        if left < a["stake"]:
+            a["full_stake"], a["stake"] = a["stake"], left
+        match["bets"][key] = a["stake"]
+    return alerts
+
+
 def plan_alerts(edges: List[Dict], drops: Dict, state: Dict, collect: Dict, settings: Dict, now: datetime,
                 min_ev: float, model: Optional[Dict] = None) -> Tuple[List[Dict], List[Dict]]:
     """(alerts for the user, every row to track and archive; the first ``max_alerts_per_run`` alerts are sent). Everything the ``collect`` settings allow is
@@ -113,10 +137,12 @@ def plan_alerts(edges: List[Dict], drops: Dict, state: Dict, collect: Dict, sett
     candidates = select_alerts(edges, drops, state.setdefault("sent", {}), min_ev=collect["min_ev_pct"] / 100, now=now,
                                drop_min_ev=collect.get("drop_min_ev_pct", 0.0) / 100)
     min_edge = settings.get("min_edge_pct", 0.0) / 100
-    mine = [e for e in edges if wanted(e, settings) and e["ev"] < settings["max_ev_pct"] / 100
+    soonest = settings.get("min_minutes_to_start", 0)  # nobody gets a bet on in less
+    mine = [e for e in edges if wanted(e, settings) and e["ev"] < settings["max_ev_pct"] / 100 and minutes_to_start(e, now) >= soonest
             and (model is None or (e.get("edge") is not None and e["edge"] >= min_edge))]
     received = select_alerts(mine, drops if settings["drop_alerts"] else {}, state.setdefault("received", {}), min_ev=min_ev,
                              now=now, drop_min_ev=settings.get("drop_min_ev_pct", 2.0) / 100)
+    received = rank_and_cap(received, state, settings, now)
     sent_keys = {selection_key(a) for a in received[:settings["max_alerts_per_run"]]}  # beyond the cap: "…and N more"
     rows = [{**a, "sent": True} for a in received if selection_key(a) in sent_keys]
     rows += [{**a, "sent": False} for a in candidates if selection_key(a) not in sent_keys]
@@ -280,6 +306,8 @@ def describe(alert: Dict, bankroll: float = 0) -> str:
              f"fair {alert['fair_odds']:.2f} · EV {alert['ev']:+.1%}"
              + (f" · expected edge {alert['edge']:+.1%}" if alert.get("edge") is not None else "")
              + f" · {stake_text(alert['stake'], bankroll)} · Pin limit {alert['limit']}"]
+    if alert.get("full_stake"):
+        lines.append(f"⚖️ Stake lowered: your earlier alerts on this match already use the match limit. If you skipped them: {stake_text(alert['full_stake'], bankroll)}")
     if alert.get("dropped_from"):
         lines.append(f"📉 Pinnacle fair {1 / alert['dropped_from']:.2f} → {alert['fair_odds']:.2f}")
     if alert.get("league"):
@@ -374,7 +402,7 @@ def run_once(args: argparse.Namespace, state: Dict, now: datetime, report: Dict)
         return
     deliver(alerts[:cap], settings.get("bankroll") or 0, state, now)
     if len(alerts) > cap:
-        send([f"…and {len(alerts) - cap} more (EV {alerts[cap]['ev']:+.1%} down to {alerts[-1]['ev']:+.1%})"])
+        send([f"…and {len(alerts) - cap} more worth less"])
     closed = track_closing(state.setdefault("open", {}), rows, fair, now, prices, starts)
     if args.archive and closed:
         logging.info(f"{len(closed)} alerts closed, logged to {append_rows(closed, ALERT_COLUMNS, args.archive)}")
