@@ -17,7 +17,7 @@ from sports_common.secrets import get_secret, is_usable_key, redact
 logger = logging.getLogger(__name__)
 
 CACHE = Path(__file__).resolve().parent.parent / "cache" / "team_news.json"
-MODEL = "gemini-flash-latest"  # Google's alias for the current Flash model (older names get retired)
+MODEL = "gemini-flash-lite-latest"  # alias for the current Flash-Lite: about a tenth of Flash's cost, and Flash doubles on 1 Jan 2027
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 HOURS_AHEAD = 48
 MAX_AGE_HOURS = 20
