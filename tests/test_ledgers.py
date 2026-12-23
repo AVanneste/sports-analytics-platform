@@ -215,6 +215,18 @@ def _tn_pred(**overrides):
     return item
 
 
+def test_tennis_predictions_without_a_result_are_voided_after_four_weeks(tmp_path):
+    from datetime import date
+    from tennis_core.data.auto_reconcile import void_unplayed
+    tracker = _tn_tracker(tmp_path)
+    tracker.log_prediction(_tn_pred(match_id="old"))
+    tracker.log_prediction(_tn_pred(match_id="new", p1_name="Iga Swiatek"))
+    by_id = {p["match_id"]: p for p in tracker.predictions}
+    by_id["old"]["date"], by_id["new"]["date"] = "2026-11-24", "2026-11-25"
+    assert void_unplayed(tracker, today=date(2026, 12, 23)) == 1
+    assert (by_id["old"]["status"], by_id["old"]["pnl"], by_id["new"]["status"]) == ("VOID", 0.0, "PENDING")
+
+
 def test_tennis_bet_settles_with_kelly_and_flat_pnl_and_is_final(tmp_path):
     tracker = _tn_tracker(tmp_path)
     tracker.log_prediction(_tn_pred())

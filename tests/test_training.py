@@ -165,7 +165,7 @@ def test_understat_xg_joins_by_learnt_team_names():
                                      "Manchester United", "Manchester United"],
                        "away_team": ["Arsenal", "Chelsea", "Arsenal", "Chelsea", "Wolverhampton Wanderers"],
                        "home_xg": [1.2, 0.4, 1.1, 1.9, 2.5], "away_xg": [1.4, 2.8, 0.9, 1.7, 0.6],
-                       "home_goals": [0, 0, 1, 2, 3], "away_goals": [1, 4, 1, 2, 0]})
+                       "home_goals": [0, 0, 1, 2, 3], "away_goals": [1, 4, 1, 2, 0], "match_id": pd.NA})
     out = attach_xg(fd, "EPL", xg=us)
     assert out["HxG"].tolist()[:5] == [1.2, 0.4, 1.1, 1.9, 2.5]  # the day-late Wolves game still joins
     assert np.isnan(out["HxG"].iloc[5])  # Understat has no row for the last game
