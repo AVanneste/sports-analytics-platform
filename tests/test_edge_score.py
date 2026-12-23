@@ -109,3 +109,11 @@ def test_price_move_features_separate_pinnacle_steam_from_book_lengthening():
     steam = pd.DataFrame([{**base, "pin_move": 0.05, "book_move": 0.0}])
     book_up = pd.DataFrame([{**base, "pin_move": 0.0, "book_move": 0.05}])
     assert predict(model, steam).iloc[0] > predict(model, book_up).iloc[0]
+
+
+def test_a_blank_drop_in_the_archive_is_no_drop():
+    from sports_common.edge_score import design
+    base = {"sport": "Tennis", "market": "total", "units": "Games", "period": 0, "hrs": 3.0, "limit": 500, "ev": 0.04, "book": "unibet"}
+    archive = design(pd.DataFrame([{**base, "dropped_from": ""}, {**base, "dropped_from": "2.1"}]))  # CSV text
+    live = design(pd.DataFrame([{**base, "dropped_from": None}, {**base, "dropped_from": 2.1}]))
+    assert archive["drop"].tolist() == live["drop"].tolist() == [0.0, 1.0]
