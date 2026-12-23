@@ -40,7 +40,8 @@ def design(df: pd.DataFrame, columns: Optional[List[str]] = None) -> pd.DataFram
     seg = df.apply(segment, axis=1)
     main = (df["units"].fillna("").astype(str) == "") & (df["period"].fillna(0).astype(int) == 0)
     side = (df["sport"] == "Soccer") & main & df["market"].isin(["moneyline", "spread"])
-    drop = df["dropped_from"].notna().astype(float)
+    # archive rows are CSV text, where "no drop" is "": read as text it made every training row a drop until 23 Dec 2026
+    drop = pd.to_numeric(df["dropped_from"], errors="coerce").notna().astype(float)
     hrs = df["hrs"]
     X = pd.get_dummies(seg, prefix="seg").astype(float)
     for sport in ("Soccer", "Tennis", "Basketball", "Hockey", "Volleyball", "Handball",
