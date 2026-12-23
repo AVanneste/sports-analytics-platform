@@ -20,27 +20,33 @@ CHOICES = {"sports": ["Soccer", "Tennis", "Basketball", "Hockey", "Volleyball", 
 CHOICES["skip"] = [f"{s}:{m}" for s in CHOICES["sports"] for m in CHOICES["markets"]]
 HELP = ("Commands: /settings · /set <name> <value> (e.g. /set min_ev_pct 3, /set corners off, "
         "/set sports Soccer Tennis, /set skip Soccer:moneyline Basketball:spread, /set skip none, "
-        "/set min_pinnacle_limit Soccer 500) · /reset")
+        "/set min_pinnacle_limit Soccer 500) · /reset · /bets shows your real profit. "
+        "Log a bet by replying to its alert with your stake (10, or 10 1.95 for another price)")
 
 
-def read_commands(offset: int) -> Tuple[List[str], int]:
-    """Texts sent by the owner's chat since ``offset``, and the next offset."""
+def read_commands(offset: int) -> Tuple[List[str], List[Tuple[int, str]], int]:
+    """Since ``offset``: the texts sent by the owner's chat, the replies to a message as (its id, text)
+    (sports_common/bets.py), and the next offset."""
     token, chat = get_secret("TELEGRAM_BOT_TOKEN"), get_secret("TELEGRAM_CHAT_ID")
     if not token or not chat:
-        return [], offset
+        return [], [], offset
     try:
         r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", params={"offset": offset, "timeout": 0}, timeout=20)
         r.raise_for_status()
         updates = r.json().get("result", [])
     except requests.RequestException as e:
         raise RuntimeError(f"Telegram getUpdates failed: {type(e).__name__}") from None
-    texts = []
+    texts, replies = [], []
     for update in updates:
         offset = max(offset, update["update_id"] + 1)
         message = update.get("message") or {}
         if str((message.get("chat") or {}).get("id")) == str(chat) and message.get("text"):
-            texts.append(message["text"].strip())
-    return texts, offset
+            text, original = message["text"].strip(), message.get("reply_to_message")
+            if original and not text.startswith("/"):
+                replies.append((original["message_id"], text))
+            else:
+                texts.append(text)
+    return texts, replies, offset
 
 
 def _value(name: str, default, words: List[str]):

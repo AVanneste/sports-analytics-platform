@@ -40,6 +40,15 @@ jobs:
           ref: odds-archive
           path: odds_archive
 
+      - name: 🔒 Check out the private bet log
+        # real stakes and the bankroll (sports_common/bets.py); without it the alerts still go out
+        continue-on-error: true
+        uses: actions/checkout@v5
+        with:
+          repository: AVanneste/betting-private
+          ssh-key: ${{ secrets.BETS_DEPLOY_KEY }}
+          path: bets_private
+
       - name: 🐍 Set up Python 3.14
         uses: actions/setup-python@v6
         with:
@@ -69,7 +78,26 @@ jobs:
           if [ -n "$INPUT_MIN_EV" ]; then
             EXTRA_ARGS="--min-ev $INPUT_MIN_EV"
           fi
-          python scripts/odds_alerts.py $EXTRA_ARGS --loop-minutes 9 --every 45 --archive odds_archive/snapshots/alerts --overrides odds_archive/settings_overrides.json --web-out odds_archive/web/alerts.json --edge-model odds_archive/edge_model.json
+          python scripts/odds_alerts.py $EXTRA_ARGS --loop-minutes 9 --every 45 --archive odds_archive/snapshots/alerts --overrides odds_archive/settings_overrides.json --web-out odds_archive/web/alerts.json --edge-model odds_archive/edge_model.json --private bets_private
+
+      - name: 🔒 Save the bet log
+        if: always() && hashFiles('bets_private/README.md') != ''
+        working-directory: bets_private
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in bets.csv settings.json; do [ -f "$f" ] && git add "$f" || true; done
+          if git diff --staged --quiet; then exit 0; fi
+          git commit -q -m "bets"
+          for attempt in 1 2 3; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep 5
+          done
+          curl -s -o /dev/null -X POST "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" -d chat_id="$TELEGRAM_CHAT_ID" -d text="⚠️ Bets logged in the last 10 minutes were not saved: please reply to those alerts again."
+          exit 1
 
       - name: 📒 Push closed alerts and Telegram settings
         # also after a failed scan step: alerts closed by its earlier scans are in the files and the saved state

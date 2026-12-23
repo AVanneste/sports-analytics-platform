@@ -14,7 +14,7 @@ export interface ClosedAlert extends Omit<OpenAlert, 'fair_prob_now' | 'ev_now' 
 export interface Summary { alerts: number; ev_sent_pct?: number; ev_close_pct?: number; beat_close_pct?: number; settled?: number; roi_pct?: number | null }
 export interface Group extends Summary { group: string }
 export interface AlertsData {
-  generated_at: string; bankroll?: number; open: OpenAlert[]; summary: Summary; recent: ClosedAlert[];
+  generated_at: string; open: OpenAlert[]; summary: Summary; recent: ClosedAlert[];
   by_sport: Group[]; by_market: Group[]; by_book: Group[]; by_kind: Group[];
 }
 

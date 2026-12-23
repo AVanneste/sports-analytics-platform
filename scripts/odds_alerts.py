@@ -29,6 +29,7 @@ import csv
 import gzip
 import json
 import logging
+import math
 import os
 import tempfile
 import time
@@ -50,7 +51,8 @@ from sports_common.edges import (ALERT_COLUMNS, book_prices, fair_prices, find_e
                                  track_drops, web_payload)
 from sports_common.bot_settings import apply as apply_commands
 from sports_common.bot_settings import read_commands
-from sports_common.notify import send
+from sports_common import bets
+from sports_common.notify import send, send_one
 from sports_common.odds_archive import append_rows
 from sports_common.matching import match_by_players, match_events, unique_events
 from sports_common.settle import KEY as RESULT_KEY
@@ -242,6 +244,17 @@ def stake_text(stake: float, bankroll: float) -> str:
     return f"stake €{stake * bankroll:.0f} ({stake:.1%})" if bankroll else f"stake {stake:.1%}"
 
 
+KEEP_EDGE = 0.02  # "good down to": the price at which this much expected edge is left
+
+
+def lowest_price(price: float, edge: Optional[float]) -> Optional[float]:
+    """The lowest price still worth taking when the alerted one is gone; None without a proven edge or any room."""
+    if edge is None:
+        return None
+    floor = math.ceil(round(100 * price * (1 + KEEP_EDGE) / (1 + edge), 6)) / 100
+    return floor if floor < price else None
+
+
 def describe(alert: Dict, bankroll: float = 0) -> str:
     """game, pick @ best book (other books), fair price, EV, quarter-Kelly stake, Pinnacle limit and drop."""
     who = {"home": alert["home"], "away": alert["away"]}.get(alert.get("side") or alert["selection"], alert["selection"])
@@ -259,10 +272,11 @@ def describe(alert: Dict, bankroll: float = 0) -> str:
     period = period_label(alert["sport"], alert["period"])
     scope = ", ".join(filter(None, [alert.get("units") and alert["units"].lower(), period]))
     kickoff = datetime.fromisoformat(alert["start"].replace("Z", "+00:00")).astimezone(BRUSSELS)
+    floor = lowest_price(alert["price"], alert.get("edge"))
     others = ", ".join(f"{b.capitalize()} {p:.2f}" for b, p in sorted(alert["books"].items(), key=lambda bp: -bp[1]) if b != alert["book"])
     lines = [f"{ICONS.get(alert['sport'], '•')} {alert['home']} – {alert['away']} · {kickoff:%a %d/%m %H:%M}",
              f"{pick}{' (' + scope + ')' if scope else ''} @ {alert['price']:.2f} {alert['book'].capitalize()}"
-             + (f" ({others})" if others else ""),
+             + (f" · good down to {floor:.2f}" if floor else "") + (f" ({others})" if others else ""),
              f"fair {alert['fair_odds']:.2f} · EV {alert['ev']:+.1%}"
              + (f" · expected edge {alert['edge']:+.1%}" if alert.get("edge") is not None else "")
              + f" · {stake_text(alert['stake'], bankroll)} · Pin limit {alert['limit']}"]
@@ -287,6 +301,50 @@ class DeliveryFailed(Exception):
     """Telegram did not take a scan's alerts: that scan's state must not be kept, so they are sent again."""
 
 
+def answer(args: argparse.Namespace, state: Dict, commands: List[str], replies: List[Tuple[int, str]], defaults: Dict,
+           overrides: Dict, now: datetime) -> Dict:
+    """Carry out the owner's Telegram commands and bet replies; returns the public setting overrides. Bets and
+    the bankroll only ever go to ``args.private`` (this repository and its branches are public)."""
+    said = []
+    if (replies or any(c.lower().startswith("/bets") for c in commands)) and not args.private:
+        said.append("⚠️ The private bet log is not available right now: nothing was saved, try again later.")
+    elif args.private:
+        said += [bets.log_reply(args.private, mid, text, state.get("msgs", {}).get(str(mid)), now.isoformat(timespec="seconds"))
+                 for mid, text in replies]
+        if any(c.lower().startswith("/bets") for c in commands):
+            said.append(bets.summary(args.private, args.archive))
+    commands = [c for c in commands if not c.lower().startswith("/bets")]
+    if commands:
+        private = bets.read_settings(args.private)
+        merged, answers = apply_commands(commands, defaults, {**overrides, **private})
+        said += answers
+        overrides = {k: v for k, v in merged.items() if k not in bets.PRIVATE_SETTINGS}
+        args.overrides.parent.mkdir(parents=True, exist_ok=True)
+        args.overrides.write_text(json.dumps(overrides, indent=1))
+        secret = {k: v for k, v in merged.items() if k in bets.PRIVATE_SETTINGS}
+        if args.private:
+            bets.write_settings(args.private, secret)
+        elif secret:
+            said.append("⚠️ The bankroll was not saved: private storage is not available right now.")
+    if said:
+        send(said)
+    return overrides
+
+
+def deliver(alerts: List[Dict], bankroll: float, state: Dict, now: datetime) -> None:
+    """Send each alert as its own message and remember its id for a few days, so a reply can log a bet on it."""
+    old = (now - timedelta(days=4)).isoformat(timespec="seconds").replace("+00:00", "Z")
+    messages = state["msgs"] = {k: a for k, a in state.get("msgs", {}).items() if a["captured_at"] > old}
+    stamp = now.isoformat(timespec="seconds").replace("+00:00", "Z")  # as in edges.track_closing
+    for i, alert in enumerate(alerts):
+        if i:
+            time.sleep(1)  # Telegram allows about one message a second in a chat
+        message_id = send_one(describe(alert, bankroll))
+        if message_id is None:
+            raise DeliveryFailed(f"alert {i + 1} of {len(alerts)}")
+        messages[str(message_id)] = {**{k: alert.get(k) for k in bets.ALERT_KEY + ("start", "book", "edge", "price")}, "captured_at": stamp}
+
+
 def run_once(args: argparse.Namespace, state: Dict, now: datetime, report: Dict) -> None:
     """One scan: the bot's commands, the settings, every book against Pinnacle, the user's alerts, the
     closing-price tracking, the archive and the app's payload. ``state`` is updated in place."""
@@ -297,16 +355,12 @@ def run_once(args: argparse.Namespace, state: Dict, now: datetime, report: Dict)
     overrides.pop("collect", None)
     if args.overrides and not args.dry_run:
         try:
-            commands, state["tg_offset"] = read_commands(state.get("tg_offset", 0))
+            commands, replies, state["tg_offset"] = read_commands(state.get("tg_offset", 0))
         except Exception as e:  # never let the bot's inbox stop the alerts
             logging.warning(f"Telegram commands unavailable: {type(e).__name__}")
-            commands = []
-        if commands:
-            overrides, replies = apply_commands(commands, defaults, overrides)
-            args.overrides.parent.mkdir(parents=True, exist_ok=True)
-            args.overrides.write_text(json.dumps(overrides, indent=1))
-            send(replies)
-    settings = {**defaults, **overrides}
+            commands, replies = [], []
+        overrides = answer(args, state, commands, replies, defaults, overrides, now)
+    settings = {**defaults, **overrides, **bets.read_settings(args.private)}
     min_ev = args.min_ev if args.min_ev is not None else settings["min_ev_pct"] / 100
     edges, fair, matched_games, prices, starts = scan(args.napoleon_hours, now, collect, report)
     track_moves(state.setdefault("book", {}), prices, fair, edges, now)
@@ -315,14 +369,12 @@ def run_once(args: argparse.Namespace, state: Dict, now: datetime, report: Dict)
     alerts, rows = plan_alerts(edges, drops, state, collect, settings, now, min_ev, model)
     logging.info(f"{len(rows)} candidates collected, {len(alerts)} for you, {len(drops)} Pinnacle drops")
     cap = settings["max_alerts_per_run"]
-    messages = [describe(a, settings.get("bankroll") or 0) for a in alerts[:cap]]
-    if len(alerts) > cap:
-        messages.append(f"…and {len(alerts) - cap} more (EV {alerts[cap]['ev']:+.1%} down to {alerts[-1]['ev']:+.1%})")
     if args.dry_run:
-        print("\n\n".join(messages))
+        print("\n\n".join(describe(a) for a in alerts[:cap]))
         return
-    if messages and not send(messages):
-        raise DeliveryFailed(f"{len(messages)} messages")
+    deliver(alerts[:cap], settings.get("bankroll") or 0, state, now)
+    if len(alerts) > cap:
+        send([f"…and {len(alerts) - cap} more (EV {alerts[cap]['ev']:+.1%} down to {alerts[-1]['ev']:+.1%})"])
     closed = track_closing(state.setdefault("open", {}), rows, fair, now, prices, starts)
     if args.archive and closed:
         logging.info(f"{len(closed)} alerts closed, logged to {append_rows(closed, ALERT_COLUMNS, args.archive)}")
@@ -355,8 +407,7 @@ def run_once(args: argparse.Namespace, state: Dict, now: datetime, report: Dict)
             for k in ("units", "side", "league"):
                 row[k] = row.get(k) or None
         args.web_out.parent.mkdir(parents=True, exist_ok=True)
-        payload = {**web_payload(state["open"], history, now), "bankroll": settings.get("bankroll") or 0}
-        args.web_out.write_text(json.dumps(payload, allow_nan=False))
+        args.web_out.write_text(json.dumps(web_payload(state["open"], history, now), allow_nan=False))
 
 
 def save_state(state: Dict, path: Path) -> None:
@@ -436,7 +487,10 @@ def main() -> None:
     parser.add_argument("--archive", type=Path, help="log closed alerts here (the odds-archive checkout)")
     parser.add_argument("--loop-minutes", type=float, default=0, help="scan back to back for this long (0: one scan)")
     parser.add_argument("--every", type=float, default=60, help="seconds between scan starts in a loop (at least)")
+    parser.add_argument("--private", type=Path, help="checkout of the private repository with the owner's bets and bankroll")
     args = parser.parse_args()
+    if args.private and not (args.private / "README.md").exists():  # its checkout failed: alerts go on without it
+        args.private = None
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
     install_log_redaction()
     state = load_state(args.state)
