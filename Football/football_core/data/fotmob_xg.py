@@ -1,9 +1,10 @@
-"""Match-level expected goals (Opta xG) from FotMob for the leagues Understat does not cover.
+"""Match-level expected goals (Opta xG) from FotMob.
 
 A league season's fixture page embeds every match (id, date, teams, score) in its __NEXT_DATA__
 JSON. Each played match's team xG comes from FotMob's public match-details JSON. Matches are cached
-per league under data/raw/xg/ in the Understat layout (plus FotMob's match id, so a match is fetched
-once), and ``xg_scraper.attach_xg`` joins them to the football-data matches the same way.
+per league under data/raw/xg/ with FotMob's match id, so a match is fetched once, and
+``xg_scraper.attach_xg`` joins them to the football-data matches. The top five leagues' rows without a
+match id are Understat's (2014 to 31 Oct 2026, when that site went offline); FotMob continues from there.
 """
 import json
 import logging
@@ -21,7 +22,9 @@ from football_core.config import RAW_DATA_DIR
 logger = logging.getLogger(__name__)
 
 FOTMOB_LEAGUES = {"Belgium": (40, "first-division-a"), "Eredivisie": (57, "eredivisie"),
-                  "PrimeiraLiga": (61, "liga-portugal"), "ScottishPrem": (64, "premiership")}
+                  "PrimeiraLiga": (61, "liga-portugal"), "ScottishPrem": (64, "premiership"),
+                  "EPL": (47, "premier-league"), "LaLiga": (87, "laliga"), "SerieA": (55, "serie"),
+                  "Bundesliga": (54, "bundesliga"), "Ligue1": (53, "ligue-1")}
 FIRST_SEASON = 2020  # enough history for the ratings' time decay before the backtest windows
 RECHECK_DAYS = 7  # a recent match without xG is fetched again for this long (stats can arrive late)
 XG_DIR = RAW_DATA_DIR / "xg"
@@ -115,7 +118,7 @@ def load_fotmob_xg(league_key: str) -> pd.DataFrame:
     path = XG_DIR / f"{league_key}.csv"
     if not path.exists():
         return pd.DataFrame(columns=COLUMNS)
-    return pd.read_csv(path)
+    return pd.read_csv(path).reindex(columns=COLUMNS).astype({"match_id": "Int64"})
 
 
 def update_fotmob_xg(seasons: Optional[Iterable[int]] = None, leagues: Optional[Iterable[str]] = None,
@@ -130,10 +133,11 @@ def update_fotmob_xg(seasons: Optional[Iterable[int]] = None, leagues: Optional[
         todo = list(seasons) if seasons is not None else (
             [current_season(today)] if not cached.empty else list(range(FIRST_SEASON, current_season(today) + 1)))
         recheck_from = (today - pd.Timedelta(days=RECHECK_DAYS)).strftime("%Y-%m-%d")
-        done = set(cached.loc[cached["home_xg"].notna() | (cached["date"] < recheck_from), "match_id"].astype(int))
+        done = set(cached.loc[cached["home_xg"].notna() | (cached["date"] < recheck_from), "match_id"].dropna().astype(int))
+        understat_to = cached.loc[cached["match_id"].isna(), "date"].max() if cached["match_id"].isna().any() else ""
         for season in todo:
             try:
-                matches = [m for m in season_matches(league_key, season) if m["match_id"] not in done]
+                matches = [m for m in season_matches(league_key, season) if m["match_id"] not in done and m["date"] > understat_to]
             except (requests.RequestException, ValueError, KeyError) as e:
                 logger.warning(f"[FotMob xG] {league_key} {season}: {e}")
                 continue
@@ -147,14 +151,30 @@ def update_fotmob_xg(seasons: Optional[Iterable[int]] = None, leagues: Optional[
                     continue
                 rows.append({**m, "home_xg": xg[0] if xg else np.nan, "away_xg": xg[1] if xg else np.nan})
             if rows:
-                cached = (pd.concat([cached, pd.DataFrame(rows, columns=COLUMNS)], ignore_index=True)
-                          .drop_duplicates(subset="match_id", keep="last").sort_values(["date", "home_team"]))
+                new = pd.DataFrame(rows, columns=COLUMNS).astype({"match_id": "Int64"})
+                kept = cached[~cached["match_id"].isin(new["match_id"])]  # never by duplicate ids: Understat rows have none
+                cached = pd.concat([kept, new], ignore_index=True).sort_values(["date", "home_team"])
                 XG_DIR.mkdir(parents=True, exist_ok=True)
                 cached[COLUMNS].to_csv(XG_DIR / f"{league_key}.csv", index=False)
             with_xg = sum(r["home_xg"] == r["home_xg"] for r in rows)
             logger.info(f"[FotMob xG] {league_key} {season}: {len(rows)} new matches, {with_xg} with xG")
         counts[league_key] = int(cached["home_xg"].notna().sum())
     return counts
+
+
+def stale_xg(results: Dict[str, pd.DataFrame], max_days: int = 10) -> List[str]:
+    """Leagues whose newest xG is over ``max_days`` older than their newest result, as readable lines
+    (Understat's end went unnoticed for seven weeks: a source that stops only logs a warning)."""
+    out = []
+    for league_key in FOTMOB_LEAGUES:
+        if league_key not in results or results[league_key].empty:
+            continue
+        cached = load_fotmob_xg(league_key)
+        newest = pd.to_datetime(cached.loc[cached["home_xg"].notna(), "date"]).max()
+        played = results[league_key]["Date"].max()
+        if pd.isna(newest) or (played.normalize() - newest).days > max_days:
+            out.append(f"{league_key}: xG until {'never' if pd.isna(newest) else newest.date()}, results until {played.date()}")
+    return out
 
 
 if __name__ == "__main__":

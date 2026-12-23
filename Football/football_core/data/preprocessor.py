@@ -105,7 +105,7 @@ def clean_match_data(df: pd.DataFrame, league_key: str) -> pd.DataFrame:
     cleaned["odds_over25"] = _first_available(["B365>2.5", "Avg>2.5", "BbAv>2.5"])
     cleaned["odds_under25"] = _first_available(["B365<2.5", "Avg<2.5", "BbAv<2.5"])
 
-    # Understat expected goals (HxG / AxG) where covered: a strength signal for the goal model
+    # Expected goals (HxG / AxG) where covered: a strength signal for the goal model
     cleaned = attach_xg(cleaned, league_key)
     # Closing BTTS prices from OddsPortal (football-data has none): the BTTS model's market yardstick
     cleaned = attach_btts_odds(cleaned, league_key)

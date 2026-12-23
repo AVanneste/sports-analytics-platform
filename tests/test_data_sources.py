@@ -94,6 +94,29 @@ def test_fotmob_xg_joins_like_understat():
     assert out["HxG"].tolist()[:2] == [1.8, 0.7] and np.isnan(out["HxG"].iloc[2])
 
 
+def test_fotmob_continues_an_understat_cache_despite_other_team_names(tmp_path, monkeypatch):
+    from football_core.data import fotmob_xg as fx
+    from football_core.data.xg_scraper import attach_xg
+    monkeypatch.setattr(fx, "XG_DIR", tmp_path)
+    days = ["2026-10-17", "2026-10-24", "2026-11-07", "2026-11-14"]
+    fd = pd.DataFrame({"Date": pd.to_datetime(days), "HomeTeam": ["Spurs", "Leeds"] * 2, "AwayTeam": ["Leeds", "Spurs"] * 2,
+                       "FTHG": [2, 0, 1, 3], "FTAG": [1, 0, 1, 0]})
+    pd.DataFrame({"date": days[:2], "home_team": ["Tottenham", "Leeds"], "away_team": ["Leeds", "Tottenham"], "home_xg": [1.1, 0.2],
+                  "away_xg": [0.9, 0.3], "home_goals": [2, 0], "away_goals": [1, 0]}).to_csv(tmp_path / "EPL.csv", index=False)
+    assert fx.stale_xg({"EPL": fd}) == ["EPL: xG until 2026-10-24, results until 2026-11-14"]
+    names = {"Spurs": "Tottenham Hotspur", "Leeds": "Leeds United"}
+    monkeypatch.setattr(fx, "season_matches", lambda league, season: [
+        {"match_id": i, "date": d, "home_team": names[h], "away_team": names[a], "home_goals": hg, "away_goals": ag}
+        for i, (d, h, a, hg, ag) in enumerate(zip(days, fd.HomeTeam, fd.AwayTeam, fd.FTHG, fd.FTAG))])
+    calls = []
+    monkeypatch.setattr(fx, "match_xg", lambda mid, league: calls.append(mid) or (2.0, 0.5))
+    fx.update_fotmob_xg(seasons=[2026], leagues=["EPL"], pause=0, today=datetime(2026, 11, 16))
+    assert calls == [2, 3]  # Understat's matches are not fetched again
+    assert len(fx.load_fotmob_xg("EPL")) == 4  # and its rows, which have no match id, are all kept
+    assert attach_xg(fd, "EPL")["HxG"].tolist() == [1.1, 0.2, 2.0, 2.0]
+    assert fx.stale_xg({"EPL": fd}) == []
+
+
 # ------------------------------------------------------------------ Wikidata birth dates
 def _person(label, dob, tour="atp", links=10, qid=None):
     return {"qid": qid or label, "tour": tour, "labels": {label}, "dob": dob, "links": links}

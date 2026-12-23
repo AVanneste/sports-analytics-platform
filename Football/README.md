@@ -4,7 +4,7 @@ Domestic-league models for EPL, LaLiga, Serie A, Bundesliga, Ligue 1, Belgium, E
 Primeira Liga and the Scottish Premiership, plus European cups and internationals.
 
 * `data/`: football-data.co.uk seasons, ESPN fixtures/odds/results, The Odds API and API-Football
-  (both optional, key-gated), and Understat xG for the top five leagues (`xg_scraper.py`).
+  (both optional, key-gated), and FotMob xG for nine leagues (`fotmob_xg.py`).
 * `features/`:
   * Elo;
   * Dixon-Coles fitted on goals blended with shots on target and xG, with time decay, ridge

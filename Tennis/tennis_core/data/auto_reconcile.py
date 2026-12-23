@@ -1,7 +1,7 @@
 """Automated Daily Tennis Results Reconciliation Engine (The Odds API Scores & Tennis-Data.co.uk)."""
 import json
 import logging
-from datetime import datetime, date
+from datetime import datetime, date, timedelta
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple, Any
 import pandas as pd
@@ -15,6 +15,8 @@ from tennis_core.utils.helpers import strip_accents, normalize_player_name
 logger = logging.getLogger(__name__)
 
 TENNIS_AUTO_RECONCILE_META = UPCOMING_DATA_DIR / "auto_reconcile_meta.json"
+
+VOID_AFTER_DAYS = 28  # ESPN's results feed is read this far back
 
 TENNIS_SPORTS_KEYS = [
     "tennis_atp_us_open",
@@ -164,6 +166,19 @@ def reconcile_from_tennis_data_sheets(tracker) -> int:
     return 0
 
 
+def void_unplayed(tracker, today: Optional[date] = None) -> int:
+    """Void predictions still without a result after ``VOID_AFTER_DAYS``: ESPN looks back that far, so the
+    match was not played as listed (a projected draw, a withdrawal, a moved date). Returns how many."""
+    limit = ((today or date.today()) - timedelta(days=VOID_AFTER_DAYS)).isoformat()
+    old = [p["match_id"] for p in tracker.predictions
+           if p.get("status") == "PENDING" and p.get("date") and str(p["date"])[:10] < limit]
+    for match_id in old:
+        tracker.grade_match(match_id, actual_winner="Void", score="No result found")
+    if old:
+        logger.info(f"Voided {len(old)} tennis predictions without a result after {VOID_AFTER_DAYS} days.")
+    return len(old)
+
+
 def auto_check_daily_tennis_reconciliation(tracker, force: bool = False) -> Dict[str, Any]:
     """
     Run automated tennis reconciliation once per day.
@@ -208,9 +223,11 @@ def auto_check_daily_tennis_reconciliation(tracker, force: bool = False) -> Dict
         except Exception as e:
             logger.warning(f"ESPN tennis reconciliation failed: {redact(e)}")
 
+        voided = void_unplayed(tracker)
+
     total_reconciled = reconciled_odds + reconciled_sheets + reconciled_espn
 
-    # 3. Find past matches that are still pending
+    # 4. Find past matches that are still pending
     pending_past = [
         p for p in tracker.predictions
         if p.get("status") == "PENDING" and p.get("date") and str(p.get("date"))[:10] < today_str
@@ -231,6 +248,7 @@ def auto_check_daily_tennis_reconciliation(tracker, force: bool = False) -> Dict
         "checked_today": True,
         "reconciled": total_reconciled,
         "reconciled_details": rec_list,
+        "voided": voided,
         "pending_past_unverified": len(pending_past),
         "pending_matches": [f"{p.get('p1_name')} vs {p.get('p2_name')} ({p.get('date')})" for p in pending_past],
         "message": f"Auto-reconciled {total_reconciled} matches today."

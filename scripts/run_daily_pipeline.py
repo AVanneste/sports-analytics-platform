@@ -346,19 +346,13 @@ def run_football_daily_pipeline() -> Tuple[dict, Any]:
     from football_core.features.builder import FEATURE_SCHEMA_VERSION
     from football_core.models.train import METRICS_FILE, retrain_league
 
-    # 0. Refresh active seasons match data from football-data.co.uk & Understat xG
-    logger.info(">>> [Football 0/3] Updating latest match data from football-data.co.uk & Understat xG...")
+    # 0. Refresh active seasons match data from football-data.co.uk & FotMob xG
+    logger.info(">>> [Football 0/3] Updating latest match data from football-data.co.uk & FotMob xG...")
     try:
         from football_core.data.fetcher import update_active_seasons
         update_active_seasons()
     except Exception as e:
         logger.warning(f"Could not refresh active seasons: {redact(e)}")
-
-    try:
-        from football_core.data.xg_scraper import update_xg_data
-        update_xg_data()
-    except Exception as e:
-        logger.warning(f"Could not refresh Understat xG: {redact(e)}")
 
     try:
         from football_core.data.fotmob_xg import update_fotmob_xg
@@ -382,6 +376,13 @@ def run_football_daily_pipeline() -> Tuple[dict, Any]:
                 cleaned[league_key] = clean_match_data(raw_df, league_key=league_key)
         except Exception as e:
             logger.warning(f"Could not load {league_key} results: {redact(e)}")
+
+    from football_core.data.fotmob_xg import stale_xg
+    warnings = stale_xg(cleaned)
+    if warnings:
+        from sports_common.notify import send
+        logger.warning(f"Stale xG: {'; '.join(warnings)}")
+        send(["⚠️ Daily run: xG has stopped updating\n" + "\n".join(warnings)])
 
     # 1. Retrain domestic league bundles when due (classifier promotion is gated)
     due, why = retrain_decision(read_json(METRICS_FILE, default={}), list(cleaned), FEATURE_SCHEMA_VERSION)
@@ -429,6 +430,7 @@ def run_football_daily_pipeline() -> Tuple[dict, Any]:
     logger.info(">>> [Football 3/3] Reconciling completed match outcomes from official scorecards...")
     reconcile_res = retry_operation(lambda: auto_check_daily_reconciliation(tracker, force=True), name="Football Reconcile Results")
     logger.info(f"Football reconciliation: {reconcile_res.get('reconciled', 0)} newly graded matches. Unverified pending: {reconcile_res.get('pending_past_unverified', 0)}.")
+    espn_rec = 0
     try:
         from football_core.data.espn_client import reconcile_tracker_with_espn, backfill_missing_corners_cards
         espn_rec = reconcile_tracker_with_espn(tracker)
@@ -443,9 +445,10 @@ def run_football_daily_pipeline() -> Tuple[dict, Any]:
         "fixtures_synced": len(fixtures),
         "predictions_logged": pred_stats["logged"],
         "prediction_failures": pred_stats["failed"],
-        "reconciled": reconcile_res.get("reconciled", 0),
+        "reconciled": reconcile_res.get("reconciled", 0) + espn_rec,
         "pending_unverified": reconcile_res.get("pending_past_unverified", 0),
         "retrain": {"due": due, "reason": why, "results": retrain_results},
+        "warnings": warnings,
     }, predictor
 
 
