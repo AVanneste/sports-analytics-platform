@@ -11,6 +11,7 @@ import argparse
 import io
 import subprocess
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 import pandas as pd
 
@@ -111,6 +112,21 @@ def price_lifetime(df: pd.DataFrame) -> str:
     return "Price lifetime (% of alerts):\n" + t.round(0).to_string()
 
 
+def trial(settings_file: Path = Path(__file__).resolve().parent.parent / "alerts_settings.json") -> str:
+    """How the tree-based score on trial would have done against the live one, on the owner's filters."""
+    import json
+    from odds_alerts import wanted
+    from sports_common.edge_score import closed_frame
+    from sports_common.edge_trial import compare, score_weeks
+    overrides = subprocess.run(["git", "show", f"{BRANCH}:settings_overrides.json"], capture_output=True, text=True).stdout
+    settings = {**json.loads(settings_file.read_text()), **json.loads(overrides or "{}")}
+    scored = score_weeks(closed_frame(load(60, include_unsent=True).to_dict("records")))
+    drop = pd.to_numeric(scored["dropped_from"], errors="coerce").notna()
+    enough = (scored["ev"] >= settings["min_ev_pct"] / 100) | (drop & (scored["ev"] >= settings["drop_min_ev_pct"] / 100))
+    mine = scored.apply(lambda r: wanted(r, settings), axis=1) if len(scored) else enough
+    return compare(scored[enough & mine], settings["min_edge_pct"] / 100)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--days", type=int, default=30)
@@ -139,6 +155,10 @@ def main() -> None:
         if (lifetime := price_lifetime(everything)):
             lines.append(lifetime)
         lines += mismatch_warnings(everything)
+    try:
+        lines.append(trial())
+    except Exception as e:  # the trial must never cost the report
+        lines.append(f"New-score trial failed: {type(e).__name__}: {e}")
     print("\n\n".join(lines))
     if args.telegram:
         from sports_common.notify import send

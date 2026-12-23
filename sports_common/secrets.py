@@ -31,6 +31,7 @@ KNOWN_SECRET_NAMES = (
     "TELEGRAM_CHAT_ID",
     "PINNACLE_KEY",
     "DISCORD_WEBHOOK",
+    "ODDSPAPI_KEY",
 )
 
 _QUERY_KEY_RE = re.compile(r"(?i)\b(api_?key|key|token)=([^&\s'\"]+)")

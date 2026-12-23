@@ -31,7 +31,7 @@ jobs:
       - name: 📦 Install (code only, plus requests and pandas)
         run: |
           pip install --no-deps -e .
-          pip install requests pandas numpy
+          pip install requests pandas numpy scikit-learn==1.9.0
 
       - name: 📥 Check out the odds archive
         uses: actions/checkout@v5
